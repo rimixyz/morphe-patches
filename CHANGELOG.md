@@ -1,3 +1,9 @@
+## [1.10.0-dev.1](https://github.com/rimixyz/morphe-patches/compare/v1.9.0...v1.10.0-dev.1) (2026-12-05)
+
+### ✨ New Features
+
+* adiciona patches para CleanX ([5ccccc0](https://github.com/rimixyz/morphe-patches/commit/5ccccc0ba90845721cca74790d99c2c285525ebb))
+
 ## [1.9.0](https://github.com/rimixyz/morphe-patches/compare/v1.8.0...v1.9.0) (2026-12-05)
 
 ### ✨ New Features
