@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.10.0-dev.2",
+  "version": "1.10.0-dev.3",
   "patches": [
     {
       "name": "Bypass PairIP protection",
@@ -506,6 +506,40 @@
       "options": []
     },
     {
+      "name": "Disable integrity check",
+      "description": "Prevents the splash-screen integrity dialog (\"corrupted file\") on patched builds.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "autoclicker.clicker.autoclickerapp.autoclickerforgames",
+          "name": "Auto Clicker (for Games)",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#EF6C00",
+          "signatures": [
+            "fa3a2c75b2a9abeb8c5acdd1bb83812fa566315792a132105311085937359b41"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.4.9",
+              "versionCodes": {
+                "ARM64_V8A": 54,
+                "ARMEABI_V7A": 54,
+                "X86_64": 54,
+                "X86": 54
+              },
+              "isExperimental": false,
+              "minSdk": 29,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Disable receipt upload",
       "description": "Blocks subscription token uploads. Server-side entitlements stay unchanged.",
       "default": false,
@@ -831,6 +865,40 @@
               },
               "isExperimental": false,
               "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove Ads",
+      "description": "Grants the paid remove-ads entitlement the app reads locally (no purchase required).",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "autoclicker.clicker.autoclickerapp.autoclickerforgames",
+          "name": "Auto Clicker (for Games)",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#EF6C00",
+          "signatures": [
+            "fa3a2c75b2a9abeb8c5acdd1bb83812fa566315792a132105311085937359b41"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.4.9",
+              "versionCodes": {
+                "ARM64_V8A": 54,
+                "ARMEABI_V7A": 54,
+                "X86_64": 54,
+                "X86": 54
+              },
+              "isExperimental": false,
+              "minSdk": 29,
               "description": null
             }
           ]
@@ -1284,6 +1352,40 @@
               },
               "isExperimental": false,
               "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock premium",
+      "description": "Grants the local premium/ad-free entitlement state the app reads (VIP banner locked until payment).",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "video.downloader.videodownloader.tube",
+          "name": "Video Downloader",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#4CAF50",
+          "signatures": [
+            "3d02743113dfa5cf13634dd9cc0494dfe5fa140ffd07265f8bbb831d1f6cc999"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.49.0",
+              "versionCodes": {
+                "ARM64_V8A": 336,
+                "ARMEABI_V7A": 336,
+                "X86_64": 336,
+                "X86": 336
+              },
+              "isExperimental": false,
+              "minSdk": 24,
               "description": null
             }
           ]

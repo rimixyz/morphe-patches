@@ -38,7 +38,7 @@ Click the button below to add this source directly in **Morphe Manager**, or pas
 ## 🩹 Patches
 
 <!-- PATCHES_START -->
-> **[v1.10.0-dev.2](https://github.com/rimixyz/morphe-patches/releases/tag/v1.10.0-dev.2)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;39 patches total
+> **[v1.10.0-dev.3](https://github.com/rimixyz/morphe-patches/releases/tag/v1.10.0-dev.3)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;42 patches total
 <details>
 <summary>📦 HabitNow&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
@@ -202,6 +202,24 @@ Click the button below to add this source directly in **Morphe Manager**, or pas
 </details>
 
 <details>
+<summary>📦 Auto Clicker (for Games)&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
+<br>
+
+**Package name:** `autoclicker.clicker.autoclickerapp.autoclickerforgames`
+
+**🎯 Supported versions:**
+
+| 1.4.9 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Disable integrity check](#disable-integrity-check) | Prevents the splash-screen integrity dialog ("corrupted file") on patched builds. |  |
+| [Remove Ads](#remove-ads) | Grants the paid remove-ads entitlement the app reads locally (no purchase required). |  |
+
+</details>
+
+<details>
 <summary>📦 POCO Launcher&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
 
@@ -250,6 +268,23 @@ Click the button below to add this source directly in **Morphe Manager**, or pas
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
 | [Unlock Pro](#unlock-pro) | Grants the Pro entitlement locally (including ad-free) by marking the RevenueCat entitlements as active. |  |
+
+</details>
+
+<details>
+<summary>📦 Video Downloader&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
+<br>
+
+**Package name:** `video.downloader.videodownloader.tube`
+
+**🎯 Supported versions:**
+
+| 1.49.0 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Unlock premium](#unlock-premium) | Grants the local premium/ad-free entitlement state the app reads (VIP banner locked until payment). |  |
 
 </details>
 

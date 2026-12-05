@@ -1,3 +1,10 @@
+## [1.10.0-dev.3](https://github.com/rimixyz/morphe-patches/compare/v1.10.0-dev.2...v1.10.0-dev.3) (2026-12-05)
+
+### ✨ New Features
+
+* adiciona patches para Auto Clicker for Games ([9028ea3](https://github.com/rimixyz/morphe-patches/commit/9028ea359043e9b265a3717e613bad714aec25fd))
+* adiciona patches para Video Downloader ([1531973](https://github.com/rimixyz/morphe-patches/commit/15319735e7bdc6c07df686c5c1037d644f51752b))
+
 ## [1.10.0-dev.2](https://github.com/rimixyz/morphe-patches/compare/v1.10.0-dev.1...v1.10.0-dev.2) (2026-12-05)
 
 ### ✨ New Features
