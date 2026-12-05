@@ -66,6 +66,22 @@ object Constants {
         )
     )
 
+    val COMPATIBILITY_LIBRA = Compatibility(
+        name = "Libra Weight Manager",
+        packageName = "net.cachapa.libra",
+        apkFileType = ApkFileType.APKS,
+        appIconColor = 0x2196F3,
+        signatures = setOf(
+            // SHA-256 do certificado v2/v3 do base.apk analisado (Source Stamp 3257d599... à parte).
+            "2546053cee9013e04b2cd650d53e60dc757f0b48cd190ea47783da169cc05935"
+        ),
+        targets = listOf(
+            // Bundle analisado: SHA-256 FFD65D77227A545B879DD93F05A1294F5ECD96443F3F409EE3931255A2802CFA.
+            // base.apk: 0ACD47D2C877BC6CB71F1CC6590DC28E70426C6DF2DB32EEEAAFB213F1519672.
+            AppTarget(version = "4.9.17", versionCode = 1064, minSdk = 28)
+        )
+    )
+
     val COMPATIBILITY_MYTHERAPY = Compatibility(
         name = "MyTherapy",
         packageName = "eu.smartpatient.mytherapy",
