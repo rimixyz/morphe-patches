@@ -165,6 +165,23 @@ object Constants {
         )
     )
 
+    val COMPATIBILITY_RECOVER_DELETED_MESSAGES = Compatibility(
+        name = "Recover Deleted Messages",
+        packageName = "recover.deleted.messages.business.messagerecovery",
+        apkFileType = ApkFileType.APKS,
+        appIconColor = 0x8E24AA,
+        signatures = setOf(
+            // SHA-256 do certificado v2/v3 do base.apk analisado (CN=Android do bundle
+            // APKCubed, com Source Stamp; builds de loja podem divergir).
+            "0eeb6ad625718cdd69e1f65a1a74ac0bc84e409c106729551f4257240bc6da1e"
+        ),
+        targets = listOf(
+            // Bundle analisado: SHA-256 F636E2B4479C241D0F9DAE9B08506975012F3341591D865FC02C7F46865270EC.
+            // base.apk:          80FD14942727E1C4B9D6CC813714C4576CC77CEC3895B501CF36AB3B20D27C7B.
+            AppTarget(version = "1.0.30", versionCode = 30, minSdk = 24)
+        )
+    )
+
     val COMPATIBILITY_VIDEODOWNLOADER = Compatibility(
         name = "Video Downloader",
         packageName = "video.downloader.videodownloader.tube",
