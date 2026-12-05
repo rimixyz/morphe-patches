@@ -1,4 +1,4 @@
-## [1.10.1-dev.1](https://github.com/rimixyz/morphe-patches/compare/v1.10.0...v1.10.1-dev.1) (2026-12-05)
+## [1.10.1](https://github.com/rimixyz/morphe-patches/compare/v1.10.0...v1.10.1) (2026-12-05)
 
 ### 🔧 Improvements
 
