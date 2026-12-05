@@ -13,15 +13,29 @@ import app.morphe.patcher.patch.packageMetadata
  */
 internal fun verifyTarget(compatibility: Compatibility) {
     val metadata = packageMetadata
+    verifyTargetMetadata(
+        compatibility = compatibility,
+        packageName = metadata.packageName,
+        versionName = metadata.versionName,
+        versionCode = metadata.versionCode,
+    )
+}
+
+internal fun verifyTargetMetadata(
+    compatibility: Compatibility,
+    packageName: String,
+    versionName: String,
+    versionCode: String,
+) {
     val expectedPackage = requireNotNull(compatibility.packageName) {
         "Compatibility '${compatibility.name}' must declare a packageName."
     }
 
-    val matchesPackage = metadata.packageName == expectedPackage
+    val matchesPackage = packageName == expectedPackage
     val matchesTarget = compatibility.targets.isEmpty() || compatibility.targets.any { target ->
-        val versionMatches = target.version == null || metadata.versionName == target.version
+        val versionMatches = target.version == null || versionName == target.version
         val allowedCodes = target.versionCodes?.values?.map(Int::toString)?.toSet()
-        val versionCodeMatches = allowedCodes.isNullOrEmpty() || metadata.versionCode in allowedCodes
+        val versionCodeMatches = allowedCodes.isNullOrEmpty() || versionCode in allowedCodes
         versionMatches && versionCodeMatches
     }
 
@@ -38,7 +52,7 @@ internal fun verifyTarget(compatibility: Compatibility) {
             }
         }
         "$label: alvo inesperado " +
-            "(${metadata.packageName} ${metadata.versionName} versionCode=${metadata.versionCode}); " +
+            "($packageName $versionName versionCode=$versionCode); " +
             "esperado $expectedPackage $expectedTargets"
     }
 }
