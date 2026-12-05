@@ -21,7 +21,7 @@ private const val BOXING = "Lkotlin/coroutines/jvm/internal/Boxing;"
  * - `PaymentRepositoryImpl.getHasActiveSubscription` e `getHasLifetimeAccess` emitem `true`;
  * - `HasUserMadeOneTimePaymentUseCaseImpl.invoke` devolve `true`.
  *
- * Isso percorre exatamente a cadeia que o relatório identificou: `ShouldShowAdsUseCaseImpl` usa
+ * Isso percorre exatamente a cadeia que o relatório identificou: `ShouldShowAdsUseCase` usa
  * `isPurchased(status)` para decidir "mostrar anúncios"; `IsRemoveAdsVisibleUseCase`,
  * `SettingsManageSubscriptionItemProviderImpl` e os providers de propriedades de analytics
  * consomem os mesmos sinais. O cálculo de calendário/tarefas permanece local e agora encontra o

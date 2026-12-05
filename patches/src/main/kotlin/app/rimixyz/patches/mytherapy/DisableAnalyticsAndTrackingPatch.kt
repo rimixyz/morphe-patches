@@ -20,7 +20,7 @@ private val ADVERTISING_ID_PERMISSIONS = setOf(
 )
 
 /**
- * Patch unificado de privacidade e telemetria para o MyTherapy 4.16.2.
+ * Patch unificado de privacidade e telemetria para o MyTherapy 4.18.3.
  *
  * Reúne em um único patch todas as proteções de privacidade e bloqueio de rastreamento:
  *  - Analytics interno (`HasAnalyticsConsentUseCaseImpl.invoke`): retorna sempre `false`,
