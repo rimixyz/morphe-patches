@@ -1,3 +1,10 @@
+## [1.9.0](https://github.com/rimixyz/morphe-patches/compare/v1.8.0...v1.9.0) (2026-12-05)
+
+### ✨ New Features
+
+* **poco-launcher:** add non-Xiaomi compatibility patch ([2670fb6](https://github.com/rimixyz/morphe-patches/commit/2670fb6b3d2ae09fd28b49380ae79dee30c87acc))
+* **xrecorder:** add experimental Disable receipt upload patch ([e355cfa](https://github.com/rimixyz/morphe-patches/commit/e355cfaf5d9487a5b83eaeadae82ded1c3da0398))
+
 ## [1.8.0](https://github.com/rimixyz/morphe-patches/compare/v1.7.0...v1.8.0) (2026-11-25)
 
 ### ✨ New Features
