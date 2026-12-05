@@ -29,7 +29,7 @@ private const val LABEL_PT = "Backup e Restauração Local"
  * Adiciona backup local (.zip), restauração a frio com rollback e importação do histórico CSV
  * oficial ("MyTherapy Archive.csv") diretamente na tela de Configurações do MyTherapy.
  *
- * Arquitetura confirmada nos DEX de MyTherapy 4.16.2 / versionCode 4016002:
+ * Arquitetura confirmada nos DEX de MyTherapy 4.18.3 / versionCode 4018003:
  *  - Todos os bancos Room3 do app usam BundledSQLiteDriver (SQLite sem SQLCipher); apenas o SDK
  *    SmartPilot/Ypsomed usa SQLCipher (smssdk.db) e fica fora do backup portátil.
  *  - O rótulo localizado é anexado ao final dos arquivos .cvr de Compose Resources (sem deslocar

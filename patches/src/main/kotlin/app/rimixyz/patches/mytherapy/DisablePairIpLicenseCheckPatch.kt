@@ -10,7 +10,7 @@ import app.rimixyz.patches.shared.verifyTarget
  *
  * O manifesto declara `com.pairip.application.Application`, cujo `attachBaseContext` chama
  * `LicenseClient.checkLicense(Context)` antes de delegar à Application real do app. Essa é a única
- * referência ao PairIP fora do próprio `classes2.dex` (confirmada por varredura dos 17 DEX): uma
+ * referência ao PairIP fora do próprio `classes2.dex` (confirmada por varredura dos 16 DEX): uma
  * vez que `checkLicense` retorna sem fazer nada, `LicenseActivity` (declarada no manifesto apenas
  * para o caminho de falha) nunca é iniciada.
  *

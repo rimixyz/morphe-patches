@@ -11,8 +11,8 @@ private const val BOXING = "Lkotlin/coroutines/jvm/internal/Boxing;"
 /**
  * Desativa completamente todos os anúncios e a inicialização dos SDKs publicitários no MyTherapy.
  *
- * Pontos neutralizados (todos confirmados em classes16.dex / classes3.dex de MyTherapy 4.16.2):
- *  - `ShouldShowAdsUseCaseImpl.invoke`: retorna `FlowKt.flowOf(false)`, desligando banners,
+ * Pontos neutralizados (todos confirmados nos DEX de MyTherapy 4.18.3):
+ *  - `ShouldShowAdsUseCase.invoke`: retorna `FlowKt.flowOf(false)`, desligando banners,
  *    nativos, contagem intersticial e recompensados na UI mesmo sem `Unlock Plus benefits`.
  *  - `InitMobileAdsUseCaseImpl.invoke`: retorno antecipado `Unit`, impedindo a inicialização do
  *    Google Mobile Ads SDK e dos adaptadores de mediação (Meta, Mintegral, Liftoff, TikTok, Unity).
