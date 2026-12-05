@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.10.0-dev.1",
+  "version": "1.10.0-dev.2",
   "patches": [
     {
       "name": "Bypass PairIP protection",
@@ -1053,6 +1053,40 @@
               },
               "isExperimental": false,
               "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock Pro",
+      "description": "Grants the Pro entitlement locally (including ad-free) by marking the RevenueCat entitlements as active.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "net.cachapa.libra",
+          "name": "Libra Weight Manager",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#2196F3",
+          "signatures": [
+            "2546053cee9013e04b2cd650d53e60dc757f0b48cd190ea47783da169cc05935"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "4.9.17",
+              "versionCodes": {
+                "ARM64_V8A": 1064,
+                "ARMEABI_V7A": 1064,
+                "X86_64": 1064,
+                "X86": 1064
+              },
+              "isExperimental": false,
+              "minSdk": 28,
               "description": null
             }
           ]

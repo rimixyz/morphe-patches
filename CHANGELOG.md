@@ -1,3 +1,9 @@
+## [1.10.0-dev.2](https://github.com/rimixyz/morphe-patches/compare/v1.10.0-dev.1...v1.10.0-dev.2) (2026-12-05)
+
+### ✨ New Features
+
+* adiciona patches para Libra ([7d3c8ed](https://github.com/rimixyz/morphe-patches/commit/7d3c8ed9fbf5450d812442d911cc032d50259471))
+
 ## [1.10.0-dev.1](https://github.com/rimixyz/morphe-patches/compare/v1.9.0...v1.10.0-dev.1) (2026-12-05)
 
 ### ✨ New Features
