@@ -1,6 +1,7 @@
 package app.rimixyz.patches.shared
 
 import app.morphe.patcher.patch.resourceXml
+import app.morphe.patcher.xml.ResourceXml
 
 internal const val ANDROID_ATTR_NAME = "android:name"
 internal const val ANDROID_ATTR_VALUE = "android:value"
@@ -35,55 +36,77 @@ internal fun hardenManifestPrivacy(
     allowMultipleMetaData: Boolean = false,
 ) {
     resourceXml("AndroidManifest.xml").use { manifest ->
-        val applications = manifest.elements("application").toList()
-        check(applications.size == 1) {
-            "$patchLabel: esperado 1 elemento application, encontrado ${applications.size}"
-        }
-        val application = applications.single()
+        hardenManifestPrivacy(
+            manifest = manifest,
+            patchLabel = patchLabel,
+            metaData = metaData,
+            removePermissions = removePermissions,
+            removeComponents = removeComponents,
+            requireAllPermissionsPresent = requireAllPermissionsPresent,
+            requireAnyPermissionPresent = requireAnyPermissionPresent,
+            allowMultipleMetaData = allowMultipleMetaData,
+        )
+    }
+}
 
-        for ((key, value) in metaData) {
-            val existing = application.children("meta-data")
-                .filter { it.attribute(ANDROID_ATTR_NAME) == key }
-            if (!allowMultipleMetaData) {
-                check(existing.size <= 1) {
-                    "$patchLabel: ${existing.size} metadados '$key' conflitantes"
-                }
-            }
-            if (existing.isEmpty()) {
-                application.appendChild("meta-data") {
-                    setAttribute(ANDROID_ATTR_NAME, key)
-                    setAttribute(ANDROID_ATTR_VALUE, value)
-                }
-            } else {
-                existing.forEach { it.setAttribute(ANDROID_ATTR_VALUE, value) }
-            }
-        }
+internal fun hardenManifestPrivacy(
+    manifest: ResourceXml,
+    patchLabel: String,
+    metaData: Map<String, String> = emptyMap(),
+    removePermissions: Set<String> = emptySet(),
+    removeComponents: Set<String> = emptySet(),
+    requireAllPermissionsPresent: Boolean = false,
+    requireAnyPermissionPresent: Boolean = false,
+    allowMultipleMetaData: Boolean = false,
+) {
+    val applications = manifest.elements("application").toList()
+    check(applications.size == 1) {
+        "$patchLabel: esperado 1 elemento application, encontrado ${applications.size}"
+    }
+    val application = applications.single()
 
-        if (removePermissions.isNotEmpty()) {
-            val matched = manifest.root.children("uses-permission")
-                .filter { it.attribute(ANDROID_ATTR_NAME) in removePermissions }
-            if (requireAllPermissionsPresent) {
-                check(matched.size == removePermissions.size) {
-                    "$patchLabel: esperadas ${removePermissions.size} permissões AD_ID, encontradas ${matched.size}"
-                }
-            } else if (requireAnyPermissionPresent) {
-                check(matched.isNotEmpty()) {
-                    "$patchLabel: nenhuma permissão publicitária encontrada no manifesto"
-                }
-            }
-            matched.forEach { it.remove() }
-
-            val remaining = manifest.root.children("uses-permission")
-                .filter { it.attribute(ANDROID_ATTR_NAME) in removePermissions }
-            check(remaining.isEmpty()) {
-                "$patchLabel: ainda restam ${remaining.size} permissões publicitárias"
+    for ((key, value) in metaData) {
+        val existing = application.children("meta-data")
+            .filter { it.attribute(ANDROID_ATTR_NAME) == key }
+        if (!allowMultipleMetaData) {
+            check(existing.size <= 1) {
+                "$patchLabel: ${existing.size} metadados '$key' conflitantes"
             }
         }
-
-        if (removeComponents.isNotEmpty()) {
-            (application.children("provider") + application.children("service"))
-                .filter { it.attribute(ANDROID_ATTR_NAME) in removeComponents }
-                .forEach { it.remove() }
+        if (existing.isEmpty()) {
+            application.appendChild("meta-data") {
+                setAttribute(ANDROID_ATTR_NAME, key)
+                setAttribute(ANDROID_ATTR_VALUE, value)
+            }
+        } else {
+            existing.forEach { it.setAttribute(ANDROID_ATTR_VALUE, value) }
         }
+    }
+
+    if (removePermissions.isNotEmpty()) {
+        val matched = manifest.root.children("uses-permission")
+            .filter { it.attribute(ANDROID_ATTR_NAME) in removePermissions }
+        if (requireAllPermissionsPresent) {
+            check(matched.size == removePermissions.size) {
+                "$patchLabel: esperadas ${removePermissions.size} permissões AD_ID, encontradas ${matched.size}"
+            }
+        } else if (requireAnyPermissionPresent) {
+            check(matched.isNotEmpty()) {
+                "$patchLabel: nenhuma permissão publicitária encontrada no manifesto"
+            }
+        }
+        matched.forEach { it.remove() }
+
+        val remaining = manifest.root.children("uses-permission")
+            .filter { it.attribute(ANDROID_ATTR_NAME) in removePermissions }
+        check(remaining.isEmpty()) {
+            "$patchLabel: ainda restam ${remaining.size} permissões publicitárias"
+        }
+    }
+
+    if (removeComponents.isNotEmpty()) {
+        (application.children("provider") + application.children("service"))
+            .filter { it.attribute(ANDROID_ATTR_NAME) in removeComponents }
+            .forEach { it.remove() }
     }
 }
