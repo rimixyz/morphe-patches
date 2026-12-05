@@ -1,3 +1,9 @@
+## [1.10.0-dev.4](https://github.com/rimixyz/morphe-patches/compare/v1.10.0-dev.3...v1.10.0-dev.4) (2026-12-05)
+
+### ✨ New Features
+
+* adiciona patches para Recover Deleted Messages ([e42478f](https://github.com/rimixyz/morphe-patches/commit/e42478fda74ea0422fc5b2541c9f1ad944b8e404))
+
 ## [1.10.0-dev.3](https://github.com/rimixyz/morphe-patches/compare/v1.10.0-dev.2...v1.10.0-dev.3) (2026-12-05)
 
 ### ✨ New Features
