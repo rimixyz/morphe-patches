@@ -3,6 +3,7 @@ package app.rimixyz.patches.mytherapy
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.patch.patch
 import app.rimixyz.patches.shared.Constants.COMPATIBILITY_MYTHERAPY
+import app.rimixyz.patches.shared.verifyTarget
 
 private const val ADS_FREE_STATUS =
     "Leu/smartpatient/mytherapy/multiplatform/feature/appmonetization/api/model/AdsFreeProductPurchaseStatus"
@@ -39,7 +40,7 @@ val unlockPlusBenefitsInMyTherapyPatch = patch(
     compatibleWith(COMPATIBILITY_MYTHERAPY)
 
     execute {
-        verifyMyTherapyTarget()
+        verifyTarget(COMPATIBILITY_MYTHERAPY)
 
         // Status ad-free comprado (vitalício) -> o árbitro de anúncios passa a devolver false.
         GetAdsFreeStatusFingerprint.method.addInstructions(

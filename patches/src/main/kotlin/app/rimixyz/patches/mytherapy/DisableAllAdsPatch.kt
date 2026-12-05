@@ -3,6 +3,7 @@ package app.rimixyz.patches.mytherapy
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.patch.patch
 import app.rimixyz.patches.shared.Constants.COMPATIBILITY_MYTHERAPY
+import app.rimixyz.patches.shared.verifyTarget
 
 private const val FLOW_KT = "Lkotlinx/coroutines/flow/FlowKt;"
 private const val BOXING = "Lkotlin/coroutines/jvm/internal/Boxing;"
@@ -30,7 +31,7 @@ val disableAllAdsInMyTherapyPatch = patch(
     compatibleWith(COMPATIBILITY_MYTHERAPY)
 
     execute {
-        verifyMyTherapyTarget()
+        verifyTarget(COMPATIBILITY_MYTHERAPY)
 
         // Árbitro central: sempre emite false no Flow<Boolean>.
         ShouldShowAdsFingerprint.method.addInstructions(

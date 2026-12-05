@@ -17,6 +17,7 @@ import app.morphe.patcher.util.proxy.mutableTypes.MutableMethod
 import app.morphe.patcher.util.proxy.mutableTypes.MutableMethod.Companion.toMutable
 import app.morphe.patcher.util.smali.ExternalLabel
 import app.rimixyz.patches.shared.Constants.COMPATIBILITY_POCOLAUNCHER
+import app.rimixyz.patches.shared.verifyTarget
 import com.android.tools.smali.dexlib2.AccessFlags
 import com.android.tools.smali.dexlib2.Opcode
 import com.android.tools.smali.dexlib2.builder.BuilderInstruction
@@ -145,7 +146,7 @@ val nonXiaomiCompatibilityPatch = patch(
     extendWith("extensions/poco-launcher.mpe")
 
     execute {
-        verifyPocoLauncherTarget()
+        verifyTarget(COMPATIBILITY_POCOLAUNCHER)
 
         patchManifest()
         hookApplicationInit()
