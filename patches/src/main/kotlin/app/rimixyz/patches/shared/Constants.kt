@@ -165,6 +165,22 @@ object Constants {
         )
     )
 
+    val COMPATIBILITY_VIDEODOWNLOADER = Compatibility(
+        name = "Video Downloader",
+        packageName = "video.downloader.videodownloader.tube",
+        apkFileType = ApkFileType.APKS,
+        appIconColor = 0x4CAF50,
+        signatures = setOf(
+            // SHA-256 do signer principal do base.apk analisado (v2/v3 + Source Stamp à parte).
+            "3d02743113dfa5cf13634dd9cc0494dfe5fa140ffd07265f8bbb831d1f6cc999"
+        ),
+        targets = listOf(
+            // Bundle analisado: SHA-256 6E40EFF01BBFB2D00012C7291DF53FD4C314D56993F2A50D2C9C16DE54B8AE6D.
+            // base.apk:          56BCC224730D845411989F8EB784AFBF0B6808E7A2BE5E0360CD2952825302C4.
+            AppTarget(version = "1.49.0", versionCode = 336, minSdk = 24)
+        )
+    )
+
     val COMPATIBILITY_WRESTLINGREVOLUTION = Compatibility(
         name = "Wrestling Revolution",
         packageName = "air.WRCareer",
