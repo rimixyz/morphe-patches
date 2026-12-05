@@ -34,6 +34,23 @@ object Constants {
         )
     )
 
+    val COMPATIBILITY_CLEANX = Compatibility(
+        name = "CleanX",
+        packageName = "com.xstudios.cleanx",
+        apkFileType = ApkFileType.APKS,
+        appIconColor = 0x00897B,
+        signatures = setOf(
+            // SHA-256 do certificado v3 do base.apk analisado (Play App Signing;
+            // o Source Stamp 3257d599... fica à parte, como nos demais alvos).
+            "06574eabea542aeaabb5c26ed2c0a9a5bb142146349dc4948eb5dda8f438eb1d"
+        ),
+        targets = listOf(
+            // Bundle analisado: SHA-256 c51571ef74da203da7fc485afa48dc07d55ee812eb40c3349066c9135a5e617e.
+            // base.apk:          80d3de828e682e84d69a803c8e86c562dd4f4fda45dc137f9cec188e43fd9afa.
+            AppTarget(version = "1.0.10", versionCode = 37, minSdk = 32)
+        )
+    )
+
     val COMPATIBILITY_HABITNOW = Compatibility(
         name = "HabitNow",
         packageName = "com.habitnow",
