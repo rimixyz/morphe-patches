@@ -34,6 +34,23 @@ object Constants {
         )
     )
 
+    val COMPATIBILITY_AUTOCLICKER_FOR_GAMES = Compatibility(
+        name = "Auto Clicker (for Games)",
+        packageName = "autoclicker.clicker.autoclickerapp.autoclickerforgames",
+        apkFileType = ApkFileType.APKS,
+        appIconColor = 0xEF6C00,
+        signatures = setOf(
+            // SHA-256 do certificado v3 do base.apk analisado (CN=Android do bundle
+            // APKCubed, com Source Stamp; builds de loja podem divergir).
+            "fa3a2c75b2a9abeb8c5acdd1bb83812fa566315792a132105311085937359b41"
+        ),
+        targets = listOf(
+            // APKS analisado: SHA-256 57D8EC171F5208CCF7F5E4CA4F86C0AE20FD0C55D9CACD9DA462EB9DBC873D21.
+            // base.apk:          2D6D004FC1FB09D8A625CC864A768F94C0A461D32A2D0A7671CA48B522F6005E.
+            AppTarget(version = "1.4.9", versionCode = 54, minSdk = 29)
+        )
+    )
+
     val COMPATIBILITY_CLEANX = Compatibility(
         name = "CleanX",
         packageName = "com.xstudios.cleanx",
