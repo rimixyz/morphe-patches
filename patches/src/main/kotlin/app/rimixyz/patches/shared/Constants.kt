@@ -118,6 +118,21 @@ object Constants {
         )
     )
 
+    /**
+     * Compatibilidade separada apenas para Disable receipt upload, o unico patch
+     * ainda nao testado em execucao e marcado como experimental.
+     */
+    val COMPATIBILITY_XRECORDER_EXPERIMENTAL = Compatibility(
+        name = "XRecorder",
+        packageName = "videoeditor.videorecorder.screenrecorder",
+        apkFileType = ApkFileType.APKM,
+        appIconColor = 0x2962FF,
+        signatures = setOf(XRECORDER_CERT_SHA256),
+        targets = listOf(
+            AppTarget(version = "2.5.6.1", versionCode = 2561002, isExperimental = true)
+        )
+    )
+
     private const val XRECORDER_CERT_SHA256 =
         "11D5525D76147B28FC6D974ABC56710576CF14A7CE78CF8E75FD8A67E312CEC0"
 }
