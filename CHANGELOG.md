@@ -1,3 +1,13 @@
+## [1.10.0](https://github.com/rimixyz/morphe-patches/compare/v1.9.0...v1.10.0) (2026-12-05)
+
+### ✨ New Features
+
+* adiciona patches para Auto Clicker for Games ([9028ea3](https://github.com/rimixyz/morphe-patches/commit/9028ea359043e9b265a3717e613bad714aec25fd))
+* adiciona patches para CleanX ([5ccccc0](https://github.com/rimixyz/morphe-patches/commit/5ccccc0ba90845721cca74790d99c2c285525ebb))
+* adiciona patches para Libra ([7d3c8ed](https://github.com/rimixyz/morphe-patches/commit/7d3c8ed9fbf5450d812442d911cc032d50259471))
+* adiciona patches para Recover Deleted Messages ([e42478f](https://github.com/rimixyz/morphe-patches/commit/e42478fda74ea0422fc5b2541c9f1ad944b8e404))
+* adiciona patches para Video Downloader ([1531973](https://github.com/rimixyz/morphe-patches/commit/15319735e7bdc6c07df686c5c1037d644f51752b))
+
 ## [1.10.0-dev.4](https://github.com/rimixyz/morphe-patches/compare/v1.10.0-dev.3...v1.10.0-dev.4) (2026-12-05)
 
 ### ✨ New Features
