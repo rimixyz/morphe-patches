@@ -38,7 +38,7 @@ Clique no botão abaixo para adicionar esta fonte direto no **Morphe Manager**, 
 ## 🩹 Patches
 
 <!-- PATCHES_START -->
-> **[v1.9.0](https://github.com/rimixyz/morphe-patches/releases/tag/v1.9.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;35 patches total
+> **[v1.10.0-dev.4](https://github.com/rimixyz/morphe-patches/releases/tag/v1.10.0-dev.4)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;44 patches total
 <details>
 <summary>📦 HabitNow&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
@@ -86,6 +86,25 @@ Clique no botão abaixo para adicionar esta fonte direto no **Morphe Manager**, 
 </details>
 
 <details>
+<summary>📦 CleanX&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
+<br>
+
+**Package name:** `com.xstudios.cleanx`
+
+**🎯 Supported versions:**
+
+| 1.0.10 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Disable PairIP license check](#disable-pairip-license-check) | Neutralizes the PairIP license check so the re-signed APK can start, without removing its components. |  |
+| [Hide trial banner](#hide-trial-banner) | Hides the free-trial upsell pill on the home screen and the pro card in Settings. |  |
+| [Unlock premium](#unlock-premium) | Grants the local premium state the app reads for its paywall and gated features (deleting photos, videos, apps, contacts and emails, swipe clean, video compression). |  |
+
+</details>
+
+<details>
 <summary>📦 MyTherapy&nbsp;&nbsp;•&nbsp;&nbsp;5 patches</summary>
 <br>
 
@@ -103,6 +122,24 @@ Clique no botão abaixo para adicionar esta fonte direto no **Morphe Manager**, 
 | [Disable analytics and tracking](#disable-analytics-and-tracking) | Disables Firebase Analytics, AppsFlyer attribution, Sentry diagnostics, internal analytics tracking, and removes Advertising ID permissions. |  |
 | [Local backup and restore](#local-backup-and-restore) | Adds a Local Backup & Restore item to Settings to export/restore local .zip backups (with automatic rollback) and import official MyTherapy Archive CSV history. |  |
 | [Unlock Plus benefits](#unlock-plus-benefits) | Grants the local Plus state the app reads for ad-free access, extra calendar days and the PDF entry point. |  |
+
+</details>
+
+<details>
+<summary>📦 Recover Deleted Messages&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
+<br>
+
+**Package name:** `recover.deleted.messages.business.messagerecovery`
+
+**🎯 Supported versions:**
+
+| 1.0.30 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Disable PairIP license check](#disable-pairip-license-check) | Neutralizes the PairIP license check so the re-signed APK can start, without removing its components. |  |
+| [Unlock premium](#unlock-premium) | Grants the local premium state the app reads for the VIP paywall and the paid remove-ads entitlement. |  |
 
 </details>
 
@@ -183,6 +220,24 @@ Clique no botão abaixo para adicionar esta fonte direto no **Morphe Manager**, 
 </details>
 
 <details>
+<summary>📦 Auto Clicker (for Games)&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
+<br>
+
+**Package name:** `autoclicker.clicker.autoclickerapp.autoclickerforgames`
+
+**🎯 Supported versions:**
+
+| 1.4.9 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Disable integrity check](#disable-integrity-check) | Prevents the splash-screen integrity dialog ("corrupted file") on patched builds. |  |
+| [Remove Ads](#remove-ads) | Grants the paid remove-ads entitlement the app reads locally (no purchase required). |  |
+
+</details>
+
+<details>
 <summary>📦 POCO Launcher&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
 
@@ -214,6 +269,40 @@ Clique no botão abaixo para adicionar esta fonte direto no **Morphe Manager**, 
 |----------|----------------|-----------|
 | [Remove Yodo1 ads and analytics](#remove-yodo1-ads-and-analytics) | Suppresses Yodo1 MAS banners, interstitials, rewarded videos, app-open ads (including SDK init preloads), and stops the bundled ThinkingData analytics tracker (c1.yodo1.com). Rewarded flows still grant their in-game reward. |  |
 | [Unlock Pro](#unlock-pro) | Grants the Pro license locally by injecting a synthetic purchase into the Distriqt billing events. Unlocks the editor and the full career content. |  |
+
+</details>
+
+<details>
+<summary>📦 Libra Weight Manager&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
+<br>
+
+**Package name:** `net.cachapa.libra`
+
+**🎯 Supported versions:**
+
+| 4.9.17 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Unlock Pro](#unlock-pro) | Grants the Pro entitlement locally (including ad-free) by marking the RevenueCat entitlements as active. |  |
+
+</details>
+
+<details>
+<summary>📦 Video Downloader&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
+<br>
+
+**Package name:** `video.downloader.videodownloader.tube`
+
+**🎯 Supported versions:**
+
+| 1.49.0 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Unlock premium](#unlock-premium) | Grants the local premium/ad-free entitlement state the app reads (VIP banner locked until payment). |  |
 
 </details>
 

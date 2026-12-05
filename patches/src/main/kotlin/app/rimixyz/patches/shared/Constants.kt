@@ -34,6 +34,40 @@ object Constants {
         )
     )
 
+    val COMPATIBILITY_AUTOCLICKER_FOR_GAMES = Compatibility(
+        name = "Auto Clicker (for Games)",
+        packageName = "autoclicker.clicker.autoclickerapp.autoclickerforgames",
+        apkFileType = ApkFileType.APKS,
+        appIconColor = 0xEF6C00,
+        signatures = setOf(
+            // SHA-256 do certificado v3 do base.apk analisado (CN=Android do bundle
+            // APKCubed, com Source Stamp; builds de loja podem divergir).
+            "fa3a2c75b2a9abeb8c5acdd1bb83812fa566315792a132105311085937359b41"
+        ),
+        targets = listOf(
+            // APKS analisado: SHA-256 57D8EC171F5208CCF7F5E4CA4F86C0AE20FD0C55D9CACD9DA462EB9DBC873D21.
+            // base.apk:          2D6D004FC1FB09D8A625CC864A768F94C0A461D32A2D0A7671CA48B522F6005E.
+            AppTarget(version = "1.4.9", versionCode = 54, minSdk = 29)
+        )
+    )
+
+    val COMPATIBILITY_CLEANX = Compatibility(
+        name = "CleanX",
+        packageName = "com.xstudios.cleanx",
+        apkFileType = ApkFileType.APKS,
+        appIconColor = 0x00897B,
+        signatures = setOf(
+            // SHA-256 do certificado v3 do base.apk analisado (Play App Signing;
+            // o Source Stamp 3257d599... fica à parte, como nos demais alvos).
+            "06574eabea542aeaabb5c26ed2c0a9a5bb142146349dc4948eb5dda8f438eb1d"
+        ),
+        targets = listOf(
+            // Bundle analisado: SHA-256 c51571ef74da203da7fc485afa48dc07d55ee812eb40c3349066c9135a5e617e.
+            // base.apk:          80d3de828e682e84d69a803c8e86c562dd4f4fda45dc137f9cec188e43fd9afa.
+            AppTarget(version = "1.0.10", versionCode = 37, minSdk = 32)
+        )
+    )
+
     val COMPATIBILITY_HABITNOW = Compatibility(
         name = "HabitNow",
         packageName = "com.habitnow",
@@ -46,6 +80,22 @@ object Constants {
         targets = listOf(
             // APKS analisado: SHA-256 0FD4E0BC0E6A00331FEE7AE1DAC188A46F07935EE46CEB9A2F7CD43E6B57DE6E.
             AppTarget(version = "2.5.5", versionCode = 229)
+        )
+    )
+
+    val COMPATIBILITY_LIBRA = Compatibility(
+        name = "Libra Weight Manager",
+        packageName = "net.cachapa.libra",
+        apkFileType = ApkFileType.APKS,
+        appIconColor = 0x2196F3,
+        signatures = setOf(
+            // SHA-256 do certificado v2/v3 do base.apk analisado (Source Stamp 3257d599... à parte).
+            "2546053cee9013e04b2cd650d53e60dc757f0b48cd190ea47783da169cc05935"
+        ),
+        targets = listOf(
+            // Bundle analisado: SHA-256 FFD65D77227A545B879DD93F05A1294F5ECD96443F3F409EE3931255A2802CFA.
+            // base.apk: 0ACD47D2C877BC6CB71F1CC6590DC28E70426C6DF2DB32EEEAAFB213F1519672.
+            AppTarget(version = "4.9.17", versionCode = 1064, minSdk = 28)
         )
     )
 
@@ -112,6 +162,39 @@ object Constants {
                 versionCode = 750062599,
                 minSdk = 34,
             )
+        )
+    )
+
+    val COMPATIBILITY_RECOVER_DELETED_MESSAGES = Compatibility(
+        name = "Recover Deleted Messages",
+        packageName = "recover.deleted.messages.business.messagerecovery",
+        apkFileType = ApkFileType.APKS,
+        appIconColor = 0x8E24AA,
+        signatures = setOf(
+            // SHA-256 do certificado v2/v3 do base.apk analisado (CN=Android do bundle
+            // APKCubed, com Source Stamp; builds de loja podem divergir).
+            "0eeb6ad625718cdd69e1f65a1a74ac0bc84e409c106729551f4257240bc6da1e"
+        ),
+        targets = listOf(
+            // Bundle analisado: SHA-256 F636E2B4479C241D0F9DAE9B08506975012F3341591D865FC02C7F46865270EC.
+            // base.apk:          80FD14942727E1C4B9D6CC813714C4576CC77CEC3895B501CF36AB3B20D27C7B.
+            AppTarget(version = "1.0.30", versionCode = 30, minSdk = 24)
+        )
+    )
+
+    val COMPATIBILITY_VIDEODOWNLOADER = Compatibility(
+        name = "Video Downloader",
+        packageName = "video.downloader.videodownloader.tube",
+        apkFileType = ApkFileType.APKS,
+        appIconColor = 0x4CAF50,
+        signatures = setOf(
+            // SHA-256 do signer principal do base.apk analisado (v2/v3 + Source Stamp à parte).
+            "3d02743113dfa5cf13634dd9cc0494dfe5fa140ffd07265f8bbb831d1f6cc999"
+        ),
+        targets = listOf(
+            // Bundle analisado: SHA-256 6E40EFF01BBFB2D00012C7291DF53FD4C314D56993F2A50D2C9C16DE54B8AE6D.
+            // base.apk:          56BCC224730D845411989F8EB784AFBF0B6808E7A2BE5E0360CD2952825302C4.
+            AppTarget(version = "1.49.0", versionCode = 336, minSdk = 24)
         )
     )
 
