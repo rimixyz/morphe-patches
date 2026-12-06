@@ -291,4 +291,21 @@ object Constants {
             AppTarget(version = "2.5.6.1", versionCode = 2561002, isExperimental = true)
         )
     )
+
+    val COMPATIBILITY_YOURLIFE = Compatibility(
+        name = "YourLife Simulator",
+        packageName = "com.holandastudios.yourlife",
+        apkFileType = ApkFileType.APKS,
+        appIconColor = 0x9C27B0,
+        signatures = setOf(
+            // SHA-256 do certificado v3 do base.apk analisado (Play App Signing;
+            // o Source Stamp fica de fora, como nos demais alvos APKS).
+            "1bf2cf2ccbdfe7454c27a408d7ca0e26947b403751d6ccc4dfa2ada210b5ef83"
+        ),
+        targets = listOf(
+            // Bundle analisado: SHA-256 8D20DA2CB09A9BF5318F733A4011597ACC06326C52A4F469017FE22CDC249071.
+            // base.apk:          8f943f2b06fc0ac8a78c56680ab46e86ed1c6abc101cb2fd4a95ea930eb0ec92.
+            AppTarget(version = "1.1.3", versionCode = 30, minSdk = 23)
+        )
+    )
 }
