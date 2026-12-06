@@ -38,7 +38,7 @@ Clique no botão abaixo para adicionar esta fonte direto no **Morphe Manager**, 
 ## 🩹 Patches
 
 <!-- PATCHES_START -->
-> **[v1.11.0-dev.2](https://github.com/rimixyz/morphe-patches/releases/tag/v1.11.0-dev.2)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;47 patches total
+> **[v1.11.0-dev.3](https://github.com/rimixyz/morphe-patches/releases/tag/v1.11.0-dev.3)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;49 patches total
 <details>
 <summary>📦 HabitNow&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
@@ -251,6 +251,24 @@ Clique no botão abaixo para adicionar esta fonte direto no **Morphe Manager**, 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
 | [Enable non-Xiaomi device compatibility](#enable-non-xiaomi-device-compatibility) | Enables rootless POCO Launcher on non-Xiaomi Android 14+ devices with native widgets, badges, hidden apps, gestures, icon/label customization, double-tap to lock, and battery optimization. |  |
+
+</details>
+
+<details>
+<summary>📦 The Couple (Days in Love)&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
+<br>
+
+**Package name:** `com.ibillstudio.thedaycouple`
+
+**🎯 Supported versions:**
+
+| v4.0.11 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Hide trial dialog](#hide-trial-dialog) | Hides the subscription free-trial dialog shown when entering the app. |  |
+| [Unlock premium](#unlock-premium) | Unlocks the Premium and Premium Plus states the app checks locally, including legacy feature gates and the digital album quota. |  |
 
 </details>
 

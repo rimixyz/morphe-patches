@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.11.0-dev.2",
+  "version": "1.11.0-dev.3",
   "patches": [
     {
       "name": "Bypass PairIP protection",
@@ -873,6 +873,40 @@
       "options": []
     },
     {
+      "name": "Hide trial dialog",
+      "description": "Hides the subscription free-trial dialog shown when entering the app.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.ibillstudio.thedaycouple",
+          "name": "The Couple (Days in Love)",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#FC70AC",
+          "signatures": [
+            "37a19c4234b4f2d04dcd9c06ea575ae57fdd7957d8f616e6260264c1cffa1882"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "v4.0.11",
+              "versionCodes": {
+                "ARM64_V8A": 640,
+                "ARMEABI_V7A": 640,
+                "X86_64": 640,
+                "X86": 640
+              },
+              "isExperimental": false,
+              "minSdk": 29,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Local backup and restore",
       "description": "Adds a Local Backup & Restore item to Settings to export/restore local .zip backups (with automatic rollback) and import official MyTherapy Archive CSV history.",
       "default": true,
@@ -1522,6 +1556,40 @@
               },
               "isExperimental": false,
               "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock premium",
+      "description": "Unlocks the Premium and Premium Plus states the app checks locally, including legacy feature gates and the digital album quota.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.ibillstudio.thedaycouple",
+          "name": "The Couple (Days in Love)",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#FC70AC",
+          "signatures": [
+            "37a19c4234b4f2d04dcd9c06ea575ae57fdd7957d8f616e6260264c1cffa1882"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "v4.0.11",
+              "versionCodes": {
+                "ARM64_V8A": 640,
+                "ARMEABI_V7A": 640,
+                "X86_64": 640,
+                "X86": 640
+              },
+              "isExperimental": false,
+              "minSdk": 29,
               "description": null
             }
           ]

@@ -1,3 +1,9 @@
+## [1.11.0-dev.3](https://github.com/rimixyz/morphe-patches/compare/v1.11.0-dev.2...v1.11.0-dev.3) (2026-12-06)
+
+### ✨ New Features
+
+* add The Couple (Days in Love) support with premium unlock for v4.0.11 ([a90f481](https://github.com/rimixyz/morphe-patches/commit/a90f481afb68413d39774d9e60d336291d5d5f57))
+
 ## [1.11.0-dev.2](https://github.com/rimixyz/morphe-patches/compare/v1.11.0-dev.1...v1.11.0-dev.2) (2026-12-06)
 
 ### ✨ New Features
