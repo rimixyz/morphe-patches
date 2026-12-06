@@ -38,7 +38,7 @@ Clique no botão abaixo para adicionar esta fonte direto no **Morphe Manager**, 
 ## 🩹 Patches
 
 <!-- PATCHES_START -->
-> **[v1.11.0-dev.4](https://github.com/rimixyz/morphe-patches/releases/tag/v1.11.0-dev.4)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;54 patches total
+> **[v1.11.0](https://github.com/rimixyz/morphe-patches/releases/tag/v1.11.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;54 patches total
 <details>
 <summary>📦 HabitNow&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
