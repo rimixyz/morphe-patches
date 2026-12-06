@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-06T18:19:55",
-  "description": "## [1.11.0-dev.1](https://github.com/rimixyz/morphe-patches/compare/v1.10.1...v1.11.0-dev.1) (2026-12-06)\n\n### ✨ New Features\n\n* add Daylio support with premium unlock for 1.72.0 ([f80ad4f](https://github.com/rimixyz/morphe-patches/commit/f80ad4f1158048e124b8c4d18ca0b8adc9774954))",
-  "download_url": "https://github.com/rimixyz/morphe-patches/releases/download/v1.11.0-dev.1/patches-1.11.0-dev.1.mpp",
+  "created_at": "2026-12-06T18:47:12",
+  "description": "## [1.11.0-dev.2](https://github.com/rimixyz/morphe-patches/compare/v1.11.0-dev.1...v1.11.0-dev.2) (2026-12-06)\n\n### ✨ New Features\n\n* add The Day Before support with premium unlock and remove ads for v5.3.0 ([0b8a528](https://github.com/rimixyz/morphe-patches/commit/0b8a528503c8714d9fa9d0fd11b5d33133378c9c))",
+  "download_url": "https://github.com/rimixyz/morphe-patches/releases/download/v1.11.0-dev.2/patches-1.11.0-dev.2.mpp",
   "signature_download_url": "",
-  "version": "1.11.0-dev.1"
+  "version": "1.11.0-dev.2"
 }

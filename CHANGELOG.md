@@ -1,3 +1,9 @@
+## [1.11.0-dev.2](https://github.com/rimixyz/morphe-patches/compare/v1.11.0-dev.1...v1.11.0-dev.2) (2026-12-06)
+
+### ✨ New Features
+
+* add The Day Before support with premium unlock and remove ads for v5.3.0 ([0b8a528](https://github.com/rimixyz/morphe-patches/commit/0b8a528503c8714d9fa9d0fd11b5d33133378c9c))
+
 ## [1.11.0-dev.1](https://github.com/rimixyz/morphe-patches/compare/v1.10.1...v1.11.0-dev.1) (2026-12-06)
 
 ### ✨ New Features
