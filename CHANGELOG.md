@@ -1,3 +1,9 @@
+## [1.11.0-dev.4](https://github.com/rimixyz/morphe-patches/compare/v1.11.0-dev.3...v1.11.0-dev.4) (2026-12-06)
+
+### ✨ New Features
+
+* add YourLife Simulator support with premium unlock, free store, and login bypass for v1.1.3 ([0518a3e](https://github.com/rimixyz/morphe-patches/commit/0518a3e20bd0d86dc48471b199743d6729cc34b4))
+
 ## [1.11.0-dev.3](https://github.com/rimixyz/morphe-patches/compare/v1.11.0-dev.2...v1.11.0-dev.3) (2026-12-06)
 
 ### ✨ New Features

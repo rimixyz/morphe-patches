@@ -38,7 +38,7 @@ Click the button below to add this source directly in **Morphe Manager**, or pas
 ## 🩹 Patches
 
 <!-- PATCHES_START -->
-> **[v1.11.0-dev.3](https://github.com/rimixyz/morphe-patches/releases/tag/v1.11.0-dev.3)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;49 patches total
+> **[v1.11.0-dev.4](https://github.com/rimixyz/morphe-patches/releases/tag/v1.11.0-dev.4)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;54 patches total
 <details>
 <summary>📦 HabitNow&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
@@ -251,6 +251,27 @@ Click the button below to add this source directly in **Morphe Manager**, or pas
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
 | [Enable non-Xiaomi device compatibility](#enable-non-xiaomi-device-compatibility) | Enables rootless POCO Launcher on non-Xiaomi Android 14+ devices with native widgets, badges, hidden apps, gestures, icon/label customization, double-tap to lock, and battery optimization. |  |
+
+</details>
+
+<details>
+<summary>📦 YourLife Simulator&nbsp;&nbsp;•&nbsp;&nbsp;5 patches</summary>
+<br>
+
+**Package name:** `com.holandastudios.yourlife`
+
+**🎯 Supported versions:**
+
+| 1.1.3 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Free store](#free-store) | Makes every store item free: Play purchases are granted locally without a real purchase, and diamond-priced items skip the balance check and server confirmation. Do not combine with Remove paid content — choose one profile. |  |
+| [Remove login](#remove-login) | Skips the account sign-in gate so the game opens without a Firebase account (intro and character creation entry are bypassed too; cloud save by account will not resolve). |  |
+| [Remove paid content](#remove-paid-content) | Raw game: empties the store, disables Play and diamond purchases, and stops rewarded ads. Paid content stays locked instead of being granted. Do not combine with Unlock premium or Free store. |  |
+| [Unlock all trips](#unlock-all-trips) | Counts every trip as owned, raising the passport stamps and the shop prestige travel score. Do not combine with Remove paid content. |  |
+| [Unlock premium](#unlock-premium) | Unlocks the paid states the app checks locally: ad-free and rewarded ads (no-ads product and forever pass), double speed forever, and owned fin packs. Do not combine with Remove paid content — choose one profile. |  |
 
 </details>
 
