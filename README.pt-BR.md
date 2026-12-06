@@ -38,7 +38,7 @@ Clique no botão abaixo para adicionar esta fonte direto no **Morphe Manager**, 
 ## 🩹 Patches
 
 <!-- PATCHES_START -->
-> **[v1.10.1](https://github.com/rimixyz/morphe-patches/releases/tag/v1.10.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;44 patches total
+> **[v1.11.0-dev.1](https://github.com/rimixyz/morphe-patches/releases/tag/v1.11.0-dev.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;45 patches total
 <details>
 <summary>📦 HabitNow&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
@@ -286,6 +286,23 @@ Clique no botão abaixo para adicionar esta fonte direto no **Morphe Manager**, 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
 | [Unlock Pro](#unlock-pro) | Grants the Pro entitlement locally (including ad-free) by marking the RevenueCat entitlements as active. |  |
+
+</details>
+
+<details>
+<summary>📦 Daylio&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
+<br>
+
+**Package name:** `net.daylio`
+
+**🎯 Supported versions:**
+
+| 1.72.0 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Unlock premium](#unlock-premium) | Unlocks all premium features in Daylio by forcing the local premium state the app checks. |  |
 
 </details>
 

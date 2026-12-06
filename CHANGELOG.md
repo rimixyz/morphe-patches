@@ -1,3 +1,9 @@
+## [1.11.0-dev.1](https://github.com/rimixyz/morphe-patches/compare/v1.10.1...v1.11.0-dev.1) (2026-12-06)
+
+### ✨ New Features
+
+* add Daylio support with premium unlock for 1.72.0 ([f80ad4f](https://github.com/rimixyz/morphe-patches/commit/f80ad4f1158048e124b8c4d18ca0b8adc9774954))
+
 ## [1.10.1](https://github.com/rimixyz/morphe-patches/compare/v1.10.0...v1.10.1) (2026-12-05)
 
 ### 🔧 Improvements

@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.10.1",
+  "version": "1.11.0-dev.1",
   "patches": [
     {
       "name": "Bypass PairIP protection",
@@ -1318,6 +1318,40 @@
               },
               "isExperimental": false,
               "minSdk": 32,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock premium",
+      "description": "Unlocks all premium features in Daylio by forcing the local premium state the app checks.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "net.daylio",
+          "name": "Daylio",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#26A69A",
+          "signatures": [
+            "6afb7e4100413a77e13b6a1e4f8ac1f9e3421862b3678fb9abe6aa531e859a9d"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.72.0",
+              "versionCodes": {
+                "ARM64_V8A": 291,
+                "ARMEABI_V7A": 291,
+                "X86_64": 291,
+                "X86": 291
+              },
+              "isExperimental": false,
+              "minSdk": null,
               "description": null
             }
           ]
