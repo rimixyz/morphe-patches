@@ -217,6 +217,25 @@ object Constants {
         )
     )
 
+    val COMPATIBILITY_THEDAYCOUPLE = Compatibility(
+        name = "The Couple (Days in Love)",
+        packageName = "com.ibillstudio.thedaycouple",
+        apkFileType = ApkFileType.APKM,
+        appIconColor = 0xFC70AC,
+        signatures = setOf(
+            // SHA-256 do certificado do signer (v2/v3) do base.apk analisado
+            // (bundle APKMirror v4.0.11); o Source Stamp 3257d599... fica à parte,
+            // como nos demais alvos. Mesmo certificado de COMPATIBILITY_THEDAYBEFORE.
+            "37a19c4234b4f2d04dcd9c06ea575ae57fdd7957d8f616e6260264c1cffa1882"
+        ),
+        targets = listOf(
+            // Bundle analisado: SHA-256 2116EC6902D6A77DA74A4150E525D7017298E4DF26C26F3334664B504544FE01.
+            // base.apk:          CDC5F5A7347644174D6CA6E5B01425D627129A19C57BA8B83A3B33D44ECDAA83.
+            // versionName literal do manifest: "v4.0.11".
+            AppTarget(version = "v4.0.11", versionCode = 640, minSdk = 29)
+        )
+    )
+
     val COMPATIBILITY_VIDEODOWNLOADER = Compatibility(
         name = "Video Downloader",
         packageName = "video.downloader.videodownloader.tube",
