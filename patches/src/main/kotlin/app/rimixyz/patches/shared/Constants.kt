@@ -199,6 +199,24 @@ object Constants {
         )
     )
 
+    val COMPATIBILITY_THEDAYBEFORE = Compatibility(
+        name = "The Day Before",
+        packageName = "com.aboutjsp.thedaybefore",
+        apkFileType = ApkFileType.APKS,
+        appIconColor = 0x5C6BC0,
+        signatures = setOf(
+            // SHA-256 do certificado do signer (v2/v3) do base.apk analisado
+            // (puxado via ADB de instalação da Play Store); o Source Stamp
+            // 3257d599... fica à parte, como nos demais alvos.
+            "37a19c4234b4f2d04dcd9c06ea575ae57fdd7957d8f616e6260264c1cffa1882"
+        ),
+        targets = listOf(
+            // base.apk analisado: SHA-256 8bc59af6890f8af83b6a157f461f6770003bb803b833e5ebef43f460c0628768.
+            // versionName literal do manifest: "v5.3.0".
+            AppTarget(version = "v5.3.0", versionCode = 1088)
+        )
+    )
+
     val COMPATIBILITY_VIDEODOWNLOADER = Compatibility(
         name = "Video Downloader",
         packageName = "video.downloader.videodownloader.tube",
