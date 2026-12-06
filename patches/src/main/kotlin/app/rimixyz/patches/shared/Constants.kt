@@ -68,6 +68,23 @@ object Constants {
         )
     )
 
+    val COMPATIBILITY_DAYLIO = Compatibility(
+        name = "Daylio",
+        packageName = "net.daylio",
+        apkFileType = ApkFileType.APKS,
+        appIconColor = 0x26A69A,
+        signatures = setOf(
+            // SHA-256 do certificado do signer (v2/v3) do base.apk analisado;
+            // o Source Stamp 3257d599... fica à parte, como nos demais alvos.
+            "6afb7e4100413a77e13b6a1e4f8ac1f9e3421862b3678fb9abe6aa531e859a9d"
+        ),
+        targets = listOf(
+            // APKS analisado: SHA-256 6a1ad151952480b93cb2121828fb9e2d66aea6714bf50aec6319612f39df33b7.
+            // base.apk:          3ee5911cd7153ad4fe33da609cc501bb313b1e2f3d64828f201fa4c6c0d5b5dc.
+            AppTarget(version = "1.72.0", versionCode = 291)
+        )
+    )
+
     val COMPATIBILITY_HABITNOW = Compatibility(
         name = "HabitNow",
         packageName = "com.habitnow",
