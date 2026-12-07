@@ -80,17 +80,29 @@ Personal collection of Android app & game patches for use with [Morphe](https://
 
 ## 📲 Installing
 
-Click the button below to add this source directly in **Morphe Manager**, or paste the repository URL manually: `https://github.com/rimixyz/morphe-patches`
+<p align="center">
+  <a href="https://morphe.software/add-source?github=rimixyz/morphe-patches">
+    <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="52">
+  </a>
+</p>
 
-<a href="https://morphe.software/add-source?github=rimixyz/morphe-patches">
-  <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
-</a>
+1. **Install [Morphe Manager](https://morphe.software)** on your device *(Android 8.0 or later)*.
+2. **Add this source** using the button above, or copy and paste the repository URL manually in Morphe Manager:
+   ```text
+   https://github.com/rimixyz/morphe-patches
+   ```
+3. **Patch & install** — pick a supported app, grab the matching APK version listed in [PATCHES.md](PATCHES.md), apply your patches, and install.
 
-**Release channels:**
+### Release Channels
 
-- **`main` (Stable):** patches tested on a real device and ready for everyday use.
-- **`dev` (Pre-release):** early builds and work-in-progress updates — enable **Pre-release patches** for this source in Morphe Manager to try them (may be untested).
-- **🧪 Experimental:** targets still under investigation — may be incomplete, unstable, or removed at any time.
+| Channel | Stability | What to expect |
+|---|:---:|---|
+| 🟢 **`main`** | **Stable** | Always tested on a real device before release — recommended for everyday use. |
+| 🟠 **`dev`** | **Pre-release** | Early builds & work-in-progress updates *(may be untested)*. Enable **Pre-release patches** for this source in Morphe Manager. |
+| 🧪 **Experimental** | **Testing** | Targets still under investigation — may be incomplete, unstable, or removed at any time. |
+
+> [!TIP]
+> Always match the **exact target version** listed for each app and check [PATCHES.md](PATCHES.md) for any app-specific notes (such as Accessibility requirements or mutually exclusive patches).
 
 ## 💬 Requests & Issues
 
