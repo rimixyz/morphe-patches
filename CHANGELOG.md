@@ -1,3 +1,15 @@
+# 🚀 v1.13.0 — 2026-12-07
+
+## ✨ New Features
+
+- 📚 **Readest** `v0.12.26` — Unlock premium & disable PairIP license check
+- 📥 **TDM** `v2.2.4` — Unlock Premium & Permanent Ad-Free
+- 🏹 **The Catapult** `v1.4.1` — Remove Ads & Free Coins
+
+---
+
+🔗 **Full Changelog:** [`v1.12.0...v1.13.0`](https://github.com/rimixyz/morphe-patches/compare/v1.12.0...v1.13.0)
+
 # 🚀 v1.13.0-dev.3 — 2026-12-07
 
 ## ✨ New Features

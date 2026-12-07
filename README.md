@@ -27,7 +27,7 @@ Personal collection of Android app & game patches for use with [Morphe](https://
 ## 🩹 Patches
 
 <!-- PATCHES_START -->
-> **[v1.13.0-dev.3](https://github.com/rimixyz/morphe-patches/releases/tag/v1.13.0-dev.3)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**63 patches** across **24 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.13.0](https://github.com/rimixyz/morphe-patches/releases/tag/v1.13.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**63 patches** across **24 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 ### ⭐ Actively Maintained
 
