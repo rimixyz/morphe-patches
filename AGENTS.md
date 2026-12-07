@@ -82,7 +82,7 @@ All releases — **GitHub Releases**, **`CHANGELOG.md`**, and **`patches-bundle.
 
 ### Mandatory Formatting Rules
 
-1. **Language:** Always **English** — never mix Portuguese into commits that trigger release notes or into GitHub Release bodies.
+1. **Language:** Always **English** — write all release-triggering commits and GitHub Release bodies in English.
 2. **Header:** `# 🚀 vX.Y.Z — YYYY-MM-DD` (exact UTC date, em-dash `—` with spaces).
 3. **Sections (canonical order; omit empty sections):**
    1. `## ✨ New Features` — New app support or brand-new patches (`feat`).
