@@ -8,7 +8,6 @@
 [![Latest Release](https://img.shields.io/github/v/release/rimixyz/morphe-patches?style=for-the-badge&label=Latest&color=F59E0B&logo=github&logoColor=white)](https://github.com/rimixyz/morphe-patches/releases/latest)
 [![Stars](https://img.shields.io/github/stars/rimixyz/morphe-patches?style=for-the-badge&label=Stars&color=EAB308&logo=github&logoColor=white)](https://github.com/rimixyz/morphe-patches/stargazers)
 [![License](https://img.shields.io/github/license/rimixyz/morphe-patches?style=for-the-badge&label=License&color=10B981)](LICENSE)
-![Made in Brazil](https://img.shields.io/badge/Made%20in-Brazil-009C3B?style=for-the-badge)
 
 Personal collection of Android app & game patches for use with [Morphe](https://morphe.software).
 
