@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.13.0-dev.2",
+  "version": "1.13.0-dev.3",
   "patches": [
     {
       "name": "Bypass PairIP protection",
@@ -165,6 +165,40 @@
               },
               "isExperimental": false,
               "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Disable PairIP license check",
+      "description": "Bypasses the PairIP license check so the patched APK can launch normally.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.bilingify.readest",
+          "name": "Readest",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#37474F",
+          "signatures": [
+            "e0e76055808d3adea0d1cf7c208540a3dd4be64d175c0fde26577d9c5b295f51"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "0.12.26",
+              "versionCodes": {
+                "ARM64_V8A": 12027,
+                "ARMEABI_V7A": 12027,
+                "X86_64": 12027,
+                "X86": 12027
+              },
+              "isExperimental": false,
+              "minSdk": 26,
               "description": null
             }
           ]
@@ -1828,6 +1862,40 @@
               },
               "isExperimental": false,
               "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock premium",
+      "description": "Unlocks premium features gated by the account plan, including cloud sync providers, Anki, and custom translators and voices.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.bilingify.readest",
+          "name": "Readest",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#37474F",
+          "signatures": [
+            "e0e76055808d3adea0d1cf7c208540a3dd4be64d175c0fde26577d9c5b295f51"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "0.12.26",
+              "versionCodes": {
+                "ARM64_V8A": 12027,
+                "ARMEABI_V7A": 12027,
+                "X86_64": 12027,
+                "X86": 12027
+              },
+              "isExperimental": false,
+              "minSdk": 26,
               "description": null
             }
           ]

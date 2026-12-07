@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` for **[v1.13.0-dev.2](https://github.com/rimixyz/morphe-patches/releases/tag/v1.13.0-dev.2)** (`dev`)&nbsp;&nbsp;&middot;&nbsp;&nbsp;**61 patches** across **23 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;back to [README](README.md)
+> Generated from `patches-list.json` for **[v1.13.0-dev.3](https://github.com/rimixyz/morphe-patches/releases/tag/v1.13.0-dev.3)** (`dev`)&nbsp;&nbsp;&middot;&nbsp;&nbsp;**63 patches** across **24 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;back to [README](README.md)
 
 ---
 
@@ -245,6 +245,24 @@
 | Patch | Details |
 |---|---|
 | <a id="poco-launcher-enable-non-xiaomi-device-compatibility"></a>[**Enable non-Xiaomi device compatibility**](patches/src/main/kotlin/app/rimixyz/patches/pocolauncher/NonXiaomiCompatibilityPatch.kt) | Enables rootless POCO Launcher on non-Xiaomi Android 14+ devices with native widgets, badges, hidden apps, gestures, icon/label customization, double-tap to lock, and battery optimization. |
+
+---
+
+## Readest (com.bilingify.readest)
+
+<img src="https://publicmetadata.co.uk/com.bilingify.readest" width="48" height="48" align="top" alt="">
+
+**Status:** 📦 One-off / As-is&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Play Store](https://play.google.com/store/apps/details?id=com.bilingify.readest)
+
+**Supported versions:**
+
+| 0.12.26 |
+| :---: |
+
+| Patch | Details |
+|---|---|
+| <a id="readest-disable-pairip-license-check"></a>[**Disable PairIP license check**](patches/src/main/kotlin/app/rimixyz/patches/readest/DisablePairIpLicenseCheckPatch.kt) | Bypasses the PairIP license check so the patched APK can launch normally. |
+| <a id="readest-unlock-premium"></a>[**Unlock premium**](patches/src/main/kotlin/app/rimixyz/patches/readest/UnlockPremiumPatch.kt) | Unlocks premium features gated by the account plan, including cloud sync providers, Anki, and custom translators and voices. |
 
 ---
 

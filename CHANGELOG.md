@@ -1,3 +1,13 @@
+# 🚀 v1.13.0-dev.3 — 2026-12-07
+
+## ✨ New Features
+
+- 📚 **Readest** `v0.12.26` — Unlock premium & disable PairIP license check
+
+---
+
+🔗 **Full Changelog:** [`v1.13.0-dev.2...v1.13.0-dev.3`](https://github.com/rimixyz/morphe-patches/compare/v1.13.0-dev.2...v1.13.0-dev.3)
+
 # 🚀 v1.13.0-dev.2 — 2026-12-07
 
 ## ✨ New Features
