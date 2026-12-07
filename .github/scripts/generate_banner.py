@@ -19,22 +19,16 @@ THEMES = {
     "light": {
         "title": "#1f2328",
         "subtitle": "#59636e",
-        "accent_start": "#d97706",
-        "accent_end": "#ea580c",
+        "accent_start": "#d95b7a",
+        "accent_end": "#d97706",
         "glow_opacity": "0.14",
-        "pill_bg": "#fff7ed",
-        "pill_border": "#fed7aa",
-        "pill_text": "#c2410c",
     },
     "dark": {
         "title": "#f0f6fc",
         "subtitle": "#9198a1",
-        "accent_start": "#fbbf24",
-        "accent_end": "#fb923c",
+        "accent_start": "#f48fb1",
+        "accent_end": "#fbbf24",
         "glow_opacity": "0.18",
-        "pill_bg": "#2a1f14",
-        "pill_border": "#7c2d12",
-        "pill_text": "#fdba74",
     },
 }
 
@@ -51,13 +45,13 @@ def build_banner_svg(mascot_path: Path, mode: str) -> str:
     width, height = 1120, 260
     pic_w, pic_h = png_dimensions(mascot_path)
 
-    # Fit mascot cleanly on the left side, bottom-aligned
-    max_h = 250
+    # Fit mascot cleanly on the left side, flush top-to-bottom
+    max_h = height
     max_w = 240
     scale = min(max_h / pic_h, max_w / pic_w)
     fig_w = round(pic_w * scale)
     fig_h = round(pic_h * scale)
-    fig_x = 120 + (max_w - fig_w) // 2
+    fig_x = 130 + (max_w - fig_w) // 2
     fig_y = height - fig_h
 
     encoded = base64.b64encode(mascot_path.read_bytes()).decode("ascii")
