@@ -200,7 +200,7 @@ def build_readme_section(
                 "### 📦 One-off / As-is",
                 "",
                 "<sub>Patched once with no guaranteed schedule — though I may still update an app if it's quick or I start using it again.<br>"
-                f"Need an update for one of these? <a href=\"https://github.com/{owner}/{repo}/issues/new\">Open an issue</a>.</sub>",
+                f"Need an update for one of these? <a href=\"https://github.com/{owner}/{repo}/issues/new?template=app_update_request.yml\">Open an issue</a>.</sub>",
                 "",
                 render_app_table(as_is_entries, icon_overrides, patches_doc),
             ]
