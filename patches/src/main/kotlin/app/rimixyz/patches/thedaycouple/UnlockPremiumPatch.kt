@@ -72,7 +72,7 @@ private const val RETURN_UNLIMITED_SET = """
 @Suppress("unused")
 val unlockPremiumInTheDayCouplePatch = patch(
     name = "Unlock premium",
-    description = "Unlocks the Premium and Premium Plus states the app checks locally, including legacy feature gates and the digital album quota.",
+    description = "Unlocks Premium and Premium Plus features locally, including legacy features and the digital album quota.",
     default = true,
 ) {
     compatibleWith(COMPATIBILITY_THEDAYCOUPLE)

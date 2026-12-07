@@ -29,7 +29,7 @@ import app.rimixyz.patches.shared.verifyTarget
 @Suppress("unused")
 val unlockPremiumInNotisavePatch = patch(
     name = "Unlock premium",
-    description = "Grants the local premium state the app reads for its paywall, VIP support, settings locks and ad-free UI.",
+    description = "Unlocks premium features, locked settings, and the ad-free UI locally.",
     default = true,
 ) {
     compatibleWith(COMPATIBILITY_NOTISAVE)

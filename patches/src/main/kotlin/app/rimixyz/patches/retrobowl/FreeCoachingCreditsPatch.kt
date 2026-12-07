@@ -32,7 +32,7 @@ private fun fakeCredit(sku: String) =
 @Suppress("unused")
 val freeCoachingCreditsPatch = patch(
     name = "Free Coaching Credits",
-    description = "Gives you the paid Coaching Credit packs for free.",
+    description = "Grants the paid Coaching Credit packs automatically each time the game launches.",
     default = false,
 ) {
     compatibleWith(COMPATIBILITY_RETRO_BOWL)

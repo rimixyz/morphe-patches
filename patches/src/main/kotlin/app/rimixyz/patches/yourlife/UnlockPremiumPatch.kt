@@ -63,7 +63,7 @@ private const val RETURN_ALL_TRIPS = """
 @Suppress("unused")
 val unlockPremiumInYourLifePatch = patch(
     name = "Unlock premium",
-    description = "Unlocks the paid states the app checks locally: ad-free and rewarded ads (no-ads product and forever pass), double speed forever, and owned fin packs. Do not combine with Remove paid content — choose one profile.",
+    description = "Unlocks ad-free mode (including instant rewards), permanent 2x speed, and paid finance/admin packs. Do not combine with Remove paid content.",
     default = false,
 ) {
     compatibleWith(COMPATIBILITY_YOURLIFE)

@@ -36,7 +36,7 @@ import app.rimixyz.patches.shared.verifyTarget
 @Suppress("unused")
 val unlockProPatch = patch(
     name = "Unlock Pro",
-    description = "Unlocks Pro features in Lollipop Screen Recorder by forcing the local paid state the app checks.",
+    description = "Unlocks Pro features locally.",
     default = true,
 ) {
     compatibleWith(COMPATIBILITY_LOLLIPOP_SCREEN_RECORDER)

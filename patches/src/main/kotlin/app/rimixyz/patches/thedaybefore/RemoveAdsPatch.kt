@@ -33,7 +33,7 @@ import app.rimixyz.patches.shared.verifyTarget
 @Suppress("unused")
 val removeAdsInTheDayBeforePatch = patch(
     name = "Remove ads",
-    description = "Removes ads by forcing the local remove-ads state that the app checks (sold separately as a one-time purchase).",
+    description = "Removes ads locally (unlocks the separate one-time ad-removal upgrade).",
     default = true,
 ) {
     compatibleWith(COMPATIBILITY_THEDAYBEFORE)
