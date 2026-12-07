@@ -26,7 +26,7 @@ private fun fakeCredit(sku: String) =
  * uma resposta de sucesso (12007) com o mesmo token — o runner concede os
  * créditos ao processar essa resposta.
  *
- * Verificado em emulador (LDPlayer): credita na primeira abertura e de novo a
+ * Verificado em execução: credita na primeira abertura e de novo a
  * cada abertura seguinte (sem dedup — o saldo vai crescendo).
  */
 @Suppress("unused")

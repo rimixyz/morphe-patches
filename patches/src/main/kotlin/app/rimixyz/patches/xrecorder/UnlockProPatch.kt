@@ -16,7 +16,7 @@ import app.rimixyz.patches.shared.verifyTarget
  *  - o `IProChecker` entregado ao SDK de anúncios (`t5.i()` -> `mx2.a()`);
  *  - o callback de compras `hu2.W/Z`, que a grava quando há SKU válido.
  *
- * Três pontos são ajustados (combinação validada em execução no A15):
+ * Três pontos são ajustados (combinação validada em execução):
  *  1. `w45.b` passa a devolver `true` para qualquer chave. A versão condicional
  *     (somente `kmgJSgyY`) foi TESTADA e NÃO liberou as features: o banner
  *     "Iniciar Teste Gratuito" e os cadeados permaneceram.

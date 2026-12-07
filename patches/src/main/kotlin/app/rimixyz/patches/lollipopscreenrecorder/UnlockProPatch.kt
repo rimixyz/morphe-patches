@@ -28,8 +28,7 @@ import app.rimixyz.patches.shared.verifyTarget
  * o writer roda no fluxo normal do app sem depender de compra.
  *
  * Fluxo real de compra (Play Billing) permanece intacto.
- * Sem PairIP nesta build. Evidência: análise estática dos corpos
- * descompilados (LollipopScreenRecorder-20261206-212902/analysis/).
+ * Sem PairIP nesta build. Evidência: análise estática dos corpos descompilados.
  * Testado em aparelho real. Risco residual: em aparelho sem Play
  * Services a query de restauração pode não disparar o callback.
  */
