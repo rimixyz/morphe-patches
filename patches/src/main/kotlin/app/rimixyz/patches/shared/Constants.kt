@@ -173,8 +173,8 @@ object Constants {
             "bec73a9ac3f4e7da49ab4f5ecc56fe3162011fe87d6eba0eb6454bd167dd8086"
         ),
         targets = listOf(
-            // APKS analisado: SHA-256 bc76b635a3ac82967e6973273485abb27796b67975653ad7827691211bb796c3.
-            AppTarget(version = "4.34", versionCode = 142)
+            // APKM analisado: SHA-256 271972df9296ea2e10d810f3250be54fe50c423ee6780fc75224196a3e0d1778.
+            AppTarget(version = "4.35", versionCode = 143)
         )
     )
 

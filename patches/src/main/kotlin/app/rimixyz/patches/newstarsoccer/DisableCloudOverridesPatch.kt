@@ -11,11 +11,11 @@ import app.rimixyz.patches.shared.verifyTarget
 private const val CLOUD_CLASS = "Lcom/newstargames/newstarsoccer/c_Cloud;"
 
 /**
- * Congela o sistema de Cloud / Remote Config / DLC do New Star Soccer 4.34 para blindar
+ * Congela o sistema de Cloud / Remote Config / DLC do New Star Soccer 4.35 para blindar
  * todos os assets locais (como saveslot.uis, controlpanel.uih e TweakValues.txt) contra
  * sobrescritas remotas da produtora e eliminar o atraso de rede na inicialização.
  *
- * Pontos neutralizados (confirmados no DEX de New Star Soccer 4.34 / versionCode 142):
+ * Pontos neutralizados (confirmados no DEX de New Star Soccer 4.35 / versionCode 143):
  *  1. `c_Cloud.m_Setup_Internal`: salva os parâmetros básicos (incluindo `m_cloudCallbacks`
  *     usado por `m_SetState`), zera `m_mustFinishUpdating`/`m_offlineModeActive` e transita
  *     imediatamente para `m_CLD_Disabled_FailedToGetRootConfig` (< 0), fazendo

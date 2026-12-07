@@ -8,7 +8,7 @@ import app.rimixyz.patches.shared.verifyTarget
 private const val RETURN_VOID = "return-void"
 
 /**
- * Patch unificado de bloqueio de anúncios e promoções do New Star Soccer 4.34.
+ * Patch unificado de bloqueio de anúncios e promoções do New Star Soccer 4.35.
  *
  * Reúne em um único patch:
  *  - Intersticiais de rede (AdMob e DT Exchange/Fyber): corta carregamento e exibição
