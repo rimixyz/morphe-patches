@@ -38,7 +38,7 @@ Click the button below to add this source directly in **Morphe Manager**, or pas
 ## 🩹 Patches
 
 <!-- PATCHES_START -->
-> **[v1.11.0](https://github.com/rimixyz/morphe-patches/releases/tag/v1.11.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;54 patches total
+> **[v1.12.0-dev.1](https://github.com/rimixyz/morphe-patches/releases/tag/v1.12.0-dev.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;57 patches total
 <details>
 <summary>📦 HabitNow&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
@@ -255,6 +255,24 @@ Click the button below to add this source directly in **Morphe Manager**, or pas
 </details>
 
 <details>
+<summary>📦 Retro Bowl&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
+<br>
+
+**Package name:** `com.newstargames.retrobowl`
+
+**🎯 Supported versions:**
+
+| 1.6.54 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Free Coaching Credits](#free-coaching-credits) | Gives you the paid Coaching Credit packs for free. NOT TESTED on a real phone yet, and I think it is less likely to work than Unlock Full Version. It may also give the credits again every time you open the game, so use with care. |  |
+| [Unlock Full Version](#unlock-full-version) | Unlocks the Full Version (Unlimited) for free: team and player editor, weather effects, kickoff returns and 25 Coaching Credits. NOT TESTED on a real phone yet, but I think it has a good chance of working. If it does not unlock, the patched app may just need a different way to trigger it. |  |
+
+</details>
+
+<details>
 <summary>📦 YourLife Simulator&nbsp;&nbsp;•&nbsp;&nbsp;5 patches</summary>
 <br>
 
@@ -343,6 +361,23 @@ Click the button below to add this source directly in **Morphe Manager**, or pas
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
 | [Unlock Pro](#unlock-pro) | Grants the Pro entitlement locally (including ad-free) by marking the RevenueCat entitlements as active. |  |
+
+</details>
+
+<details>
+<summary>📦 Lollipop Screen Recorder&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
+<br>
+
+**Package name:** `com.blogspot.byterevapps.lollipopscreenrecorder`
+
+**🎯 Supported versions:**
+
+| 4.22.1 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Unlock Pro](#unlock-pro) | Unlocks Pro features in Lollipop Screen Recorder by forcing the local paid state the app checks. Not tested on a real device yet — expected to work based on static analysis. |  |
 
 </details>
 

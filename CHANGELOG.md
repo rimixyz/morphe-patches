@@ -1,3 +1,10 @@
+## [1.12.0-dev.1](https://github.com/rimixyz/morphe-patches/compare/v1.11.0...v1.12.0-dev.1) (2026-12-07)
+
+### ✨ New Features
+
+* add Lollipop Screen Recorder support with premium unlock for v4.22.1 ([dfd116d](https://github.com/rimixyz/morphe-patches/commit/dfd116d28939caa7836ec7e1db79feb2ae017181))
+* adiciona Retro Bowl 1.6.54 com unlock Full Version e Coaching Credits ([20aa22c](https://github.com/rimixyz/morphe-patches/commit/20aa22c785a20f0a6eb1b32d8d921612deead1ed))
+
 ## [1.11.0](https://github.com/rimixyz/morphe-patches/compare/v1.10.1...v1.11.0) (2026-12-06)
 
 ### ✨ New Features
