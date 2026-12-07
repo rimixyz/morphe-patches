@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-06T22:29:52",
-  "description": "## [1.11.0-dev.4](https://github.com/rimixyz/morphe-patches/compare/v1.11.0-dev.3...v1.11.0-dev.4) (2026-12-06)\n\n### ✨ New Features\n\n* add YourLife Simulator support with premium unlock, free store, and login bypass for v1.1.3 ([0518a3e](https://github.com/rimixyz/morphe-patches/commit/0518a3e20bd0d86dc48471b199743d6729cc34b4))",
-  "download_url": "https://github.com/rimixyz/morphe-patches/releases/download/v1.11.0-dev.4/patches-1.11.0-dev.4.mpp",
+  "created_at": "2026-12-07T16:44:47",
+  "description": "## [1.12.0-dev.9](https://github.com/rimixyz/morphe-patches/compare/v1.12.0-dev.8...v1.12.0-dev.9) (2026-12-07)\n\n### 🔧 Improvements\n\n* update New Star Soccer patches to 4.35 ([fd3e80b](https://github.com/rimixyz/morphe-patches/commit/fd3e80bd98ca32f2dec8254d16430f771149a3a6))",
+  "download_url": "https://github.com/rimixyz/morphe-patches/releases/download/v1.12.0-dev.9/patches-1.12.0-dev.9.mpp",
   "signature_download_url": "",
-  "version": "1.11.0-dev.4"
+  "version": "1.12.0-dev.9"
 }

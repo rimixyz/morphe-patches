@@ -1,3 +1,68 @@
+## [1.12.0-dev.9](https://github.com/rimixyz/morphe-patches/compare/v1.12.0-dev.8...v1.12.0-dev.9) (2026-12-07)
+
+### 🔧 Improvements
+
+* update New Star Soccer patches to 4.35 ([fd3e80b](https://github.com/rimixyz/morphe-patches/commit/fd3e80bd98ca32f2dec8254d16430f771149a3a6))
+
+## [1.12.0-dev.8](https://github.com/rimixyz/morphe-patches/compare/v1.12.0-dev.7...v1.12.0-dev.8) (2026-12-07)
+
+### 🐛 Bug Fixes
+
+* limpa descricao do Free Coaching Credits ([b0d973d](https://github.com/rimixyz/morphe-patches/commit/b0d973db5170783c355b76ba072a836d477df3bf))
+
+## [1.12.0-dev.7](https://github.com/rimixyz/morphe-patches/compare/v1.12.0-dev.6...v1.12.0-dev.7) (2026-12-07)
+
+### 🐛 Bug Fixes
+
+* alinha C2 do Retro Bowl ao consume verificado em emulador ([99e6aa9](https://github.com/rimixyz/morphe-patches/commit/99e6aa9d0d059b2c43b7901ff1294c6d5c18b7b9))
+
+## [1.12.0-dev.6](https://github.com/rimixyz/morphe-patches/compare/v1.12.0-dev.5...v1.12.0-dev.6) (2026-12-07)
+
+### 🐛 Bug Fixes
+
+* limpa descricao do unlock do Retro Bowl ([b1983a9](https://github.com/rimixyz/morphe-patches/commit/b1983a9f07bf178657008a43d0ab258d2a17d7e8))
+* marca unlock do Retro Bowl como verificado em emulador ([c7bf87b](https://github.com/rimixyz/morphe-patches/commit/c7bf87b303837bbe671d88e81ad7a947c519881e))
+
+## [1.12.0-dev.5](https://github.com/rimixyz/morphe-patches/compare/v1.12.0-dev.4...v1.12.0-dev.5) (2026-12-07)
+
+### 🐛 Bug Fixes
+
+* Retro Bowl unlock via callback original e conexao sintetizada ([90018cf](https://github.com/rimixyz/morphe-patches/commit/90018cfd237b921f7cb187a2180ddb0aef42ec03))
+
+## [1.12.0-dev.4](https://github.com/rimixyz/morphe-patches/compare/v1.12.0-dev.3...v1.12.0-dev.4) (2026-12-07)
+
+### 🐛 Bug Fixes
+
+* usa callback original do Retro Bowl para gerar o unlock ([e141065](https://github.com/rimixyz/morphe-patches/commit/e141065b1798091ff2236ad87ea2e4ff56359aef))
+
+## [1.12.0-dev.3](https://github.com/rimixyz/morphe-patches/compare/v1.12.0-dev.2...v1.12.0-dev.3) (2026-12-07)
+
+### 🐛 Bug Fixes
+
+* dispara compras sem depender da Play no Retro Bowl ([3271060](https://github.com/rimixyz/morphe-patches/commit/32710605d0021ec40b024cd5297300aef4f3a981))
+
+## [1.12.0-dev.2](https://github.com/rimixyz/morphe-patches/compare/v1.12.0-dev.1...v1.12.0-dev.2) (2026-12-07)
+
+### ✨ New Features
+
+* add Easy Voice Recorder 3.1.0 support with Unlock Pro patch ([544030e](https://github.com/rimixyz/morphe-patches/commit/544030eeab4755ab92dae2dc1082078bcb9a250f))
+
+## [1.12.0-dev.1](https://github.com/rimixyz/morphe-patches/compare/v1.11.0...v1.12.0-dev.1) (2026-12-07)
+
+### ✨ New Features
+
+* add Lollipop Screen Recorder support with premium unlock for v4.22.1 ([dfd116d](https://github.com/rimixyz/morphe-patches/commit/dfd116d28939caa7836ec7e1db79feb2ae017181))
+* adiciona Retro Bowl 1.6.54 com unlock Full Version e Coaching Credits ([20aa22c](https://github.com/rimixyz/morphe-patches/commit/20aa22c785a20f0a6eb1b32d8d921612deead1ed))
+
+## [1.11.0](https://github.com/rimixyz/morphe-patches/compare/v1.10.1...v1.11.0) (2026-12-06)
+
+### ✨ New Features
+
+* add Daylio support with premium unlock for 1.72.0 ([f80ad4f](https://github.com/rimixyz/morphe-patches/commit/f80ad4f1158048e124b8c4d18ca0b8adc9774954))
+* add The Couple (Days in Love) support with premium unlock for v4.0.11 ([a90f481](https://github.com/rimixyz/morphe-patches/commit/a90f481afb68413d39774d9e60d336291d5d5f57))
+* add The Day Before support with premium unlock and remove ads for v5.3.0 ([0b8a528](https://github.com/rimixyz/morphe-patches/commit/0b8a528503c8714d9fa9d0fd11b5d33133378c9c))
+* add YourLife Simulator support with premium unlock, free store, and login bypass for v1.1.3 ([0518a3e](https://github.com/rimixyz/morphe-patches/commit/0518a3e20bd0d86dc48471b199743d6729cc34b4))
+
 ## [1.11.0-dev.4](https://github.com/rimixyz/morphe-patches/compare/v1.11.0-dev.3...v1.11.0-dev.4) (2026-12-06)
 
 ### ✨ New Features

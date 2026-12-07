@@ -20,7 +20,7 @@ private val ADVERTISING_ID_PERMISSIONS = setOf(
 )
 
 /**
- * Patch unificado de privacidade e telemetria para o New Star Soccer 4.34.
+ * Patch unificado de privacidade e telemetria para o New Star Soccer 4.35.
  *
  * Reúne em um único patch:
  *  - Firebase Analytics: adiciona `firebase_analytics_collection_deactivated=true` no manifesto.

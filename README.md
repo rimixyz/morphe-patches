@@ -38,7 +38,7 @@ Click the button below to add this source directly in **Morphe Manager**, or pas
 ## 🩹 Patches
 
 <!-- PATCHES_START -->
-> **[v1.11.0-dev.4](https://github.com/rimixyz/morphe-patches/releases/tag/v1.11.0-dev.4)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;54 patches total
+> **[v1.12.0-dev.9](https://github.com/rimixyz/morphe-patches/releases/tag/v1.12.0-dev.9)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;58 patches total
 <details>
 <summary>📦 HabitNow&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
@@ -66,7 +66,7 @@ Click the button below to add this source directly in **Morphe Manager**, or pas
 
 **🎯 Supported versions:**
 
-| 4.34 |
+| 4.35 |
 | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
@@ -255,6 +255,24 @@ Click the button below to add this source directly in **Morphe Manager**, or pas
 </details>
 
 <details>
+<summary>📦 Retro Bowl&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
+<br>
+
+**Package name:** `com.newstargames.retrobowl`
+
+**🎯 Supported versions:**
+
+| 1.6.54 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Free Coaching Credits](#free-coaching-credits) | Gives you the paid Coaching Credit packs for free. |  |
+| [Unlock Full Version](#unlock-full-version) | Unlocks the Full Version (Unlimited) for free: team and player editor, weather effects, kickoff returns and 25 Coaching Credits. |  |
+
+</details>
+
+<details>
 <summary>📦 YourLife Simulator&nbsp;&nbsp;•&nbsp;&nbsp;5 patches</summary>
 <br>
 
@@ -330,6 +348,23 @@ Click the button below to add this source directly in **Morphe Manager**, or pas
 </details>
 
 <details>
+<summary>📦 Easy Voice Recorder&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
+<br>
+
+**Package name:** `com.coffeebeanventures.easyvoicerecorder`
+
+**🎯 Supported versions:**
+
+| 3.1.0 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Unlock Pro](#unlock-pro) | Unlocks all Pro features in Easy Voice Recorder by forcing the local Pro state the app checks. Note: downloading the transcription model does not work. |  |
+
+</details>
+
+<details>
 <summary>📦 Libra Weight Manager&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
 
@@ -343,6 +378,23 @@ Click the button below to add this source directly in **Morphe Manager**, or pas
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
 | [Unlock Pro](#unlock-pro) | Grants the Pro entitlement locally (including ad-free) by marking the RevenueCat entitlements as active. |  |
+
+</details>
+
+<details>
+<summary>📦 Lollipop Screen Recorder&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
+<br>
+
+**Package name:** `com.blogspot.byterevapps.lollipopscreenrecorder`
+
+**🎯 Supported versions:**
+
+| 4.22.1 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Unlock Pro](#unlock-pro) | Unlocks Pro features in Lollipop Screen Recorder by forcing the local paid state the app checks. |  |
 
 </details>
 
