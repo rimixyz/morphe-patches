@@ -1,3 +1,10 @@
+## [1.12.0-dev.6](https://github.com/rimixyz/morphe-patches/compare/v1.12.0-dev.5...v1.12.0-dev.6) (2026-12-07)
+
+### 🐛 Bug Fixes
+
+* limpa descricao do unlock do Retro Bowl ([b1983a9](https://github.com/rimixyz/morphe-patches/commit/b1983a9f07bf178657008a43d0ab258d2a17d7e8))
+* marca unlock do Retro Bowl como verificado em emulador ([c7bf87b](https://github.com/rimixyz/morphe-patches/commit/c7bf87b303837bbe671d88e81ad7a947c519881e))
+
 ## [1.12.0-dev.5](https://github.com/rimixyz/morphe-patches/compare/v1.12.0-dev.4...v1.12.0-dev.5) (2026-12-07)
 
 ### 🐛 Bug Fixes

@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.12.0-dev.5",
+  "version": "1.12.0-dev.6",
   "patches": [
     {
       "name": "Bypass PairIP protection",
@@ -1300,7 +1300,7 @@
     },
     {
       "name": "Unlock Full Version",
-      "description": "Unlocks the Full Version (Unlimited) for free: team and player editor, weather effects, kickoff returns and 25 Coaching Credits. Verified working in an emulator; not yet tested through Morphe on a real phone.",
+      "description": "Unlocks the Full Version (Unlimited) for free: team and player editor, weather effects, kickoff returns and 25 Coaching Credits.",
       "default": true,
       "category": null,
       "compatiblePackages": [

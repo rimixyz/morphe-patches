@@ -38,7 +38,7 @@ Click the button below to add this source directly in **Morphe Manager**, or pas
 ## 🩹 Patches
 
 <!-- PATCHES_START -->
-> **[v1.12.0-dev.5](https://github.com/rimixyz/morphe-patches/releases/tag/v1.12.0-dev.5)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;58 patches total
+> **[v1.12.0-dev.6](https://github.com/rimixyz/morphe-patches/releases/tag/v1.12.0-dev.6)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;58 patches total
 <details>
 <summary>📦 HabitNow&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
@@ -268,7 +268,7 @@ Click the button below to add this source directly in **Morphe Manager**, or pas
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
 | [Free Coaching Credits](#free-coaching-credits) | Gives you the paid Coaching Credit packs for free. NOT TESTED yet (the Full Version unlock next to it was verified in an emulator). It may also give the credits again every time you open the game, so use with care. |  |
-| [Unlock Full Version](#unlock-full-version) | Unlocks the Full Version (Unlimited) for free: team and player editor, weather effects, kickoff returns and 25 Coaching Credits. Verified working in an emulator; not yet tested through Morphe on a real phone. |  |
+| [Unlock Full Version](#unlock-full-version) | Unlocks the Full Version (Unlimited) for free: team and player editor, weather effects, kickoff returns and 25 Coaching Credits. |  |
 
 </details>
 

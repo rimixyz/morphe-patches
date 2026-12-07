@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-07T15:08:11",
-  "description": "## [1.12.0-dev.5](https://github.com/rimixyz/morphe-patches/compare/v1.12.0-dev.4...v1.12.0-dev.5) (2026-12-07)\n\n### 🐛 Bug Fixes\n\n* Retro Bowl unlock via callback original e conexao sintetizada ([90018cf](https://github.com/rimixyz/morphe-patches/commit/90018cfd237b921f7cb187a2180ddb0aef42ec03))",
-  "download_url": "https://github.com/rimixyz/morphe-patches/releases/download/v1.12.0-dev.5/patches-1.12.0-dev.5.mpp",
+  "created_at": "2026-12-07T15:30:01",
+  "description": "## [1.12.0-dev.6](https://github.com/rimixyz/morphe-patches/compare/v1.12.0-dev.5...v1.12.0-dev.6) (2026-12-07)\n\n### 🐛 Bug Fixes\n\n* limpa descricao do unlock do Retro Bowl ([b1983a9](https://github.com/rimixyz/morphe-patches/commit/b1983a9f07bf178657008a43d0ab258d2a17d7e8))\n* marca unlock do Retro Bowl como verificado em emulador ([c7bf87b](https://github.com/rimixyz/morphe-patches/commit/c7bf87b303837bbe671d88e81ad7a947c519881e))",
+  "download_url": "https://github.com/rimixyz/morphe-patches/releases/download/v1.12.0-dev.6/patches-1.12.0-dev.6.mpp",
   "signature_download_url": "",
-  "version": "1.12.0-dev.5"
+  "version": "1.12.0-dev.6"
 }
