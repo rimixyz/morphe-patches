@@ -301,6 +301,22 @@ object Constants {
         )
     )
 
+    val COMPATIBILITY_TDM = Compatibility(
+        name = "TDM",
+        packageName = "com.tdm.manager",
+        apkFileType = ApkFileType.APKS,
+        appIconColor = 0xFB8C00,
+        signatures = setOf(
+            // SHA-256 do signer do base.apk analisado (v1/v2/v3, mesmo certificado).
+            "d0576253f7a9f0e5b4c1d1c40a75eb7d3794aafc2dfe0bb49f0ae9917b38a94e"
+        ),
+        targets = listOf(
+            // Bundle APKS analisado: SHA-256 EF5F8B81E71B90BF4169184F65E9A4BE9732E74CB0C0203C1A4CBE75C1F108B6.
+            // base.apk:            SHA-256 EEAC071A5E29B82A130EE6ABD597CC78824725375102C5EC6DE3425122C57A91.
+            AppTarget(version = "2.2.4", versionCode = 61, minSdk = 21)
+        )
+    )
+
     val COMPATIBILITY_VIDEODOWNLOADER = Compatibility(
         name = "Video Downloader",
         packageName = "video.downloader.videodownloader.tube",

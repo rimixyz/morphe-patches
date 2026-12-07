@@ -142,6 +142,11 @@ export const APP_REGISTRY = [
     aliases: ["the-day-before", "thedaybefore", "the day before"],
   },
   {
+    name: "TDM",
+    emoji: "📥",
+    aliases: ["tdm", "tdm-manager", "tdm manager"],
+  },
+  {
     name: "Video Downloader",
     emoji: "⬇️",
     aliases: ["video-downloader", "videodownloader", "video downloader"],
