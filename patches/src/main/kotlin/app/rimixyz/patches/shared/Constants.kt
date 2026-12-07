@@ -214,6 +214,22 @@ object Constants {
         )
     )
 
+    val COMPATIBILITY_RETRO_BOWL = Compatibility(
+        name = "Retro Bowl",
+        packageName = "com.newstargames.retrobowl",
+        apkFileType = ApkFileType.APKS,
+        appIconColor = 0x0D47A1,
+        signatures = setOf(
+            // SHA-256 do certificado declarado do base.apk analisado (v1/v2/v3,
+            // lido via REA inspect_apk_signature; builds de loja podem divergir).
+            "d335f9b71fe66c859360bf89220bb1a89d88b54da0aa822e57d42947dca7b1a8"
+        ),
+        targets = listOf(
+            // XAPK analisado: base.apk 3a38df8ee6e1e34cc0dc0d3174321a1c47cabf7b1044fafe4b4def54ea7ae42d.
+            AppTarget(version = "1.6.54", versionCode = 1006054)
+        )
+    )
+
     val COMPATIBILITY_THEDAYBEFORE = Compatibility(
         name = "The Day Before",
         packageName = "com.aboutjsp.thedaybefore",
