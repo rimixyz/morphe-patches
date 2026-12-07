@@ -120,6 +120,11 @@ export const APP_REGISTRY = [
     aliases: ["retro-bowl", "retrobowl", "retro bowl"],
   },
   {
+    name: "The Catapult",
+    emoji: "🏹",
+    aliases: ["the-catapult", "thecatapult", "the catapult"],
+  },
+  {
     name: "The Couple (Days in Love)",
     emoji: "💑",
     aliases: [

@@ -135,6 +135,7 @@ Always use the exact canonical name, scope, and emoji below. **When adding suppo
 | 🏠 | POCO Launcher | `poco-launcher` |
 | 💬 | Recover Deleted Messages | `recover-deleted-messages` |
 | 🏈 | Retro Bowl | `retro-bowl` |
+| 🏹 | The Catapult | `the-catapult` |
 | 💑 | The Couple (Days in Love) | `the-couple` |
 | 🗓️ | The Day Before | `the-day-before` |
 | ⬇️ | Video Downloader | `video-downloader` |
