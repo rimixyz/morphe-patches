@@ -4,12 +4,32 @@ Guidelines for AI coding agents working in `rimixyz/morphe-patches`.
 
 ## Repository Overview
 
-- Personal collection of patches for [Morphe](https://morphe.software), written in Kotlin (patches) and Java (extensions).
-- **Branches:** develop and test changes on `dev` (pre-releases), then promote to `main` (stable releases) only after verifying on a real device or emulator.
+- Personal collection of Android app & game patches for use with [Morphe](https://morphe.software), written in Kotlin (patches) and Java (extensions).
+- **Branches:** develop and test changes on `dev` (pre-releases), then promote to `main` (stable releases) only after verifying on a real device.
 - **Verification before finishing code changes:**
   - `./gradlew :patches:buildAndroid :patches:test --no-daemon`
   - `node --test .github/scripts/release-notes-generator.test.mjs` (when touching release tooling)
-- **Generated files:** Do **not** manually edit `CHANGELOG.md`, `patches-list.json`, `patches-bundle.json`, or `gradle.properties` in feature/fix PRs — `semantic-release` regenerates them automatically on release.
+  - `python3 -m unittest discover -s .github/scripts -p "test_*.py" -v` (when touching README/PATCHES tooling)
+- **Generated files:** Do **not** manually edit `CHANGELOG.md`, `PATCHES.md`, `patches-list.json`, `patches-bundle.json`, or `gradle.properties` in feature/fix PRs — `semantic-release` regenerates them automatically on release.
+
+---
+
+## README, `PATCHES.md` & Osaka Theme
+
+- Documentation is **English-only** (`README.md` + `PATCHES.md`).
+- **App maintenance tiers** live in `.github/apps-metadata.json`:
+  - Package names listed under `"maintained"` appear in **⭐ Actively Maintained** in `README.md`.
+  - Every other app automatically appears in **📦 One-off / As-is** (with no extra config required when adding a new app).
+  - App icons are fetched from `https://publicmetadata.co.uk/<packageName>`; add an entry under `"iconOverrides"` only if an app lacks a Play Store icon.
+- **Regenerating `README.md` & `PATCHES.md` locally:**
+  ```bash
+  python3 .github/scripts/generate_patches_readme.py rimixyz/morphe-patches main patches-list.json README.md PATCHES.md
+  ```
+- **Osaka banner theme:** `.github/assets/banner-dark.svg` and `.github/assets/banner-light.svg` are generated from `.github/assets/osaka-banner.png`. To swap the mascot artwork, replace `osaka-banner.png` with any transparent PNG and run:
+  ```bash
+  python3 .github/scripts/generate_banner.py
+  ```
+- Follow `NOTICE` Section 7c in branding: refer to this bundle as **`rimixyz's patches`** (*for use with Morphe*), not as an official Morphe product.
 
 ---
 
