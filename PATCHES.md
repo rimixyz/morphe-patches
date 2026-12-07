@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` for **[v1.13.0-dev.1](https://github.com/rimixyz/morphe-patches/releases/tag/v1.13.0-dev.1)** (`dev`)&nbsp;&nbsp;&middot;&nbsp;&nbsp;**60 patches** across **22 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;back to [README](README.md)
+> Generated from `patches-list.json` for **[v1.13.0-dev.2](https://github.com/rimixyz/morphe-patches/releases/tag/v1.13.0-dev.2)** (`dev`)&nbsp;&nbsp;&middot;&nbsp;&nbsp;**61 patches** across **23 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;back to [README](README.md)
 
 ---
 
@@ -17,7 +17,7 @@
 
 | Patch | Details |
 |---|---|
-| <a id="17track-disable-ads-and-tracking"></a>[**Disable ads and tracking**](patches/src/main/kotlin/app/rimixyz/patches/seventrack/DisableAdsAndTrackingPatch.kt) | Blocks all AdMob and Flutter Google Mobile Ads formats, hides the 'Deals' tab and campaign promos, disables Firebase Analytics, Crashlytics, and Facebook SDK auto-tracking, and removes Advertising ID permissions. |
+| <a id="17track-disable-ads-and-tracking"></a>[**Disable ads and tracking**](patches/src/main/kotlin/app/rimixyz/patches/seventrack/DisableAdsAndTrackingPatch.kt) | Blocks all ads, hides the Deals tab and promos, and disables analytics, crash reporting, and advertising ID access. |
 | <a id="17track-fix-firebase-after-re-signing"></a>[**Fix Firebase after re-signing**](patches/src/main/kotlin/app/rimixyz/patches/seventrack/FixFirebaseAfterResignPatch.kt) | Restores the original certificate SHA-1 so Firebase Auth (Google login) and push notifications keep working after the APK is re-signed. |
 
 ---
@@ -35,8 +35,8 @@
 
 | Patch | Details |
 |---|---|
-| <a id="auto-clicker-disable-ads-and-tracking"></a>[**Disable ads and tracking**](patches/src/main/kotlin/app/rimixyz/patches/autoclicker/DisableAdsAndTrackingPatch.kt) | Blocks ads, analytics, crash reporting, and advertising ID access. Auto Clicker requires Accessibility. |
-| <a id="auto-clicker-unlock-pro"></a>[**Unlock Pro**](patches/src/main/kotlin/app/rimixyz/patches/autoclicker/UnlockProPatch.kt) | Unlocks local Pro features and removes ads. Enable Auto Clicker in Accessibility. On Android 17, use Allow restricted settings in the app info menu first if needed. |
+| <a id="auto-clicker-disable-ads-and-tracking"></a>[**Disable ads and tracking**](patches/src/main/kotlin/app/rimixyz/patches/autoclicker/DisableAdsAndTrackingPatch.kt) | Blocks ads, analytics, crash reporting, and advertising ID access. Requires Accessibility (on Android 17, enable Allow restricted settings in app info first if needed). |
+| <a id="auto-clicker-unlock-pro"></a>[**Unlock Pro**](patches/src/main/kotlin/app/rimixyz/patches/autoclicker/UnlockProPatch.kt) | Unlocks local Pro features and removes ads. Requires Accessibility (on Android 17, enable Allow restricted settings in app info first if needed). |
 
 ---
 
@@ -53,8 +53,8 @@
 
 | Patch | Details |
 |---|---|
+| <a id="auto-clicker-for-games-disable-ads"></a>[**Disable ads**](patches/src/main/kotlin/app/rimixyz/patches/autoclickerforgames/RemoveAdsPatch.kt) | Removes ads locally without a purchase. |
 | <a id="auto-clicker-for-games-disable-integrity-check"></a>[**Disable integrity check**](patches/src/main/kotlin/app/rimixyz/patches/autoclickerforgames/DisableIntegrityCheckPatch.kt) | Prevents the splash-screen integrity dialog ("corrupted file") on patched builds. |
-| <a id="auto-clicker-for-games-remove-ads"></a>[**Remove Ads**](patches/src/main/kotlin/app/rimixyz/patches/autoclickerforgames/RemoveAdsPatch.kt) | Grants the paid remove-ads entitlement the app reads locally (no purchase required). |
 
 ---
 
@@ -71,9 +71,9 @@
 
 | Patch | Details |
 |---|---|
-| <a id="cleanx-disable-pairip-license-check"></a>[**Disable PairIP license check**](patches/src/main/kotlin/app/rimixyz/patches/cleanx/DisablePairIpLicenseCheckPatch.kt) | Neutralizes the PairIP license check so the re-signed APK can start, without removing its components. |
-| <a id="cleanx-hide-trial-banner"></a>[**Hide trial banner**](patches/src/main/kotlin/app/rimixyz/patches/cleanx/HideTrialBannerPatch.kt) | Hides the free-trial upsell pill on the home screen and the pro card in Settings. |
-| <a id="cleanx-unlock-premium"></a>[**Unlock premium**](patches/src/main/kotlin/app/rimixyz/patches/cleanx/UnlockPremiumPatch.kt) | Grants the local premium state the app reads for its paywall and gated features (deleting photos, videos, apps, contacts and emails, swipe clean, video compression). |
+| <a id="cleanx-disable-pairip-license-check"></a>[**Disable PairIP license check**](patches/src/main/kotlin/app/rimixyz/patches/cleanx/DisablePairIpLicenseCheckPatch.kt) | Bypasses the PairIP license check so the patched APK can launch normally. |
+| <a id="cleanx-hide-trial-banner"></a>[**Hide trial banner**](patches/src/main/kotlin/app/rimixyz/patches/cleanx/HideTrialBannerPatch.kt) | Hides the free-trial banner on the home screen and the Pro card in Settings. |
+| <a id="cleanx-unlock-premium"></a>[**Unlock premium**](patches/src/main/kotlin/app/rimixyz/patches/cleanx/UnlockPremiumPatch.kt) | Unlocks premium features locally, including swipe clean, video compression, and photo, video, app, contact, and email cleanup. |
 
 ---
 
@@ -90,7 +90,7 @@
 
 | Patch | Details |
 |---|---|
-| <a id="daylio-unlock-premium"></a>[**Unlock premium**](patches/src/main/kotlin/app/rimixyz/patches/daylio/UnlockPremiumPatch.kt) | Unlocks all premium features in Daylio by forcing the local premium state the app checks. |
+| <a id="daylio-unlock-premium"></a>[**Unlock premium**](patches/src/main/kotlin/app/rimixyz/patches/daylio/UnlockPremiumPatch.kt) | Unlocks all premium features locally. |
 
 ---
 
@@ -107,7 +107,7 @@
 
 | Patch | Details |
 |---|---|
-| <a id="easy-voice-recorder-unlock-pro"></a>[**Unlock Pro**](patches/src/main/kotlin/app/rimixyz/patches/easyvoicerecorder/UnlockProPatch.kt) | Unlocks all Pro features in Easy Voice Recorder by forcing the local Pro state the app checks. Note: downloading the transcription model does not work. |
+| <a id="easy-voice-recorder-unlock-pro"></a>[**Unlock Pro**](patches/src/main/kotlin/app/rimixyz/patches/easyvoicerecorder/UnlockProPatch.kt) | Unlocks all Pro features locally. Note: downloading the transcription model does not work. |
 
 ---
 
@@ -124,9 +124,9 @@
 
 | Patch | Details |
 |---|---|
-| <a id="habitnow-bypass-pairip-protection"></a>[**Bypass PairIP protection**](patches/src/main/kotlin/app/rimixyz/patches/habitnow/BypassPairIpPatch.kt) | Restores the obfuscated runtime values and disables the PairIP virtual machine. |
+| <a id="habitnow-bypass-pairip-protection"></a>[**Bypass PairIP protection**](patches/src/main/kotlin/app/rimixyz/patches/habitnow/BypassPairIpPatch.kt) | Bypasses PairIP protection so the patched APK can launch normally. |
 | <a id="habitnow-disable-analytics-and-tracking"></a>[**Disable analytics and tracking**](patches/src/main/kotlin/app/rimixyz/patches/habitnow/DisableAnalyticsAndTrackingPatch.kt) | Disables Firebase Analytics and Crashlytics collection and removes advertising ID permissions. |
-| <a id="habitnow-unlock-premium"></a>[**Unlock premium**](patches/src/main/kotlin/app/rimixyz/patches/habitnow/UnlockPremiumPatch.kt) | Grants the local premium state the app reads for its paid features. |
+| <a id="habitnow-unlock-premium"></a>[**Unlock premium**](patches/src/main/kotlin/app/rimixyz/patches/habitnow/UnlockPremiumPatch.kt) | Unlocks all premium features locally. |
 
 ---
 
@@ -143,7 +143,7 @@
 
 | Patch | Details |
 |---|---|
-| <a id="libra-weight-manager-unlock-pro"></a>[**Unlock Pro**](patches/src/main/kotlin/app/rimixyz/patches/libra/UnlockProPatch.kt) | Grants the Pro entitlement locally (including ad-free) by marking the RevenueCat entitlements as active. |
+| <a id="libra-weight-manager-unlock-pro"></a>[**Unlock Pro**](patches/src/main/kotlin/app/rimixyz/patches/libra/UnlockProPatch.kt) | Unlocks Pro features and removes ads locally. |
 
 ---
 
@@ -160,7 +160,7 @@
 
 | Patch | Details |
 |---|---|
-| <a id="lollipop-screen-recorder-unlock-pro"></a>[**Unlock Pro**](patches/src/main/kotlin/app/rimixyz/patches/lollipopscreenrecorder/UnlockProPatch.kt) | Unlocks Pro features in Lollipop Screen Recorder by forcing the local paid state the app checks. |
+| <a id="lollipop-screen-recorder-unlock-pro"></a>[**Unlock Pro**](patches/src/main/kotlin/app/rimixyz/patches/lollipopscreenrecorder/UnlockProPatch.kt) | Unlocks Pro features locally. |
 
 ---
 
@@ -177,11 +177,11 @@
 
 | Patch | Details |
 |---|---|
-| <a id="mytherapy-disable-all-ads"></a>[**Disable all ads**](patches/src/main/kotlin/app/rimixyz/patches/mytherapy/DisableAllAdsPatch.kt) | Blocks all ad formats (banner, native, interstitial and rewarded), stops Mobile Ads/mediation SDK initialization, and skips UMP ad consent prompts. |
-| <a id="mytherapy-disable-analytics-and-tracking"></a>[**Disable analytics and tracking**](patches/src/main/kotlin/app/rimixyz/patches/mytherapy/DisableAnalyticsAndTrackingPatch.kt) | Disables Firebase Analytics, AppsFlyer attribution, Sentry diagnostics, internal analytics tracking, and removes Advertising ID permissions. |
-| <a id="mytherapy-disable-pairip-license-check"></a>[**Disable PairIP license check**](patches/src/main/kotlin/app/rimixyz/patches/mytherapy/DisablePairIpLicenseCheckPatch.kt) | Neutralizes the PairIP license check so the re-signed APK can start, without removing its components. |
+| <a id="mytherapy-disable-all-ads"></a>[**Disable all ads**](patches/src/main/kotlin/app/rimixyz/patches/mytherapy/DisableAllAdsPatch.kt) | Blocks all ad formats (banner, native, interstitial, and rewarded), prevents ad SDK initialization, and skips ad consent prompts. |
+| <a id="mytherapy-disable-analytics-and-tracking"></a>[**Disable analytics and tracking**](patches/src/main/kotlin/app/rimixyz/patches/mytherapy/DisableAnalyticsAndTrackingPatch.kt) | Disables analytics, attribution, crash diagnostics, and advertising ID permissions. |
+| <a id="mytherapy-disable-pairip-license-check"></a>[**Disable PairIP license check**](patches/src/main/kotlin/app/rimixyz/patches/mytherapy/DisablePairIpLicenseCheckPatch.kt) | Bypasses the PairIP license check so the patched APK can launch normally. |
 | <a id="mytherapy-local-backup-and-restore"></a>[**Local backup and restore**](patches/src/main/kotlin/app/rimixyz/patches/mytherapy/LocalBackupPatch.kt) | Adds a Local Backup & Restore item to Settings to export/restore local .zip backups (with automatic rollback) and import official MyTherapy Archive CSV history. |
-| <a id="mytherapy-unlock-plus-benefits"></a>[**Unlock Plus benefits**](patches/src/main/kotlin/app/rimixyz/patches/mytherapy/UnlockPlusBenefitsPatch.kt) | Grants the local Plus state the app reads for ad-free access, extra calendar days and the PDF entry point. |
+| <a id="mytherapy-unlock-plus-benefits"></a>[**Unlock Plus benefits**](patches/src/main/kotlin/app/rimixyz/patches/mytherapy/UnlockPlusBenefitsPatch.kt) | Unlocks local Plus benefits, including ad-free access, extended calendar history, and PDF export. |
 
 ---
 
@@ -199,16 +199,16 @@
 | Patch | Details |
 |---|---|
 | <a id="new-star-soccer-convert-iap-items-to-star-bux"></a>[**Convert IAP items to Star Bux**](patches/src/main/kotlin/app/rimixyz/patches/newstarsoccer/InGameEconomyPatch.kt) | Converts real-money boots, Super NRG drinks, and Pro/Expert agents and trainers into Star Bux purchases in both modern and classic UI, and replaces the dead Buy Bux redirect with an in-game insufficient-funds banner. |
-| <a id="new-star-soccer-disable-ads"></a>[**Disable ads**](patches/src/main/kotlin/app/rimixyz/patches/newstarsoccer/DisableAdsPatch.kt) | Blocks AdMob and DT Exchange/Fyber interstitial ads, removes the built-in promo interstitial, and hides the promotional "Games we like" button while keeping opt-in rewarded videos. |
-| <a id="new-star-soccer-disable-analytics-and-tracking"></a>[**Disable analytics and tracking**](patches/src/main/kotlin/app/rimixyz/patches/newstarsoccer/DisableAnalyticsAndTrackingPatch.kt) | Disables Firebase Analytics, Flurry analytics and startup measurement, and removes Advertising ID permissions. |
+| <a id="new-star-soccer-disable-ads"></a>[**Disable ads**](patches/src/main/kotlin/app/rimixyz/patches/newstarsoccer/DisableAdsPatch.kt) | Blocks interstitial and promo ads and hides the "Games we like" button while keeping opt-in rewarded videos. |
+| <a id="new-star-soccer-disable-analytics-and-tracking"></a>[**Disable analytics and tracking**](patches/src/main/kotlin/app/rimixyz/patches/newstarsoccer/DisableAnalyticsAndTrackingPatch.kt) | Disables analytics, startup telemetry, and advertising ID permissions. |
 | <a id="new-star-soccer-disable-google-play-games"></a>[**Disable Google Play Games**](patches/src/main/kotlin/app/rimixyz/patches/newstarsoccer/DisableGooglePlayGamesPatch.kt) | Disables broken Google Play Games auto-sign-in on re-signed APKs and hides the dead Play Games button on the Career screen (modern and classic UI). |
-| <a id="new-star-soccer-disable-remote-config-and-cloud-overrides"></a>[**Disable remote config and cloud overrides**](patches/src/main/kotlin/app/rimixyz/patches/newstarsoccer/DisableCloudOverridesPatch.kt) | Freezes the in-game Cloud/DLC/Cohort override system so remote updates and cached DLC files can never overwrite local patched assets or TweakValues, and speeds up startup. |
+| <a id="new-star-soccer-disable-remote-config-and-cloud-overrides"></a>[**Disable remote config and cloud overrides**](patches/src/main/kotlin/app/rimixyz/patches/newstarsoccer/DisableCloudOverridesPatch.kt) | Blocks remote config and cached DLC overrides so local patches are never overwritten, and speeds up startup. |
 | <a id="new-star-soccer-disable-retention-notifications"></a>[**Disable retention notifications**](patches/src/main/kotlin/app/rimixyz/patches/newstarsoccer/DisableRetentionNotificationsPatch.kt) | Prevents the game from scheduling local "come back and play" reminder notifications whenever it goes to the background. |
 | <a id="new-star-soccer-enhanced-replays-and-mp4gif-export"></a>[**Enhanced replays and MP4/GIF export**](patches/src/main/kotlin/app/rimixyz/patches/newstarsoccer/EnhancedReplaysPatch.kt) | Adds a Replay Studio button during goal replays to customize playback speed, loop, slow-mo overlays, all-chance replays, and export clean HUD-free MP4 videos or animated GIFs. |
 | <a id="new-star-soccer-fix-text-input-backspace"></a>[**Fix text input backspace**](patches/src/main/kotlin/app/rimixyz/patches/newstarsoccer/FixTextInputBackspacePatch.kt) | Fixes backspace when typing names in the game by using the in-game keyboard, which has a working delete button. |
 | <a id="new-star-soccer-retro-season-selector"></a>[**Retro season selector**](patches/src/main/kotlin/app/rimixyz/patches/newstarsoccer/RetroSeasonSelectorPatch.kt) | Prompts to choose a historical club database (2011–2026) bundled in the APK whenever you start a new career. Existing careers are unaffected. |
 | <a id="new-star-soccer-save-backup-and-restore"></a>[**Save backup and restore**](patches/src/main/kotlin/app/rimixyz/patches/newstarsoccer/SaveBackupPatch.kt) | Adds a Backup button to the Career screen (modern and classic UI) to export and restore your full save via the system file picker, with automatic rollback protection. |
-| <a id="new-star-soccer-unlock-pro-features"></a>[**Unlock Pro features**](patches/src/main/kotlin/app/rimixyz/patches/newstarsoccer/UnlockProPatch.kt) | Unlocks the Pro license, ad removal, pitches/weather and special balls by setting the local license flags the game checks. |
+| <a id="new-star-soccer-unlock-pro-features"></a>[**Unlock Pro features**](patches/src/main/kotlin/app/rimixyz/patches/newstarsoccer/UnlockProPatch.kt) | Unlocks the Pro license, ad removal, pitches/weather, and special balls locally. |
 
 ---
 
@@ -225,9 +225,9 @@
 
 | Patch | Details |
 |---|---|
-| <a id="notisave-disable-ads-and-tracking"></a>[**Disable ads and tracking**](patches/src/main/kotlin/app/rimixyz/patches/notisave/DisableAdsAndTrackingPatch.kt) | Blocks ads, disables Blytics, Singular, Firebase Analytics and AppMetrica activation, and prevents Advertising ID lookups. |
-| <a id="notisave-translate-to-brazilian-portuguese"></a>[**Translate to Brazilian Portuguese**](patches/src/main/kotlin/app/rimixyz/patches/notisave/TranslatePortuguesePatch.kt) | Adds Brazilian Portuguese translations for Notisave when the device language is Portuguese (Brazil). |
-| <a id="notisave-unlock-premium"></a>[**Unlock premium**](patches/src/main/kotlin/app/rimixyz/patches/notisave/UnlockPremiumPatch.kt) | Grants the local premium state the app reads for its paywall, VIP support, settings locks and ad-free UI. |
+| <a id="notisave-disable-ads-and-tracking"></a>[**Disable ads and tracking**](patches/src/main/kotlin/app/rimixyz/patches/notisave/DisableAdsAndTrackingPatch.kt) | Blocks ads, disables analytics and tracking SDKs, and prevents advertising ID lookups. |
+| <a id="notisave-translate-to-brazilian-portuguese"></a>[**Translate to Brazilian Portuguese**](patches/src/main/kotlin/app/rimixyz/patches/notisave/TranslatePortuguesePatch.kt) | Adds Brazilian Portuguese translations when the device language is set to Portuguese (Brazil). |
+| <a id="notisave-unlock-premium"></a>[**Unlock premium**](patches/src/main/kotlin/app/rimixyz/patches/notisave/UnlockPremiumPatch.kt) | Unlocks premium features, locked settings, and the ad-free UI locally. |
 
 ---
 
@@ -261,8 +261,8 @@
 
 | Patch | Details |
 |---|---|
-| <a id="recover-deleted-messages-disable-pairip-license-check"></a>[**Disable PairIP license check**](patches/src/main/kotlin/app/rimixyz/patches/recoverdeletedmessages/DisablePairIpLicenseCheckPatch.kt) | Neutralizes the PairIP license check so the re-signed APK can start, without removing its components. |
-| <a id="recover-deleted-messages-unlock-premium"></a>[**Unlock premium**](patches/src/main/kotlin/app/rimixyz/patches/recoverdeletedmessages/UnlockPremiumPatch.kt) | Grants the local premium state the app reads for the VIP paywall and the paid remove-ads entitlement. |
+| <a id="recover-deleted-messages-disable-pairip-license-check"></a>[**Disable PairIP license check**](patches/src/main/kotlin/app/rimixyz/patches/recoverdeletedmessages/DisablePairIpLicenseCheckPatch.kt) | Bypasses the PairIP license check so the patched APK can launch normally. |
+| <a id="recover-deleted-messages-unlock-premium"></a>[**Unlock premium**](patches/src/main/kotlin/app/rimixyz/patches/recoverdeletedmessages/UnlockPremiumPatch.kt) | Unlocks VIP features and removes ads locally. |
 
 ---
 
@@ -279,8 +279,25 @@
 
 | Patch | Details |
 |---|---|
-| <a id="retro-bowl-free-coaching-credits"></a>[**Free Coaching Credits**](patches/src/main/kotlin/app/rimixyz/patches/retrobowl/FreeCoachingCreditsPatch.kt) | Gives you the paid Coaching Credit packs for free. |
+| <a id="retro-bowl-free-coaching-credits"></a>[**Free Coaching Credits**](patches/src/main/kotlin/app/rimixyz/patches/retrobowl/FreeCoachingCreditsPatch.kt) | Grants the paid Coaching Credit packs automatically each time the game launches. |
 | <a id="retro-bowl-unlock-full-version"></a>[**Unlock Full Version**](patches/src/main/kotlin/app/rimixyz/patches/retrobowl/UnlockFullVersionPatch.kt) | Unlocks the Full Version (Unlimited) for free: team and player editor, weather effects, kickoff returns and 25 Coaching Credits. |
+
+---
+
+## TDM (com.tdm.manager)
+
+<img src="https://publicmetadata.co.uk/com.tdm.manager" width="48" height="48" align="top" alt="">
+
+**Status:** 📦 One-off / As-is&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Play Store](https://play.google.com/store/apps/details?id=com.tdm.manager)
+
+**Supported versions:**
+
+| 2.2.4 |
+| :---: |
+
+| Patch | Details |
+|---|---|
+| <a id="tdm-unlock-premium"></a>[**Unlock premium**](patches/src/main/kotlin/app/rimixyz/patches/tdm/UnlockPremiumPatch.kt) | Unlocks the local premium state (permanent ad-free, no subscription required). |
 
 ---
 
@@ -316,7 +333,7 @@
 | Patch | Details |
 |---|---|
 | <a id="the-couple-days-in-love-hide-trial-dialog"></a>[**Hide trial dialog**](patches/src/main/kotlin/app/rimixyz/patches/thedaycouple/UnlockPremiumPatch.kt) | Hides the subscription free-trial dialog shown when entering the app. |
-| <a id="the-couple-days-in-love-unlock-premium"></a>[**Unlock premium**](patches/src/main/kotlin/app/rimixyz/patches/thedaycouple/UnlockPremiumPatch.kt) | Unlocks the Premium and Premium Plus states the app checks locally, including legacy feature gates and the digital album quota. |
+| <a id="the-couple-days-in-love-unlock-premium"></a>[**Unlock premium**](patches/src/main/kotlin/app/rimixyz/patches/thedaycouple/UnlockPremiumPatch.kt) | Unlocks Premium and Premium Plus features locally, including legacy features and the digital album quota. |
 
 ---
 
@@ -333,8 +350,8 @@
 
 | Patch | Details |
 |---|---|
-| <a id="the-day-before-remove-ads"></a>[**Remove ads**](patches/src/main/kotlin/app/rimixyz/patches/thedaybefore/RemoveAdsPatch.kt) | Removes ads by forcing the local remove-ads state that the app checks (sold separately as a one-time purchase). |
-| <a id="the-day-before-unlock-premium"></a>[**Unlock premium**](patches/src/main/kotlin/app/rimixyz/patches/thedaybefore/UnlockPremiumPatch.kt) | Unlocks the premium subscription state (basic entitlement) the app checks through RevenueCat. |
+| <a id="the-day-before-remove-ads"></a>[**Remove ads**](patches/src/main/kotlin/app/rimixyz/patches/thedaybefore/RemoveAdsPatch.kt) | Removes ads locally (unlocks the separate one-time ad-removal upgrade). |
+| <a id="the-day-before-unlock-premium"></a>[**Unlock premium**](patches/src/main/kotlin/app/rimixyz/patches/thedaybefore/UnlockPremiumPatch.kt) | Unlocks premium subscription features locally. |
 
 ---
 
@@ -351,7 +368,7 @@
 
 | Patch | Details |
 |---|---|
-| <a id="video-downloader-unlock-premium"></a>[**Unlock premium**](patches/src/main/kotlin/app/rimixyz/patches/videodownloader/UnlockPremiumPatch.kt) | Grants the local premium/ad-free entitlement state the app reads (VIP banner locked until payment). |
+| <a id="video-downloader-unlock-premium"></a>[**Unlock premium**](patches/src/main/kotlin/app/rimixyz/patches/videodownloader/UnlockPremiumPatch.kt) | Unlocks premium features, hides the VIP banner, and removes banner ads. |
 
 ---
 
@@ -368,8 +385,8 @@
 
 | Patch | Details |
 |---|---|
-| <a id="wrestling-revolution-remove-yodo1-ads-and-analytics"></a>[**Remove Yodo1 ads and analytics**](patches/src/main/kotlin/app/rimixyz/patches/wrestlingrevolution/RemoveYodo1AdsAndAnalyticsPatch.kt) | Suppresses Yodo1 MAS banners, interstitials, rewarded videos, app-open ads (including SDK init preloads), and stops the bundled ThinkingData analytics tracker (c1.yodo1.com). Rewarded flows still grant their in-game reward. |
-| <a id="wrestling-revolution-unlock-pro"></a>[**Unlock Pro**](patches/src/main/kotlin/app/rimixyz/patches/wrestlingrevolution/UnlockProPatch.kt) | Grants the Pro license locally by injecting a synthetic purchase into the Distriqt billing events. Unlocks the editor and the full career content. |
+| <a id="wrestling-revolution-disable-ads-and-tracking"></a>[**Disable ads and tracking**](patches/src/main/kotlin/app/rimixyz/patches/wrestlingrevolution/RemoveYodo1AdsAndAnalyticsPatch.kt) | Blocks all ads (while still granting in-game rewards) and disables bundled analytics tracking. |
+| <a id="wrestling-revolution-unlock-pro"></a>[**Unlock Pro**](patches/src/main/kotlin/app/rimixyz/patches/wrestlingrevolution/UnlockProPatch.kt) | Unlocks the Pro license locally, including the editor and full career content. |
 
 ---
 
@@ -386,11 +403,11 @@
 
 | Patch | Details |
 |---|---|
-| <a id="xrecorder-disable-ads"></a>[**Disable ads**](patches/src/main/kotlin/app/rimixyz/patches/xrecorder/DisableAdsPatch.kt) | Blocks ads that appear when opening XRecorder. |
+| <a id="xrecorder-disable-ads"></a>[**Disable ads**](patches/src/main/kotlin/app/rimixyz/patches/xrecorder/DisableAdsPatch.kt) | Blocks app-open ads. |
 | <a id="xrecorder-disable-analytics-and-tracking"></a>[**Disable analytics and tracking**](patches/src/main/kotlin/app/rimixyz/patches/xrecorder/DisableAnalyticsAndTrackingPatch.kt) | Disables Firebase Analytics, Crashlytics, and advertising ID permissions. |
-| <a id="xrecorder-disable-receipt-upload"></a>[**Disable receipt upload**](patches/src/main/kotlin/app/rimixyz/patches/xrecorder/DisableReceiptUploadPatch.kt) | Blocks subscription token uploads. Server-side entitlements stay unchanged. |
+| <a id="xrecorder-disable-receipt-upload"></a>[**Disable receipt upload**](patches/src/main/kotlin/app/rimixyz/patches/xrecorder/DisableReceiptUploadPatch.kt) | Experimental: blocks subscription token uploads. Server-side entitlements remain unchanged. |
 | <a id="xrecorder-disable-remote-config"></a>[**Disable remote config**](patches/src/main/kotlin/app/rimixyz/patches/xrecorder/DisableRemoteConfigPatch.kt) | Blocks Firebase Remote Config overrides for ads and the server address. |
-| <a id="xrecorder-unlock-pro"></a>[**Unlock Pro**](patches/src/main/kotlin/app/rimixyz/patches/xrecorder/UnlockProPatch.kt) | Unlocks local Pro tools and ad-free mode. AI and credits still require server validation. Known issue: the Edit tab closed during testing on a Galaxy A15. |
+| <a id="xrecorder-unlock-pro"></a>[**Unlock Pro**](patches/src/main/kotlin/app/rimixyz/patches/xrecorder/UnlockProPatch.kt) | Unlocks local Pro tools and ad-free mode. AI features and credits still require server validation. Known issue: the Edit tab may crash on some devices. |
 
 ---
 
@@ -407,11 +424,11 @@
 
 | Patch | Details |
 |---|---|
-| <a id="yourlife-simulator-free-store"></a>[**Free store**](patches/src/main/kotlin/app/rimixyz/patches/yourlife/FreeStorePatch.kt) | Makes every store item free: Play purchases are granted locally without a real purchase, and diamond-priced items skip the balance check and server confirmation. Do not combine with Remove paid content — choose one profile. |
-| <a id="yourlife-simulator-remove-login"></a>[**Remove login**](patches/src/main/kotlin/app/rimixyz/patches/yourlife/BypassLoginPatch.kt) | Skips the account sign-in gate so the game opens without a Firebase account (intro and character creation entry are bypassed too; cloud save by account will not resolve). |
-| <a id="yourlife-simulator-remove-paid-content"></a>[**Remove paid content**](patches/src/main/kotlin/app/rimixyz/patches/yourlife/RemovePaidPatch.kt) | Raw game: empties the store, disables Play and diamond purchases, and stops rewarded ads. Paid content stays locked instead of being granted. Do not combine with Unlock premium or Free store. |
+| <a id="yourlife-simulator-free-store"></a>[**Free store**](patches/src/main/kotlin/app/rimixyz/patches/yourlife/FreeStorePatch.kt) | Makes all store items free locally (both real-money and diamond items). Do not combine with Remove paid content. |
+| <a id="yourlife-simulator-remove-login"></a>[**Remove login**](patches/src/main/kotlin/app/rimixyz/patches/yourlife/BypassLoginPatch.kt) | Skips the sign-in screen so the game opens without an account (disables account cloud saves). |
+| <a id="yourlife-simulator-remove-paid-content"></a>[**Remove paid content**](patches/src/main/kotlin/app/rimixyz/patches/yourlife/RemovePaidPatch.kt) | Empties the store, disables purchases, and stops rewarded ads so paid content stays locked. Do not combine with Unlock premium, Free store, or Unlock all trips. |
 | <a id="yourlife-simulator-unlock-all-trips"></a>[**Unlock all trips**](patches/src/main/kotlin/app/rimixyz/patches/yourlife/UnlockPremiumPatch.kt) | Counts every trip as owned, raising the passport stamps and the shop prestige travel score. Do not combine with Remove paid content. |
-| <a id="yourlife-simulator-unlock-premium"></a>[**Unlock premium**](patches/src/main/kotlin/app/rimixyz/patches/yourlife/UnlockPremiumPatch.kt) | Unlocks the paid states the app checks locally: ad-free and rewarded ads (no-ads product and forever pass), double speed forever, and owned fin packs. Do not combine with Remove paid content — choose one profile. |
+| <a id="yourlife-simulator-unlock-premium"></a>[**Unlock premium**](patches/src/main/kotlin/app/rimixyz/patches/yourlife/UnlockPremiumPatch.kt) | Unlocks ad-free mode (including instant rewards), permanent 2x speed, and paid finance/admin packs. Do not combine with Remove paid content. |
 
 ---
 

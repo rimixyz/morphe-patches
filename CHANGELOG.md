@@ -1,3 +1,13 @@
+# 🚀 v1.13.0-dev.2 — 2026-12-07
+
+## ✨ New Features
+
+- 📥 **TDM** `v2.2.4` — Unlock Premium & Permanent Ad-Free
+
+---
+
+🔗 **Full Changelog:** [`v1.13.0-dev.1...v1.13.0-dev.2`](https://github.com/rimixyz/morphe-patches/compare/v1.13.0-dev.1...v1.13.0-dev.2)
+
 # 🚀 v1.13.0-dev.1 — 2026-12-07
 
 ## ✨ New Features
