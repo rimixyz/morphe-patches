@@ -20,7 +20,7 @@ private const val RETURN_VOID = "return-void"
 @Suppress("unused")
 val disableAdsInNssPatch = patch(
     name = "Disable ads",
-    description = "Blocks AdMob and DT Exchange/Fyber interstitial ads, removes the built-in promo interstitial, and hides the promotional \"Games we like\" button while keeping opt-in rewarded videos.",
+    description = "Blocks interstitial and promo ads and hides the \"Games we like\" button while keeping opt-in rewarded videos.",
     default = true,
 ) {
     compatibleWith(COMPATIBILITY_NEWSTARSOCCER)

@@ -55,7 +55,7 @@ import com.android.tools.smali.dexlib2.immutable.instruction.ImmutableInstructio
 @Suppress("unused")
 val unlockPremiumInDaylioPatch = patch(
     name = "Unlock premium",
-    description = "Unlocks all premium features in Daylio by forcing the local premium state the app checks.",
+    description = "Unlocks all premium features locally.",
     default = true,
 ) {
     compatibleWith(COMPATIBILITY_DAYLIO)

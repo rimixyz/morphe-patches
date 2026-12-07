@@ -37,7 +37,11 @@ Guidelines for AI coding agents working in `rimixyz/morphe-patches`.
 ## Patch Conventions & New App Checklist
 
 - **Shared utilities:** always declare app targets in `patches/src/main/kotlin/app/rimixyz/patches/shared/Constants.kt` (`COMPATIBILITY_*`) and reuse the shared helpers (`TargetGuard.kt` / `verifyTarget`, `ManifestUtils.kt`, `PatchUtils.kt`) instead of duplicating boilerplate.
-- **User-facing strings:** write patch names and descriptions in clear, concise **English** (they appear directly in Morphe Manager and `PATCHES.md`).
+- **User-facing names & descriptions** (shown directly in Morphe Manager and `PATCHES.md`):
+  - Use **English**, sentence case, and imperative verbs for patch names (`Unlock premium`, `Unlock Pro`, `Disable ads`, `Disable ads and tracking`, `Disable analytics and tracking`, `Disable PairIP license check`, `Hide <UI element>`). Never put internal SDK names in patch names.
+  - Keep descriptions user-focused and concise (1–2 short sentences, ideally ≤ 140 characters). Put SDK/class/reverse-engineering details in Kotlin KDoc comments, not user-facing descriptions.
+  - Do not repeat the app name inside the description, and never mention personal device models in known issues.
+  - End descriptions with a period, use the Oxford comma (`A, B, and C`), keep `advertising ID` lowercase and `Pro` capitalized, and explicitly note `Experimental:` patches or mutually exclusive patches.
 - **Bundle integrity:** `PatchBundleIntegrityTest.kt` validates the compiled patch bundle — always run `./gradlew :patches:buildAndroid :patches:test --no-daemon` before finishing.
 - **Checklist when adding a new app:**
   1. Add `COMPATIBILITY_*` in `Constants.kt` and the app's patches under `patches/src/main/kotlin/app/rimixyz/patches/<app>/`.

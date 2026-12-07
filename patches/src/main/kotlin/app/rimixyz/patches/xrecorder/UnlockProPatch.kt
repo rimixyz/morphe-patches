@@ -32,8 +32,7 @@ import app.rimixyz.patches.shared.verifyTarget
 @Suppress("unused")
 val unlockProInXRecorderPatch = patch(
     name = "Unlock Pro",
-    description = "Unlocks local Pro tools and ad-free mode. AI and credits still require server validation. " +
-        "Known issue: the Edit tab closed during testing on a Galaxy A15.",
+    description = "Unlocks local Pro tools and ad-free mode. AI features and credits still require server validation. Known issue: the Edit tab may crash on some devices.",
     default = true,
 ) {
     compatibleWith(COMPATIBILITY_XRECORDER)

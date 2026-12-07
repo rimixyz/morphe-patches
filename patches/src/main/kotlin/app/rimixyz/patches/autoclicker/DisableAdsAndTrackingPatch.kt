@@ -75,8 +75,7 @@ private fun Method.hasAnalyticsEvent() =
 @Suppress("unused")
 val disableAdsAndTrackingPatch = patch(
     name = "Disable ads and tracking",
-    description = "Blocks ads, analytics, crash reporting, and advertising ID access. " +
-        "Auto Clicker requires Accessibility.",
+    description = "Blocks ads, analytics, crash reporting, and advertising ID access. Requires Accessibility (on Android 17, enable Allow restricted settings in app info first if needed).",
     default = true,
 ) {
     compatibleWith(COMPATIBILITY_AUTOCLICKER)

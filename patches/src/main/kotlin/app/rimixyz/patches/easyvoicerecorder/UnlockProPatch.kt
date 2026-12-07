@@ -34,7 +34,7 @@ import app.rimixyz.patches.shared.verifyTarget
 @Suppress("unused")
 val unlockProPatch = patch(
     name = "Unlock Pro",
-    description = "Unlocks all Pro features in Easy Voice Recorder by forcing the local Pro state the app checks. Note: downloading the transcription model does not work.",
+    description = "Unlocks all Pro features locally. Note: downloading the transcription model does not work.",
     default = true,
 ) {
     compatibleWith(COMPATIBILITY_EASY_VOICE_RECORDER)
