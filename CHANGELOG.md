@@ -1,3 +1,9 @@
+## [1.12.0-dev.2](https://github.com/rimixyz/morphe-patches/compare/v1.12.0-dev.1...v1.12.0-dev.2) (2026-12-07)
+
+### ✨ New Features
+
+* add Easy Voice Recorder 3.1.0 support with Unlock Pro patch ([544030e](https://github.com/rimixyz/morphe-patches/commit/544030eeab4755ab92dae2dc1082078bcb9a250f))
+
 ## [1.12.0-dev.1](https://github.com/rimixyz/morphe-patches/compare/v1.11.0...v1.12.0-dev.1) (2026-12-07)
 
 ### ✨ New Features

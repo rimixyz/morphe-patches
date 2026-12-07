@@ -38,7 +38,7 @@ Click the button below to add this source directly in **Morphe Manager**, or pas
 ## 🩹 Patches
 
 <!-- PATCHES_START -->
-> **[v1.12.0-dev.1](https://github.com/rimixyz/morphe-patches/releases/tag/v1.12.0-dev.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;57 patches total
+> **[v1.12.0-dev.2](https://github.com/rimixyz/morphe-patches/releases/tag/v1.12.0-dev.2)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;58 patches total
 <details>
 <summary>📦 HabitNow&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
@@ -344,6 +344,23 @@ Click the button below to add this source directly in **Morphe Manager**, or pas
 |----------|----------------|-----------|
 | [Remove ads](#remove-ads) | Removes ads by forcing the local remove-ads state that the app checks (sold separately as a one-time purchase). |  |
 | [Unlock premium](#unlock-premium) | Unlocks the premium subscription state (basic entitlement) the app checks through RevenueCat. |  |
+
+</details>
+
+<details>
+<summary>📦 Easy Voice Recorder&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
+<br>
+
+**Package name:** `com.coffeebeanventures.easyvoicerecorder`
+
+**🎯 Supported versions:**
+
+| 3.1.0 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Unlock Pro](#unlock-pro) | Unlocks all Pro features in Easy Voice Recorder by forcing the local Pro state the app checks. Not tested on a real device yet, but very likely to work. |  |
 
 </details>
 
