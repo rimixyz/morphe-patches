@@ -92,7 +92,7 @@ private const val LOAD_STORE_SYNTHESIS = """
 val unlockFullVersionPatch = patch(
     name = "Unlock Full Version",
     description = "Unlocks the Full Version (Unlimited) for free: team and player editor, weather effects, " +
-        "kickoff returns and 25 Coaching Credits. Verified working in an emulator.",
+        "kickoff returns and 25 Coaching Credits.",
     default = true,
 ) {
     compatibleWith(COMPATIBILITY_RETRO_BOWL)
