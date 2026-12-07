@@ -52,6 +52,14 @@ internal object QueryProductDetailsFingerprint : Fingerprint(
     ),
 )
 
+/** Consome uma compra na Play. Substituído por resposta de sucesso sintética. */
+internal object ConsumeProductFingerprint : Fingerprint(
+    definingClass = "Lcom/newstargames/retrobowl/GooglePlayBillingService;",
+    name = "consumeProduct",
+    returnType = "V",
+    parameters = listOf("Ljava/lang/String;"),
+)
+
 internal object VerifyPurchaseFingerprint : Fingerprint(
     definingClass = "Lcom/newstargames/retrobowl/RunnerBillingSecurity;",
     name = "verifyPurchase",

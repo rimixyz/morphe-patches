@@ -29,7 +29,7 @@ private const val FAKE_JSON =
         "\"developerPayload\":\"\"}"
 
 /** Substitui o corpo inteiro do método por [smali] com [registerCount] explícito. */
-private fun MutableMethod.replaceBody(registerCount: Int, smali: String) {
+internal fun MutableMethod.replaceBody(registerCount: Int, smali: String) {
     val clazz = mutableClassDefBy(definingClass)
     val replacement = ImmutableMethod(
         definingClass,

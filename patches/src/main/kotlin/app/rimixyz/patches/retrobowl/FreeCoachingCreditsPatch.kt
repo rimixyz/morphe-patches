@@ -22,18 +22,18 @@ private fun fakeCredit(sku: String) =
 /**
  * Coaching Credits sem pagar, também sem depender da Play.
  *
- * Emite diretamente o evento 12010 com as compras de créditos e, em seguida,
- * o evento 12007 de "consume OK" para cada uma — o runner concede os créditos
- * ao processar essa resposta.
+ * Emite o evento 12010 com as compras de créditos e substitui o consume por
+ * uma resposta de sucesso (12007) com o mesmo token — o runner concede os
+ * créditos ao processar essa resposta.
  *
- * Não testado. Pode dar os créditos de novo a cada abertura do jogo.
+ * Verificado em emulador (LDPlayer): credita na primeira abertura e de novo a
+ * cada abertura seguinte (sem dedup — o saldo vai crescendo).
  */
 @Suppress("unused")
 val freeCoachingCreditsPatch = patch(
     name = "Free Coaching Credits",
-    description = "Gives you the paid Coaching Credit packs for free. NOT TESTED yet (the Full Version unlock " +
-        "next to it was verified in an emulator). It may also give the credits again every time you open the " +
-        "game, so use with care.",
+    description = "Gives you the paid Coaching Credit packs for free. Verified working in an emulator. " +
+        "It gives the credits again every time you open the game, so the balance keeps growing.",
     default = false,
 ) {
     compatibleWith(COMPATIBILITY_RETRO_BOWL)
@@ -104,33 +104,45 @@ val freeCoachingCreditsPatch = patch(
                 invoke-static {v0, v1}, $DS_MAP;->CreateAsynEventWithDSMap(II)V
             """.trimIndent(),
         )
-        // Evento 12007 (consume OK) por SKU.
-        CREDIT_SKUS.forEach { sku ->
-            queryEvents.append(
-                """
-                    const/4 v2, 0x0
-                    const/4 v0, 0x1
-                    new-array v0, v0, [Ljava/lang/String;
-                    const-string v1, "id"
-                    aput-object v1, v0, v2
-                    const/4 v1, 0x1
-                    new-array v1, v1, [D
-                    const/16 v3, 0x2ee7
-                    int-to-double v3, v3
-                    aput-wide v3, v1, v2
-                    const/4 v4, 0x0
-                    invoke-static {v0, v4, v1}, $DS_MAP;->jCreateDsMap([Ljava/lang/String;[Ljava/lang/String;[D)I
-                    move-result v0
-                    const-string v1, "response_json"
-                    const-string v3, "{\"success\":true,\"purchaseToken\":\"rimipatches-fake-credit-$sku\"}"
-                    invoke-static {v0, v1, v3}, $DS_MAP;->DsMapAddString(ILjava/lang/String;Ljava/lang/String;)V
-                    const/16 v1, 0x42
-                    invoke-static {v0, v1}, $DS_MAP;->CreateAsynEventWithDSMap(II)V
-                """.trimIndent(),
-            )
-        }
         queryEvents.append("\nreturn-void")
 
         QueryPurchasesAsyncFingerprint.method.addInstructions(0, queryEvents.toString())
+
+        // Consume forjado: ecoa o token recebido no evento 12007 de sucesso.
+        // (move-result-object: retornos de referência; verificado em emulador.)
+        ConsumeProductFingerprint.method.replaceBody(
+            8,
+            """
+                new-instance v0, Lorg/json/JSONObject;
+                invoke-direct {v0}, Lorg/json/JSONObject;-><init>()V
+                const-string v1, "success"
+                const/4 v2, 0x1
+                invoke-virtual {v0, v1, v2}, Lorg/json/JSONObject;->put(Ljava/lang/String;Z)Lorg/json/JSONObject;
+                move-result-object v3
+                const-string v1, "purchaseToken"
+                invoke-virtual {v0, v1, p1}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
+                move-result-object v4
+                invoke-virtual {v0}, Lorg/json/JSONObject;->toString()Ljava/lang/String;
+                move-result-object v5
+                const/4 v2, 0x0
+                const/4 v0, 0x1
+                new-array v0, v0, [Ljava/lang/String;
+                const-string v1, "id"
+                aput-object v1, v0, v2
+                const/4 v1, 0x1
+                new-array v1, v1, [D
+                const/16 v3, 0x2EE7
+                int-to-double v3, v3
+                aput-wide v3, v1, v2
+                const/4 v3, 0x0
+                invoke-static {v0, v3, v1}, $DS_MAP;->jCreateDsMap([Ljava/lang/String;[Ljava/lang/String;[D)I
+                move-result v0
+                const-string v1, "response_json"
+                invoke-static {v0, v1, v5}, $DS_MAP;->DsMapAddString(ILjava/lang/String;Ljava/lang/String;)V
+                const/16 v1, 0x42
+                invoke-static {v0, v1}, $DS_MAP;->CreateAsynEventWithDSMap(II)V
+                return-void
+            """.trimIndent(),
+        )
     }
 }
