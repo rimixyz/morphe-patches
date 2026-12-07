@@ -1,3 +1,13 @@
+# 🚀 v1.13.0-dev.1 — 2026-12-07
+
+## ✨ New Features
+
+- 🏹 **The Catapult** `v1.4.1` — Remove Ads & Free Coins
+
+---
+
+🔗 **Full Changelog:** [`v1.12.0...v1.13.0-dev.1`](https://github.com/rimixyz/morphe-patches/compare/v1.12.0...v1.13.0-dev.1)
+
 # 🚀 v1.12.0 — 2026-12-07
 
 ## ✨ New Features

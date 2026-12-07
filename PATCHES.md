@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` for **[v1.12.0](https://github.com/rimixyz/morphe-patches/releases/tag/v1.12.0)** (`main`)&nbsp;&nbsp;&middot;&nbsp;&nbsp;**58 patches** across **21 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;back to [README](README.md)
+> Generated from `patches-list.json` for **[v1.13.0-dev.1](https://github.com/rimixyz/morphe-patches/releases/tag/v1.13.0-dev.1)** (`dev`)&nbsp;&nbsp;&middot;&nbsp;&nbsp;**60 patches** across **22 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;back to [README](README.md)
 
 ---
 
@@ -281,6 +281,24 @@
 |---|---|
 | <a id="retro-bowl-free-coaching-credits"></a>[**Free Coaching Credits**](patches/src/main/kotlin/app/rimixyz/patches/retrobowl/FreeCoachingCreditsPatch.kt) | Gives you the paid Coaching Credit packs for free. |
 | <a id="retro-bowl-unlock-full-version"></a>[**Unlock Full Version**](patches/src/main/kotlin/app/rimixyz/patches/retrobowl/UnlockFullVersionPatch.kt) | Unlocks the Full Version (Unlimited) for free: team and player editor, weather effects, kickoff returns and 25 Coaching Credits. |
+
+---
+
+## The Catapult (com.byv.TheCatapult)
+
+<img src="https://publicmetadata.co.uk/com.byv.TheCatapult" width="48" height="48" align="top" alt="">
+
+**Status:** 📦 One-off / As-is&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Play Store](https://play.google.com/store/apps/details?id=com.byv.TheCatapult)
+
+**Supported versions:**
+
+| 1.4.1 |
+| :---: |
+
+| Patch | Details |
+|---|---|
+| <a id="the-catapult-free-coins"></a>[**Free coins**](patches/src/main/kotlin/app/rimixyz/patches/thecatapult/FreeCoinsPatch.kt) | Makes the real-money coin packs (1,000 / 5,000 / 15,000 / 100,000) free: tapping a pack credits the coins locally without opening the Play billing flow. Pinned to the analyzed v1.4.1 build. |
+| <a id="the-catapult-remove-ads"></a>[**Remove ads**](patches/src/main/kotlin/app/rimixyz/patches/thecatapult/RemoveAdsPatch.kt) | Removes interstitial and banner ads by blocking their load/show calls in the MAX plugin bridge, granting the local effect of the paid remove-ads purchase. Rewarded ads are untouched. |
 
 ---
 

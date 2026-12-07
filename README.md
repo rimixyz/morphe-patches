@@ -32,7 +32,7 @@ Personal collection of Android app & game patches for use with [Morphe](https://
 ## 🩹 Patches
 
 <!-- PATCHES_START -->
-> **[v1.12.0](https://github.com/rimixyz/morphe-patches/releases/tag/v1.12.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**58 patches** across **21 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.13.0-dev.1](https://github.com/rimixyz/morphe-patches/releases/tag/v1.13.0-dev.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**60 patches** across **22 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 ### ⭐ Actively Maintained
 
@@ -62,6 +62,7 @@ Personal collection of Android app & game patches for use with [Morphe](https://
 | <img src="https://publicmetadata.co.uk/com.mi.android.globallauncher" width="24" height="24" align="top" alt=""> [**POCO Launcher**](PATCHES.md#poco-launcher-commiandroidgloballauncher) | 1 | `RELEASE-7.50.06.2599-10091027` | [`com.mi.android.globallaunch…`](https://play.google.com/store/apps/details?id=com.mi.android.globallauncher "com.mi.android.globallauncher") |
 | <img src="https://publicmetadata.co.uk/recover.deleted.messages.business.messagerecovery" width="24" height="24" align="top" alt=""> [**Recover Deleted Messages**](PATCHES.md#recover-deleted-messages-recoverdeletedmessagesbusinessmessagerecovery) | 2 | `1.0.30` | [`recover.deleted.messages.bu…`](https://play.google.com/store/apps/details?id=recover.deleted.messages.business.messagerecovery "recover.deleted.messages.business.messagerecovery") |
 | <img src="https://publicmetadata.co.uk/com.newstargames.retrobowl" width="24" height="24" align="top" alt=""> [**Retro Bowl**](PATCHES.md#retro-bowl-comnewstargamesretrobowl) | 2 | `1.6.54` | [`com.newstargames.retrobowl`](https://play.google.com/store/apps/details?id=com.newstargames.retrobowl) |
+| <img src="https://publicmetadata.co.uk/com.byv.TheCatapult" width="24" height="24" align="top" alt=""> [**The Catapult**](PATCHES.md#the-catapult-combyvthecatapult) | 2 | `1.4.1` | [`com.byv.TheCatapult`](https://play.google.com/store/apps/details?id=com.byv.TheCatapult) |
 | <img src="https://publicmetadata.co.uk/com.ibillstudio.thedaycouple" width="24" height="24" align="top" alt=""> [**The Couple (Days in Love)**](PATCHES.md#the-couple-days-in-love-comibillstudiothedaycouple) | 2 | `v4.0.11` | [`com.ibillstudio.thedaycouple`](https://play.google.com/store/apps/details?id=com.ibillstudio.thedaycouple) |
 | <img src="https://publicmetadata.co.uk/com.aboutjsp.thedaybefore" width="24" height="24" align="top" alt=""> [**The Day Before**](PATCHES.md#the-day-before-comaboutjspthedaybefore) | 2 | `v5.3.0` | [`com.aboutjsp.thedaybefore`](https://play.google.com/store/apps/details?id=com.aboutjsp.thedaybefore) |
 | <img src="https://publicmetadata.co.uk/video.downloader.videodownloader.tube" width="24" height="24" align="top" alt=""> [**Video Downloader**](PATCHES.md#video-downloader-videodownloadervideodownloadertube) | 1 | `1.49.0` | [`video.downloader.videodownl…`](https://play.google.com/store/apps/details?id=video.downloader.videodownloader.tube "video.downloader.videodownloader.tube") |

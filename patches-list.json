@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.12.0",
+  "version": "1.13.0-dev.1",
   "patches": [
     {
       "name": "Bypass PairIP protection",
@@ -873,6 +873,40 @@
       "options": []
     },
     {
+      "name": "Free coins",
+      "description": "Makes the real-money coin packs (1,000 / 5,000 / 15,000 / 100,000) free: tapping a pack credits the coins locally without opening the Play billing flow. Pinned to the analyzed v1.4.1 build.",
+      "default": false,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.byv.TheCatapult",
+          "name": "The Catapult",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#795548",
+          "signatures": [
+            "5130f154bcbdff870b0815e7e2cd08555c8131906f7bd0e9c9e6400fa690e4d4"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.4.1",
+              "versionCodes": {
+                "ARM64_V8A": 41,
+                "ARMEABI_V7A": 41,
+                "X86_64": 41,
+                "X86": 41
+              },
+              "isExperimental": false,
+              "minSdk": 24,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Free store",
       "description": "Makes every store item free: Play purchases are granted locally without a real purchase, and diamond-priced items skip the balance check and server confirmation. Do not combine with Remove paid content — choose one profile.",
       "default": false,
@@ -1062,6 +1096,40 @@
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove ads",
+      "description": "Removes interstitial and banner ads by blocking their load/show calls in the MAX plugin bridge, granting the local effect of the paid remove-ads purchase. Rewarded ads are untouched.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.byv.TheCatapult",
+          "name": "The Catapult",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#795548",
+          "signatures": [
+            "5130f154bcbdff870b0815e7e2cd08555c8131906f7bd0e9c9e6400fa690e4d4"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.4.1",
+              "versionCodes": {
+                "ARM64_V8A": 41,
+                "ARMEABI_V7A": 41,
+                "X86_64": 41,
+                "X86": 41
+              },
+              "isExperimental": false,
+              "minSdk": 24,
               "description": null
             }
           ]
