@@ -40,7 +40,7 @@ Personal collection of Android app & game patches for use with [Morphe](https://
 
 ### 📦 One-off / As-is
 
-<sub>Patched once with no guaranteed schedule — though I may still update an app if it's quick or I start using it again. Need an update for one of these? <a href="https://github.com/rimixyz/morphe-patches/issues/new">Open an issue</a>.</sub>
+<sub>Patched once with no guaranteed schedule — though I may still update an app if it's quick or I start using it again.<br>Need an update for one of these? <a href="https://github.com/rimixyz/morphe-patches/issues/new">Open an issue</a>.</sub>
 
 | App | Patches | Version | Package |
 |---|:---:|---|---|
