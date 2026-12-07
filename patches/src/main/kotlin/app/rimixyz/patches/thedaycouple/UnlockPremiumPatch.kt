@@ -66,8 +66,7 @@ private const val RETURN_UNLIMITED_SET = """
  *
  * Sem PairIP nesta build. Evidência: corpos de `aq5.b/a/c`, `dp5.m`,
  * `ah8.a/d`, `jd6.L`, `PurchaseResultData.*`, `r32.a` e traces de
- * consumidores sobre o base.apk exato v4.0.11 (REA/JADX +
- * inventários DEX em TheDayCouple-20261206-153737/analysis/).
+ * consumidores sobre o base.apk exato v4.0.11 (análise estática DEX).
  */
 @Suppress("unused")
 val unlockPremiumInTheDayCouplePatch = patch(

@@ -78,7 +78,7 @@ private const val LOAD_STORE_SYNTHESIS = """
 /**
  * Desbloqueia a Full Version (Unlimited) sem depender da Play Store.
  *
- * Verificado em emulador (LDPlayer): o APK re-assinado não conecta na Play,
+ * Verificado em execução: o APK re-assinado não conecta na Play,
  * então `loadStore` emitia evento de falha (12006) e o jogo nunca consultava
  * compras. A correção sintetiza a conexão (campo + evento 12005), dispara a
  * consulta e chama o callback original com uma compra fake de rb_full_version —

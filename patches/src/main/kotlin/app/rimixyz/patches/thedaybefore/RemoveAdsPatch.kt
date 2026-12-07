@@ -27,8 +27,7 @@ import app.rimixyz.patches.shared.verifyTarget
  * real de compra permanece intacto.
  *
  * Sem PairIP nesta build. Evidência: corpo do getter, chave/arquivo e
- * trace de 85 chamadores sobre o base.apk exato v5.3.0 (REA/JADX +
- * walkers DEX em TheDayBefore-20261206-153004/analysis/).
+ * trace de 85 chamadores sobre o base.apk exato v5.3.0 (análise estática DEX).
  */
 @Suppress("unused")
 val removeAdsInTheDayBeforePatch = patch(

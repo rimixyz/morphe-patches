@@ -18,7 +18,7 @@ import app.rimixyz.patches.shared.verifyTarget
  * - a remoção do banner na activity principal;
  * - a recusa de intersticiais e recompensados nos managers do premiumhelper.
  *
- * Confirmado em execução no LDPlayer: com `has_active_purchase=true` o paywall desaparece;
+ * Confirmado em execução: com `has_active_purchase=true` o paywall desaparece;
  * sem a flag, o paywall aparece. O patch apenas devolve `true` no getter: não escreve a
  * preferência, não fabrica token/recibo, não chama o Play Billing e não altera o fluxo real
  * de compra em G9.c/G9.g.
