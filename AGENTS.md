@@ -29,7 +29,22 @@ Guidelines for AI coding agents working in `rimixyz/morphe-patches`.
   ```bash
   python3 .github/scripts/generate_banner.py
   ```
-- Follow `NOTICE` Section 7c in branding: refer to this bundle as **`rimixyz's patches`** (*for use with Morphe*), not as an official Morphe product.
+- Follow `NOTICE` Section 7c in branding: inside Morphe Manager the bundle name is **`RimiPatches`** (`patches/build.gradle.kts`), and in the README banner it is **`rimixyz's patches`** (*for use with Morphe*) — never brand it as an official Morphe product.
+- **OpSec & hygiene:** never commit APKs, signing keys, personal data, location/country badges, or "AI-crafted" copy in README, patch descriptions, or commits.
+
+---
+
+## Patch Conventions & New App Checklist
+
+- **Shared utilities:** always declare app targets in `patches/src/main/kotlin/app/rimixyz/patches/shared/Constants.kt` (`COMPATIBILITY_*`) and reuse the shared helpers (`TargetGuard.kt` / `verifyTarget`, `ManifestUtils.kt`, `PatchUtils.kt`) instead of duplicating boilerplate.
+- **User-facing strings:** write patch names and descriptions in clear, concise **English** (they appear directly in Morphe Manager and `PATCHES.md`).
+- **Bundle integrity:** `PatchBundleIntegrityTest.kt` validates the compiled patch bundle — always run `./gradlew :patches:buildAndroid :patches:test --no-daemon` before finishing.
+- **Checklist when adding a new app:**
+  1. Add `COMPATIBILITY_*` in `Constants.kt` and the app's patches under `patches/src/main/kotlin/app/rimixyz/patches/<app>/`.
+  2. Register the canonical app name, scope, and emoji in `.github/scripts/release-notes-generator.mjs` (`APP_REGISTRY`) and in the registry table below.
+  3. *(Optional)* Add its `packageName` to `"maintained"` in `.github/apps-metadata.json` only if it should appear under **⭐ Actively Maintained** (otherwise it defaults to **📦 One-off / As-is**).
+  4. Verify Gradle build/tests (`./gradlew :patches:buildAndroid :patches:test --no-daemon`) and script tests (`node --test`, `python3 -m unittest`).
+  5. Commit on `dev` using `feat(<scope>): v<ver> — <Summary>`, test on a real device, then promote to `main`.
 
 ---
 
