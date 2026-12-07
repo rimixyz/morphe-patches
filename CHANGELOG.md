@@ -1,3 +1,9 @@
+## [1.12.0-dev.8](https://github.com/rimixyz/morphe-patches/compare/v1.12.0-dev.7...v1.12.0-dev.8) (2026-12-07)
+
+### 🐛 Bug Fixes
+
+* limpa descricao do Free Coaching Credits ([b0d973d](https://github.com/rimixyz/morphe-patches/commit/b0d973db5170783c355b76ba072a836d477df3bf))
+
 ## [1.12.0-dev.7](https://github.com/rimixyz/morphe-patches/compare/v1.12.0-dev.6...v1.12.0-dev.7) (2026-12-07)
 
 ### 🐛 Bug Fixes
