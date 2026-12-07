@@ -10,10 +10,6 @@
 [![License](https://img.shields.io/github/license/rimixyz/morphe-patches?style=for-the-badge&label=License&color=10B981)](LICENSE)
 ![Made in Brazil](https://img.shields.io/badge/Made%20in-Brazil-009C3B?style=for-the-badge)
 
-<a href="https://morphe.software/add-source?github=rimixyz/morphe-patches" title="Add this source to Morphe">
-  <img alt="Add to Morphe" src=".github/assets/add-to-morphe.svg" height="44">
-</a>
-
 Personal collection of Android app & game patches for use with [Morphe](https://morphe.software).
 
 [Patches](#-patches) &middot; [Installing](#-installing) &middot; [Requests](#-requests--issues) &middot; [Building](#-building) &middot; [Disclaimer](#-disclaimer) &middot; [License](#-license)
@@ -81,7 +77,12 @@ Personal collection of Android app & game patches for use with [Morphe](https://
 ## 📲 Installing
 
 1. **Install [Morphe Manager](https://morphe.software)** on your device *(Android 8.0 or later)*.
-2. **Add this source** with one tap via **[Add to Morphe](https://morphe.software/add-source?github=rimixyz/morphe-patches)**, or copy and paste the repository URL manually:
+2. **Add this source** with one tap, or paste the repository URL manually in Morphe Manager:
+
+   <a href="https://morphe.software/add-source?github=rimixyz/morphe-patches">
+     <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="44">
+   </a>
+
    ```text
    https://github.com/rimixyz/morphe-patches
    ```
