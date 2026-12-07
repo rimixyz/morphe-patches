@@ -19,7 +19,7 @@ Personal collection of Android app & game patches for use with [Morphe](https://
 
 ## 🍡 About
 
-**Made for myself, shared for everyone:** Everything here starts as something I wanted on my own phone — daily apps I use and games I'm playing or revisiting. If it helps you too, enjoy! Updates happen at my own pace, with no fixed schedules or guarantees.
+**Good apps shouldn't trap users behind abusive paywalls.** Too many everyday tools and games lock basic, local features behind aggressive subscriptions and dark patterns — and that just doesn't sit right with me. **RimiPatches** is a personal collection of patches made out of necessity, because I think others might find them useful, or simply for the fun of tinkering. Updates happen at my own pace, with no fixed schedules or guarantees.
 
 > [!NOTE]
 > Every patch released to `main` is **always tested on a real device** before shipping. Pre-release builds on `dev` are work-in-progress and **may or may not have been tested yet**.
