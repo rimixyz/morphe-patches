@@ -106,6 +106,11 @@ export const APP_REGISTRY = [
     aliases: ["poco-launcher", "pocolauncher", "poco launcher"],
   },
   {
+    name: "Readest",
+    emoji: "📚",
+    aliases: ["readest"],
+  },
+  {
     name: "Recover Deleted Messages",
     emoji: "💬",
     aliases: [
@@ -118,6 +123,11 @@ export const APP_REGISTRY = [
     name: "Retro Bowl",
     emoji: "🏈",
     aliases: ["retro-bowl", "retrobowl", "retro bowl"],
+  },
+  {
+    name: "The Catapult",
+    emoji: "🏹",
+    aliases: ["the-catapult", "thecatapult", "the catapult"],
   },
   {
     name: "The Couple (Days in Love)",
@@ -135,6 +145,11 @@ export const APP_REGISTRY = [
     name: "The Day Before",
     emoji: "🗓️",
     aliases: ["the-day-before", "thedaybefore", "the day before"],
+  },
+  {
+    name: "TDM",
+    emoji: "📥",
+    aliases: ["tdm", "tdm-manager", "tdm manager"],
   },
   {
     name: "Video Downloader",

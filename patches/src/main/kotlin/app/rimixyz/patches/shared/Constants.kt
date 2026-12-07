@@ -214,6 +214,23 @@ object Constants {
         )
     )
 
+    val COMPATIBILITY_READEST = Compatibility(
+        name = "Readest",
+        packageName = "com.bilingify.readest",
+        apkFileType = ApkFileType.APKS,
+        appIconColor = 0x37474F,
+        signatures = setOf(
+            // SHA-256 do certificado v2/v3 do base.apk analisado (distribuição Play,
+            // CN=Android com Source Stamp; o stamp 3257d599... fica à parte).
+            "e0e76055808d3adea0d1cf7c208540a3dd4be64d175c0fde26577d9c5b295f51"
+        ),
+        targets = listOf(
+            // Bundle analisado: SHA-256 DB22541C0F6F17D56B5F611BC20A991E11D644B73D536A95952CDD1DC922FA93.
+            // base.apk:          D8ABCBC6D177C224C88879036E639A347B22C670289F2418B7CC7CE1ADDA0EF6.
+            AppTarget(version = "0.12.26", versionCode = 12027, minSdk = 26)
+        )
+    )
+
     val COMPATIBILITY_RECOVER_DELETED_MESSAGES = Compatibility(
         name = "Recover Deleted Messages",
         packageName = "recover.deleted.messages.business.messagerecovery",
@@ -244,6 +261,23 @@ object Constants {
         targets = listOf(
             // XAPK analisado: base.apk 3a38df8ee6e1e34cc0dc0d3174321a1c47cabf7b1044fafe4b4def54ea7ae42d.
             AppTarget(version = "1.6.54", versionCode = 1006054)
+        )
+    )
+
+    val COMPATIBILITY_THECATAPULT = Compatibility(
+        name = "The Catapult",
+        packageName = "com.byv.TheCatapult",
+        apkFileType = ApkFileType.APKS,
+        appIconColor = 0x795548,
+        signatures = setOf(
+            // SHA-256 do certificado do signer (v2/v3) do base.apk analisado
+            // (REA inspect_apk_signature; Source Stamp 3257d599... à parte).
+            "5130f154bcbdff870b0815e7e2cd08555c8131906f7bd0e9c9e6400fa690e4d4"
+        ),
+        targets = listOf(
+            // APKS analisado: SHA-256 FDF05645D38FCF0F02348256ED50957FBC76320F77E5061474341FBFC6E855AC.
+            // base.apk:          D4AF79CA118CB973BEBBB9519C33E483E85549845530FD0E647E1352210902C3.
+            AppTarget(version = "1.4.1", versionCode = 41, minSdk = 24)
         )
     )
 
@@ -281,6 +315,22 @@ object Constants {
             // base.apk:          CDC5F5A7347644174D6CA6E5B01425D627129A19C57BA8B83A3B33D44ECDAA83.
             // versionName literal do manifest: "v4.0.11".
             AppTarget(version = "v4.0.11", versionCode = 640, minSdk = 29)
+        )
+    )
+
+    val COMPATIBILITY_TDM = Compatibility(
+        name = "TDM",
+        packageName = "com.tdm.manager",
+        apkFileType = ApkFileType.APKS,
+        appIconColor = 0xFB8C00,
+        signatures = setOf(
+            // SHA-256 do signer do base.apk analisado (v1/v2/v3, mesmo certificado).
+            "d0576253f7a9f0e5b4c1d1c40a75eb7d3794aafc2dfe0bb49f0ae9917b38a94e"
+        ),
+        targets = listOf(
+            // Bundle APKS analisado: SHA-256 EF5F8B81E71B90BF4169184F65E9A4BE9732E74CB0C0203C1A4CBE75C1F108B6.
+            // base.apk:            SHA-256 EEAC071A5E29B82A130EE6ABD597CC78824725375102C5EC6DE3425122C57A91.
+            AppTarget(version = "2.2.4", versionCode = 61, minSdk = 21)
         )
     )
 
