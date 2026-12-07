@@ -116,6 +116,21 @@ object Constants {
         )
     )
 
+    val COMPATIBILITY_LOLLIPOP_SCREEN_RECORDER = Compatibility(
+        name = "Lollipop Screen Recorder",
+        packageName = "com.blogspot.byterevapps.lollipopscreenrecorder",
+        apkFileType = ApkFileType.APK,
+        appIconColor = 0x00BCD4,
+        signatures = setOf(
+            // SHA-256 do certificado do signer (v1/v2) do APK analisado, lido com keytool -printcert (CN=Byte Rev).
+            "9d20994e0cb3ee32a1a39ea4e3e59dce3b7c064975d2084c7a77f4077588c5b5"
+        ),
+        targets = listOf(
+            // APK analisado: SHA-256 20B935419FB91E347FE50FDDF5A576EFDDF9CBF5ADA2DDEB750756AC727F5112.
+            AppTarget(version = "4.22.1", versionCode = 185)
+        )
+    )
+
     val COMPATIBILITY_MYTHERAPY = Compatibility(
         name = "MyTherapy",
         packageName = "eu.smartpatient.mytherapy",
