@@ -34,7 +34,7 @@ private const val CLOUD_CLASS = "Lcom/newstargames/newstarsoccer/c_Cloud;"
 @Suppress("unused")
 val disableCloudOverridesPatch = patch(
     name = "Disable remote config and cloud overrides",
-    description = "Freezes the in-game Cloud/DLC/Cohort override system so remote updates and cached DLC files can never overwrite local patched assets or TweakValues, and speeds up startup.",
+    description = "Blocks remote config and cached DLC overrides so local patches are never overwritten, and speeds up startup.",
     default = true,
 ) {
     compatibleWith(COMPATIBILITY_NEWSTARSOCCER)

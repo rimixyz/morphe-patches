@@ -32,7 +32,7 @@ private val ADVERTISING_ID_PERMISSIONS = setOf(
 @Suppress("unused")
 val disableAnalyticsAndTrackingInNssPatch = patch(
     name = "Disable analytics and tracking",
-    description = "Disables Firebase Analytics, Flurry analytics and startup measurement, and removes Advertising ID permissions.",
+    description = "Disables analytics, startup telemetry, and advertising ID permissions.",
     default = true,
 ) {
     compatibleWith(COMPATIBILITY_NEWSTARSOCCER)

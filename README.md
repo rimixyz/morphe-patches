@@ -8,11 +8,6 @@
 [![Latest Release](https://img.shields.io/github/v/release/rimixyz/morphe-patches?style=for-the-badge&label=Latest&color=F59E0B&logo=github&logoColor=white)](https://github.com/rimixyz/morphe-patches/releases/latest)
 [![Stars](https://img.shields.io/github/stars/rimixyz/morphe-patches?style=for-the-badge&label=Stars&color=EAB308&logo=github&logoColor=white)](https://github.com/rimixyz/morphe-patches/stargazers)
 [![License](https://img.shields.io/github/license/rimixyz/morphe-patches?style=for-the-badge&label=License&color=10B981)](LICENSE)
-![Made in Brazil](https://img.shields.io/badge/Made%20in-Brazil-009C3B?style=for-the-badge)
-
-<a href="https://morphe.software/add-source?github=rimixyz/morphe-patches" title="Add this source to Morphe">
-  <img alt="Add to Morphe" src=".github/assets/add-to-morphe.svg" height="44">
-</a>
 
 Personal collection of Android app & game patches for use with [Morphe](https://morphe.software).
 
@@ -24,7 +19,7 @@ Personal collection of Android app & game patches for use with [Morphe](https://
 
 ## 🍡 About
 
-**Made for myself, shared for everyone:** Everything here starts as something I wanted on my own phone — daily apps I use and games I'm playing or revisiting. If it helps you too, enjoy! Updates happen at my own pace, with no fixed schedules or guarantees.
+**Good apps shouldn't trap users behind abusive paywalls.** Too many everyday tools and games lock basic, local features behind aggressive subscriptions and dark patterns — and that just doesn't sit right with me. **RimiPatches** is a personal collection of patches made out of necessity, because I think others might find them useful, or simply for the fun of tinkering. Updates happen at my own pace, with no fixed schedules or guarantees.
 
 > [!NOTE]
 > Every patch released to `main` is **always tested on a real device** before shipping. Pre-release builds on `dev` are work-in-progress and **may or may not have been tested yet**.
@@ -45,7 +40,7 @@ Personal collection of Android app & game patches for use with [Morphe](https://
 
 ### 📦 One-off / As-is
 
-<sub>Patched once with no guaranteed schedule — though I may still update an app if it's quick or I start using it again. Need an update for one of these? <a href="https://github.com/rimixyz/morphe-patches/issues/new">Open an issue</a>.</sub>
+<sub>Patched once with no guaranteed schedule — though I may still update an app if it's quick or I start using it again.<br>Need an update for one of these? <a href="https://github.com/rimixyz/morphe-patches/issues/new?template=app_update_request.yml">Open an issue</a>.</sub>
 
 | App | Patches | Version | Package |
 |---|:---:|---|---|
@@ -82,7 +77,12 @@ Personal collection of Android app & game patches for use with [Morphe](https://
 ## 📲 Installing
 
 1. **Install [Morphe Manager](https://morphe.software)** on your device *(Android 8.0 or later)*.
-2. **Add this source** with one tap via **[Add to Morphe](https://morphe.software/add-source?github=rimixyz/morphe-patches)**, or copy and paste the repository URL manually:
+2. **Add this source** with one tap, or paste the repository URL manually in Morphe Manager:
+
+   <a href="https://morphe.software/add-source?github=rimixyz/morphe-patches">
+     <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="44">
+   </a>
+
    ```text
    https://github.com/rimixyz/morphe-patches
    ```

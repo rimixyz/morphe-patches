@@ -29,7 +29,26 @@ Guidelines for AI coding agents working in `rimixyz/morphe-patches`.
   ```bash
   python3 .github/scripts/generate_banner.py
   ```
-- Follow `NOTICE` Section 7c in branding: refer to this bundle as **`rimixyz's patches`** (*for use with Morphe*), not as an official Morphe product.
+- Follow `NOTICE` Section 7c in branding: inside Morphe Manager the bundle name is **`RimiPatches`** (`patches/build.gradle.kts`), and in the README banner it is **`rimixyz's patches`** (*for use with Morphe*) — never brand it as an official Morphe product.
+- **OpSec & hygiene:** never commit APKs, signing keys, personal data, location/country badges, or "AI-crafted" copy in README, patch descriptions, or commits.
+
+---
+
+## Patch Conventions & New App Checklist
+
+- **Shared utilities:** always declare app targets in `patches/src/main/kotlin/app/rimixyz/patches/shared/Constants.kt` (`COMPATIBILITY_*`) and reuse the shared helpers (`TargetGuard.kt` / `verifyTarget`, `ManifestUtils.kt`, `PatchUtils.kt`) instead of duplicating boilerplate.
+- **User-facing names & descriptions** (shown directly in Morphe Manager and `PATCHES.md`):
+  - Use **English**, sentence case, and imperative verbs for patch names (`Unlock premium`, `Unlock Pro`, `Disable ads`, `Disable ads and tracking`, `Disable analytics and tracking`, `Disable PairIP license check`, `Hide <UI element>`). Never put internal SDK names in patch names.
+  - Keep descriptions user-focused and concise (1–2 short sentences, ideally ≤ 140 characters). Put SDK/class/reverse-engineering details in Kotlin KDoc comments, not user-facing descriptions.
+  - Do not repeat the app name inside the description, and never mention personal device models in known issues.
+  - End descriptions with a period, use the Oxford comma (`A, B, and C`), keep `advertising ID` lowercase and `Pro` capitalized, and explicitly note `Experimental:` patches or mutually exclusive patches.
+- **Bundle integrity:** `PatchBundleIntegrityTest.kt` validates the compiled patch bundle — always run `./gradlew :patches:buildAndroid :patches:test --no-daemon` before finishing.
+- **Checklist when adding a new app:**
+  1. Add `COMPATIBILITY_*` in `Constants.kt` and the app's patches under `patches/src/main/kotlin/app/rimixyz/patches/<app>/`.
+  2. Register the canonical app name, scope, and emoji in `.github/scripts/release-notes-generator.mjs` (`APP_REGISTRY`) and in the registry table below.
+  3. *(Optional)* Add its `packageName` to `"maintained"` in `.github/apps-metadata.json` only if it should appear under **⭐ Actively Maintained** (otherwise it defaults to **📦 One-off / As-is**).
+  4. Verify Gradle build/tests (`./gradlew :patches:buildAndroid :patches:test --no-daemon`) and script tests (`node --test`, `python3 -m unittest`).
+  5. Commit on `dev` using `feat(<scope>): v<ver> — <Summary>`, test on a real device, then promote to `main`.
 
 ---
 
@@ -67,7 +86,7 @@ All releases — **GitHub Releases**, **`CHANGELOG.md`**, and **`patches-bundle.
 
 ### Mandatory Formatting Rules
 
-1. **Language:** Always **English** — never mix Portuguese into commits that trigger release notes or into GitHub Release bodies.
+1. **Language:** Always **English** — write all release-triggering commits and GitHub Release bodies in English.
 2. **Header:** `# 🚀 vX.Y.Z — YYYY-MM-DD` (exact UTC date, em-dash `—` with spaces).
 3. **Sections (canonical order; omit empty sections):**
    1. `## ✨ New Features` — New app support or brand-new patches (`feat`).
