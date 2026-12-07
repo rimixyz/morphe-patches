@@ -80,14 +80,8 @@ Personal collection of Android app & game patches for use with [Morphe](https://
 
 ## 📲 Installing
 
-<p align="center">
-  <a href="https://morphe.software/add-source?github=rimixyz/morphe-patches">
-    <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="52">
-  </a>
-</p>
-
 1. **Install [Morphe Manager](https://morphe.software)** on your device *(Android 8.0 or later)*.
-2. **Add this source** using the button above, or copy and paste the repository URL manually in Morphe Manager:
+2. **Add this source** with one tap via **[Add to Morphe](https://morphe.software/add-source?github=rimixyz/morphe-patches)**, or copy and paste the repository URL manually:
    ```text
    https://github.com/rimixyz/morphe-patches
    ```
