@@ -2,12 +2,20 @@ package app.rimixyz.patches.retrobowl
 
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.patch.patch
+import app.morphe.patcher.patch.mutableClassDefBy
+import app.morphe.patcher.util.proxy.mutableTypes.MutableMethod.Companion.toMutable
 import app.rimixyz.patches.shared.Constants.COMPATIBILITY_RETRO_BOWL
 import app.rimixyz.patches.shared.verifyTarget
+import com.android.tools.smali.dexlib2.Opcode
+import com.android.tools.smali.dexlib2.immutable.ImmutableMethod
+import com.android.tools.smali.dexlib2.immutable.ImmutableMethodImplementation
+import com.android.tools.smali.dexlib2.immutable.instruction.ImmutableInstruction10x
 
-private const val DS_MAP = "Lcom/yoyogames/runner/RunnerJNILib;"
+private const val SERVICE = "Lcom/newstargames/retrobowl/GooglePlayBillingService;"
+private const val CALLBACK = "Lcom/newstargames/retrobowl/GooglePlayBillingService\$1;"
+private const val PURCHASE = "Lcom/android/billingclient/api/Purchase;"
 
-private const val FAKE_PURCHASE =
+private const val FAKE_JSON =
     "{\"orderId\":\"GPA.1234-5678-9012-34567\",\"packageName\":\"com.newstargames.retrobowl\"," +
         "\"productId\":\"rb_full_version\",\"purchaseTime\":1735689600000," +
         "\"purchaseToken\":\"rimipatches-fake-token-rb-full-version\"," +
@@ -17,18 +25,19 @@ private const val FAKE_PURCHASE =
 /**
  * Desbloqueia a Full Version (Unlimited) sem depender da Play Store.
  *
- * O patched APK tem certificado diferente, então o startConnection falha e o
- * jogo nem chega a consultar compras. Por isso o patch:
- * 1. marca a loja como conectada (campo m_isStoreConnected + isStoreConnected);
- * 2. emite o evento 12005 de "conexão OK" direto na entrada de loadStore;
- * 3. emite o evento 12010 com uma compra fake de rb_full_version direto na
- *    entrada de queryPurchasesAsync — sem chamar BillingClient;
- * 4. força verifyPurchase → true, cobrindo o caminho de conclusão de compra.
+ * Em vez de inventar o número do evento, o patch chama o próprio callback
+ * original do app (GooglePlayBillingService$1.onQueryPurchasesResponse) com
+ * uma compra fake. Esse callback — lido no DEX — ignora o BillingResult e
+ * sempre emite o evento 12010 com o JSON da compra. Ou seja: o id do evento
+ * continua sendo gerado pelo código original, sem adivinhação.
  *
- * O runner (código nativo YYC) lê productId/purchaseState/acknowledged do JSON
- * e grava map_options["fullversion"]=1, que persiste no save do jogo.
+ * Também marca a loja como conectada, porque no APK re-assinado o
+ * startConnection falha e o jogo nem chega a consultar compras.
  *
- * Não testado em aparelho — se ainda falhar, o próximo passo é logcat.
+ * Corpo substituído com 8 registradores (o método original tem 5). Os
+ * parâmetros são p0=this (v5) e p1=skuType (v6).
+ *
+ * Não testado em aparelho — se falhar, o próximo passo é logcat.
  */
 @Suppress("unused")
 val unlockFullVersionPatch = patch(
@@ -43,68 +52,46 @@ val unlockFullVersionPatch = patch(
     execute {
         verifyTarget(COMPATIBILITY_RETRO_BOWL)
 
-        // 1 + 2: loja "conectada" e evento 12005 sem falar com a Play.
-        LoadStoreFingerprint.method.addInstructions(
+        val clazz = mutableClassDefBy(SERVICE)
+        val method = clazz.methods.first { it.name == "queryPurchasesAsync" }
+        clazz.methods.remove(method)
+        val replacement = ImmutableMethod(
+            SERVICE,
+            "queryPurchasesAsync",
+            method.parameters,
+            method.returnType,
+            method.accessFlags,
+            method.annotations,
+            method.hiddenApiRestrictions,
+            ImmutableMethodImplementation(
+                8,
+                listOf(ImmutableInstruction10x(Opcode.NOP)),
+                emptyList(),
+                emptyList(),
+            ),
+        ).toMutable()
+        clazz.methods.add(replacement)
+
+        // Constroi a lista com a compra fake e chama o callback original.
+        // O callback gera o evento 12010 ele mesmo (id confirmado no DEX).
+        replacement.addInstructions(
             0,
             """
                 const/4 v0, 0x1
-                sput-boolean v0, Lcom/newstargames/retrobowl/GooglePlayBillingService;->m_isStoreConnected:Z
-                const/4 v0, 0x1
-                new-array v0, v0, [Ljava/lang/String;
-                const-string v1, "id"
-                const/4 v2, 0x0
-                aput-object v1, v0, v2
-                const/4 v1, 0x1
-                new-array v1, v1, [D
-                const/16 v3, 0x2ef5
-                int-to-double v3, v3
-                aput-wide v3, v1, v2
-                const/4 v4, 0x0
-                invoke-static {v0, v4, v1}, $DS_MAP;->jCreateDsMap([Ljava/lang/String;[Ljava/lang/String;[D)I
+                sput-boolean v0, $SERVICE->m_isStoreConnected:Z
+                new-instance v1, Ljava/util/ArrayList;
+                invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
+                new-instance v2, $PURCHASE;
+                const-string v3, "${FAKE_JSON.replace("\"", "\\\"")}"
+                const-string v4, ""
+                invoke-direct {v2, v3, v4}, $PURCHASE;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+                invoke-interface {v1, v2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
                 move-result v0
-                const/16 v1, 0x42
-                invoke-static {v0, v1}, $DS_MAP;->CreateAsynEventWithDSMap(II)V
-                return-void
-            """.trimIndent(),
-        )
-
-        IsStoreConnectedFingerprint.method.addInstructions(0, "const/4 v0, 0x1\nreturn v0")
-
-        // 3: resposta de compras sintética (evento 12010), sem callback da Play.
-        QueryPurchasesAsyncFingerprint.method.addInstructions(
-            0,
-            """
+                new-instance v0, $CALLBACK;
+                invoke-direct {v0, p0, p1}, $CALLBACK;-><init>($SERVICE;Ljava/lang/String;)V
                 const/4 v2, 0x0
-                const/4 v0, 0x1
-                new-array v0, v0, [Ljava/lang/String;
-                const-string v1, "id"
-                aput-object v1, v0, v2
-                const/4 v1, 0x1
-                new-array v1, v1, [D
-                const/16 v3, 0x2eea
-                int-to-double v3, v3
-                aput-wide v3, v1, v2
-                const/4 v4, 0x0
-                invoke-static {v0, v4, v1}, $DS_MAP;->jCreateDsMap([Ljava/lang/String;[Ljava/lang/String;[D)I
-                move-result v0
-                const-string v1, "response_json"
-                const-string v3, "{\"success\":true,\"purchases\":[${FAKE_PURCHASE.replace("\"", "\\\"")}]}"
-                invoke-static {v0, v1, v3}, $DS_MAP;->DsMapAddString(ILjava/lang/String;Ljava/lang/String;)V
-                const-string v1, "sku_type"
-                const-string v3, "inapp"
-                invoke-static {v0, v1, v3}, $DS_MAP;->DsMapAddString(ILjava/lang/String;Ljava/lang/String;)V
-                const/16 v1, 0x42
-                invoke-static {v0, v1}, $DS_MAP;->CreateAsynEventWithDSMap(II)V
+                invoke-virtual {v0, v2, v1}, $CALLBACK;->onQueryPurchasesResponse(Lcom/android/billingclient/api/BillingResult;Ljava/util/List;)V
                 return-void
-            """.trimIndent(),
-        )
-
-        // 4: caminho de conclusão de compra (evento 12001).
-        VerifyPurchaseFingerprint.method.addInstructions(
-            0,
-            """
-                const/4 v0, 0x1
-                return v0
             """.trimIndent(),
         )
     }
