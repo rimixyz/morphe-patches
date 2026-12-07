@@ -1,3 +1,9 @@
+## [1.12.0-dev.3](https://github.com/rimixyz/morphe-patches/compare/v1.12.0-dev.2...v1.12.0-dev.3) (2026-12-07)
+
+### 🐛 Bug Fixes
+
+* dispara compras sem depender da Play no Retro Bowl ([3271060](https://github.com/rimixyz/morphe-patches/commit/32710605d0021ec40b024cd5297300aef4f3a981))
+
 ## [1.12.0-dev.2](https://github.com/rimixyz/morphe-patches/compare/v1.12.0-dev.1...v1.12.0-dev.2) (2026-12-07)
 
 ### ✨ New Features

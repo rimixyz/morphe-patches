@@ -38,7 +38,7 @@ Click the button below to add this source directly in **Morphe Manager**, or pas
 ## 🩹 Patches
 
 <!-- PATCHES_START -->
-> **[v1.12.0-dev.2](https://github.com/rimixyz/morphe-patches/releases/tag/v1.12.0-dev.2)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;58 patches total
+> **[v1.12.0-dev.3](https://github.com/rimixyz/morphe-patches/releases/tag/v1.12.0-dev.3)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;58 patches total
 <details>
 <summary>📦 HabitNow&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
@@ -360,7 +360,7 @@ Click the button below to add this source directly in **Morphe Manager**, or pas
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
-| [Unlock Pro](#unlock-pro) | Unlocks all Pro features in Easy Voice Recorder by forcing the local Pro state the app checks. Not tested on a real device yet, but very likely to work. |  |
+| [Unlock Pro](#unlock-pro) | Unlocks all Pro features in Easy Voice Recorder by forcing the local Pro state the app checks. Note: downloading the transcription model does not work. |  |
 
 </details>
 
@@ -394,7 +394,7 @@ Click the button below to add this source directly in **Morphe Manager**, or pas
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
-| [Unlock Pro](#unlock-pro) | Unlocks Pro features in Lollipop Screen Recorder by forcing the local paid state the app checks. Not tested on a real device yet — expected to work based on static analysis. |  |
+| [Unlock Pro](#unlock-pro) | Unlocks Pro features in Lollipop Screen Recorder by forcing the local paid state the app checks. |  |
 
 </details>
 
