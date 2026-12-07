@@ -19,20 +19,7 @@
         ]
         }
     ],
-    [
-        "@semantic-release/release-notes-generator", {
-        "preset": "conventionalcommits",
-        "presetConfig": {
-            "types": [
-                { "type": "feat", "section": "✨ New Features", "hidden": false },
-                { "type": "perf", "section": "🔧 Improvements",  "hidden": false },
-                { "type": "fix", "section": "🐛 Bug Fixes", "hidden": false },
-                { "type": "bump", "section": "🚀 Updated App Support", "hidden": false },
-                { "type": "build", "hidden": true }
-            ]
-        }
-        }
-    ],
+    "./.github/scripts/release-notes-generator.mjs",
     [
       "@MorpheApp/changelog", {
         "releaseJson": {
