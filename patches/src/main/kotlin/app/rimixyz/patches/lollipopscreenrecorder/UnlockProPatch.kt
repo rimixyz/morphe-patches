@@ -30,17 +30,13 @@ import app.rimixyz.patches.shared.verifyTarget
  * Fluxo real de compra (Play Billing) permanece intacto.
  * Sem PairIP nesta build. Evidência: análise estática dos corpos
  * descompilados (LollipopScreenRecorder-20261206-212902/analysis/).
- * Não testado em aparelho real ainda: nasce na branch dev. Alta
- * probabilidade de funcionar: fingerprint sobre classe legível e método
- * único com as duas chaves, e `x` é o único writer de `pref_key_main_test2`
- * no DEX (scan de const-string). Risco residual: em aparelho sem Play
+ * Testado em aparelho real. Risco residual: em aparelho sem Play
  * Services a query de restauração pode não disparar o callback.
  */
 @Suppress("unused")
 val unlockProPatch = patch(
     name = "Unlock Pro",
-    description = "Unlocks Pro features in Lollipop Screen Recorder by forcing the local paid state the app checks. " +
-        "Not tested on a real device yet — expected to work based on static analysis.",
+    description = "Unlocks Pro features in Lollipop Screen Recorder by forcing the local paid state the app checks.",
     default = true,
 ) {
     compatibleWith(COMPATIBILITY_LOLLIPOP_SCREEN_RECORDER)

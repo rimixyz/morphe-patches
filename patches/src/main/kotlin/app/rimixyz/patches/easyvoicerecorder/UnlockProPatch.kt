@@ -29,12 +29,12 @@ import app.rimixyz.patches.shared.verifyTarget
  *
  * Sem PairIP nesta build.
  * Evidência: EasyVoiceRecorder-20261206-/reports/.
- * Não testado em aparelho real ainda: nasce na branch dev.
+ * Testado em aparelho real: o download do modelo de transcrição não funciona.
  */
 @Suppress("unused")
 val unlockProPatch = patch(
     name = "Unlock Pro",
-    description = "Unlocks all Pro features in Easy Voice Recorder by forcing the local Pro state the app checks. Not tested on a real device yet, but very likely to work.",
+    description = "Unlocks all Pro features in Easy Voice Recorder by forcing the local Pro state the app checks. Note: downloading the transcription model does not work.",
     default = true,
 ) {
     compatibleWith(COMPATIBILITY_EASY_VOICE_RECORDER)
