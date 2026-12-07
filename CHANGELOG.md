@@ -1,3 +1,9 @@
+## [1.12.0-dev.9](https://github.com/rimixyz/morphe-patches/compare/v1.12.0-dev.8...v1.12.0-dev.9) (2026-12-07)
+
+### 🔧 Improvements
+
+* update New Star Soccer patches to 4.35 ([fd3e80b](https://github.com/rimixyz/morphe-patches/commit/fd3e80bd98ca32f2dec8254d16430f771149a3a6))
+
 ## [1.12.0-dev.8](https://github.com/rimixyz/morphe-patches/compare/v1.12.0-dev.7...v1.12.0-dev.8) (2026-12-07)
 
 ### 🐛 Bug Fixes

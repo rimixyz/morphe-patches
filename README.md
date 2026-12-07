@@ -38,7 +38,7 @@ Click the button below to add this source directly in **Morphe Manager**, or pas
 ## 🩹 Patches
 
 <!-- PATCHES_START -->
-> **[v1.12.0-dev.8](https://github.com/rimixyz/morphe-patches/releases/tag/v1.12.0-dev.8)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;58 patches total
+> **[v1.12.0-dev.9](https://github.com/rimixyz/morphe-patches/releases/tag/v1.12.0-dev.9)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;58 patches total
 <details>
 <summary>📦 HabitNow&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
 <br>
@@ -66,7 +66,7 @@ Click the button below to add this source directly in **Morphe Manager**, or pas
 
 **🎯 Supported versions:**
 
-| 4.34 |
+| 4.35 |
 | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
