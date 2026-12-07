@@ -1,3 +1,9 @@
+## [1.12.0-dev.5](https://github.com/rimixyz/morphe-patches/compare/v1.12.0-dev.4...v1.12.0-dev.5) (2026-12-07)
+
+### 🐛 Bug Fixes
+
+* Retro Bowl unlock via callback original e conexao sintetizada ([90018cf](https://github.com/rimixyz/morphe-patches/commit/90018cfd237b921f7cb187a2180ddb0aef42ec03))
+
 ## [1.12.0-dev.4](https://github.com/rimixyz/morphe-patches/compare/v1.12.0-dev.3...v1.12.0-dev.4) (2026-12-07)
 
 ### 🐛 Bug Fixes
