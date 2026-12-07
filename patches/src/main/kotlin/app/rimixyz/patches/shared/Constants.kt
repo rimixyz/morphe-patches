@@ -85,6 +85,23 @@ object Constants {
         )
     )
 
+    val COMPATIBILITY_EASY_VOICE_RECORDER = Compatibility(
+        name = "Easy Voice Recorder",
+        packageName = "com.coffeebeanventures.easyvoicerecorder",
+        apkFileType = ApkFileType.APKM,
+        appIconColor = 0xFF5722,
+        signatures = setOf(
+            // SHA-256 do certificado do signer do base.apk analisado (apksigner
+            // --print-certs; o Source Stamp 3257d599... fica à parte).
+            "30f59bae6b6855f781c1fe1cdfeea5665d5389255ff4679377c2f3259dbb192b"
+        ),
+        targets = listOf(
+            // APKM analisado: SHA-256 0E449769F09A92668C2185EC9DDFD95B0F2B80700E1C7498581648F7CB99A8D0.
+            // base.apk:          3D5D7D2D3DDE0F818E30AD2D1610FC245391DD972A70DE66CCC7BA86FEF0AB52.
+            AppTarget(version = "3.1.0", versionCode = 363100301, minSdk = 30)
+        )
+    )
+
     val COMPATIBILITY_HABITNOW = Compatibility(
         name = "HabitNow",
         packageName = "com.habitnow",
