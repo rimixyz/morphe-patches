@@ -1,3 +1,9 @@
+## [1.12.0-dev.4](https://github.com/rimixyz/morphe-patches/compare/v1.12.0-dev.3...v1.12.0-dev.4) (2026-12-07)
+
+### 🐛 Bug Fixes
+
+* usa callback original do Retro Bowl para gerar o unlock ([e141065](https://github.com/rimixyz/morphe-patches/commit/e141065b1798091ff2236ad87ea2e4ff56359aef))
+
 ## [1.12.0-dev.3](https://github.com/rimixyz/morphe-patches/compare/v1.12.0-dev.2...v1.12.0-dev.3) (2026-12-07)
 
 ### 🐛 Bug Fixes
