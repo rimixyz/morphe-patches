@@ -1,3 +1,9 @@
+## [1.12.0-dev.7](https://github.com/rimixyz/morphe-patches/compare/v1.12.0-dev.6...v1.12.0-dev.7) (2026-12-07)
+
+### 🐛 Bug Fixes
+
+* alinha C2 do Retro Bowl ao consume verificado em emulador ([99e6aa9](https://github.com/rimixyz/morphe-patches/commit/99e6aa9d0d059b2c43b7901ff1294c6d5c18b7b9))
+
 ## [1.12.0-dev.6](https://github.com/rimixyz/morphe-patches/compare/v1.12.0-dev.5...v1.12.0-dev.6) (2026-12-07)
 
 ### 🐛 Bug Fixes
