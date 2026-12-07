@@ -214,6 +214,23 @@ object Constants {
         )
     )
 
+    val COMPATIBILITY_READEST = Compatibility(
+        name = "Readest",
+        packageName = "com.bilingify.readest",
+        apkFileType = ApkFileType.APKS,
+        appIconColor = 0x37474F,
+        signatures = setOf(
+            // SHA-256 do certificado v2/v3 do base.apk analisado (distribuição Play,
+            // CN=Android com Source Stamp; o stamp 3257d599... fica à parte).
+            "e0e76055808d3adea0d1cf7c208540a3dd4be64d175c0fde26577d9c5b295f51"
+        ),
+        targets = listOf(
+            // Bundle analisado: SHA-256 DB22541C0F6F17D56B5F611BC20A991E11D644B73D536A95952CDD1DC922FA93.
+            // base.apk:          D8ABCBC6D177C224C88879036E639A347B22C670289F2418B7CC7CE1ADDA0EF6.
+            AppTarget(version = "0.12.26", versionCode = 12027, minSdk = 26)
+        )
+    )
+
     val COMPATIBILITY_RECOVER_DELETED_MESSAGES = Compatibility(
         name = "Recover Deleted Messages",
         packageName = "recover.deleted.messages.business.messagerecovery",

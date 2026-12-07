@@ -106,6 +106,11 @@ export const APP_REGISTRY = [
     aliases: ["poco-launcher", "pocolauncher", "poco launcher"],
   },
   {
+    name: "Readest",
+    emoji: "📚",
+    aliases: ["readest"],
+  },
+  {
     name: "Recover Deleted Messages",
     emoji: "💬",
     aliases: [

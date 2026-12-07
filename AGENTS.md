@@ -152,6 +152,7 @@ Always use the exact canonical name, scope, and emoji below. **When adding suppo
 | ⚽ | New Star Soccer | `new-star-soccer` |
 | 🔔 | Notisave | `notisave` |
 | 🏠 | POCO Launcher | `poco-launcher` |
+| 📚 | Readest | `readest` |
 | 💬 | Recover Deleted Messages | `recover-deleted-messages` |
 | 🏈 | Retro Bowl | `retro-bowl` |
 | 🏹 | The Catapult | `the-catapult` |
