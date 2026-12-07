@@ -41,6 +41,17 @@ internal object QueryPurchasesAsyncFingerprint : Fingerprint(
     parameters = listOf("Ljava/lang/String;"),
 )
 
+/** Consulta de detalhes de produto — sem cliente de billing, vira no-op. */
+internal object QueryProductDetailsFingerprint : Fingerprint(
+    definingClass = "Lcom/newstargames/retrobowl/GooglePlayBillingService;",
+    name = "queryProductDetails",
+    returnType = "V",
+    parameters = listOf("Ljava/util/List;", "Ljava/lang/String;", "D"),
+    filters = listOf(
+        app.morphe.patcher.methodCall(definingClass = BILLING_CLIENT, name = "queryProductDetailsAsync", returnType = "V"),
+    ),
+)
+
 internal object VerifyPurchaseFingerprint : Fingerprint(
     definingClass = "Lcom/newstargames/retrobowl/RunnerBillingSecurity;",
     name = "verifyPurchase",

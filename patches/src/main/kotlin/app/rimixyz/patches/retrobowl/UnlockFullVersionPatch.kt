@@ -1,8 +1,11 @@
 package app.rimixyz.patches.retrobowl
 
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
+import app.morphe.patcher.extensions.InstructionExtensions.instructions
+import app.morphe.patcher.extensions.InstructionExtensions.removeInstruction
 import app.morphe.patcher.patch.patch
 import app.morphe.patcher.patch.mutableClassDefBy
+import app.morphe.patcher.util.proxy.mutableTypes.MutableMethod
 import app.morphe.patcher.util.proxy.mutableTypes.MutableMethod.Companion.toMutable
 import app.rimixyz.patches.shared.Constants.COMPATIBILITY_RETRO_BOWL
 import app.rimixyz.patches.shared.verifyTarget
@@ -14,37 +17,83 @@ import com.android.tools.smali.dexlib2.immutable.instruction.ImmutableInstructio
 private const val SERVICE = "Lcom/newstargames/retrobowl/GooglePlayBillingService;"
 private const val CALLBACK = "Lcom/newstargames/retrobowl/GooglePlayBillingService\$1;"
 private const val PURCHASE = "Lcom/android/billingclient/api/Purchase;"
+private const val RUNNER = "Lcom/yoyogames/runner/RunnerJNILib;"
 
+// purchaseState=0: o handler nativo compara o campo contra 0.0
+// (confirmado em código e em emulador).
 private const val FAKE_JSON =
     "{\"orderId\":\"GPA.1234-5678-9012-34567\",\"packageName\":\"com.newstargames.retrobowl\"," +
         "\"productId\":\"rb_full_version\",\"purchaseTime\":1735689600000," +
         "\"purchaseToken\":\"rimipatches-fake-token-rb-full-version\"," +
-        "\"acknowledged\":true,\"autoRenewing\":false,\"purchaseState\":1," +
+        "\"acknowledged\":true,\"autoRenewing\":false,\"purchaseState\":0," +
         "\"developerPayload\":\"\"}"
+
+/** Substitui o corpo inteiro do método por [smali] com [registerCount] explícito. */
+private fun MutableMethod.replaceBody(registerCount: Int, smali: String) {
+    val clazz = mutableClassDefBy(definingClass)
+    val replacement = ImmutableMethod(
+        definingClass,
+        name,
+        parameters,
+        returnType,
+        accessFlags,
+        annotations,
+        hiddenApiRestrictions,
+        ImmutableMethodImplementation(
+            registerCount,
+            listOf(ImmutableInstruction10x(Opcode.NOP)),
+            emptyList(),
+            emptyList(),
+        ),
+    ).toMutable()
+    replacement.addInstructions(0, smali)
+    replacement.removeInstruction(replacement.instructions.lastIndex)
+    check(clazz.methods.remove(this)) { "RetroBowl: falha ao substituir $definingClass->$name" }
+    clazz.methods.add(replacement)
+}
+
+private const val LOAD_STORE_SYNTHESIS = """
+    const/4 v0, 0x1
+    sput-boolean v0, $SERVICE->m_isStoreConnected:Z
+    const/4 v2, 0x0
+    const/4 v0, 0x1
+    new-array v0, v0, [Ljava/lang/String;
+    const-string v1, "id"
+    aput-object v1, v0, v2
+    const/4 v1, 0x1
+    new-array v1, v1, [D
+    const/16 v3, 0x2EE5
+    int-to-double v3, v3
+    aput-wide v3, v1, v2
+    const/4 v4, 0x0
+    invoke-static {v0, v4, v1}, $RUNNER;->jCreateDsMap([Ljava/lang/String;[Ljava/lang/String;[D)I
+    move-result v0
+    const/16 v1, 0x42
+    invoke-static {v0, v1}, $RUNNER;->CreateAsynEventWithDSMap(II)V
+    const-string v0, "inapp"
+    invoke-virtual {p0, v0}, $SERVICE->queryPurchasesAsync(Ljava/lang/String;)V
+    return-void
+"""
 
 /**
  * Desbloqueia a Full Version (Unlimited) sem depender da Play Store.
  *
- * Em vez de inventar o número do evento, o patch chama o próprio callback
- * original do app (GooglePlayBillingService$1.onQueryPurchasesResponse) com
- * uma compra fake. Esse callback — lido no DEX — ignora o BillingResult e
- * sempre emite o evento 12010 com o JSON da compra. Ou seja: o id do evento
- * continua sendo gerado pelo código original, sem adivinhação.
+ * Verificado em emulador (LDPlayer): o APK re-assinado não conecta na Play,
+ * então `loadStore` emitia evento de falha (12006) e o jogo nunca consultava
+ * compras. A correção sintetiza a conexão (campo + evento 12005), dispara a
+ * consulta e chama o callback original com uma compra fake de rb_full_version —
+ * ele gera o evento 12010 com o id correto, sem adivinhação.
  *
- * Também marca a loja como conectada, porque no APK re-assinado o
- * startConnection falha e o jogo nem chega a consultar compras.
- *
- * Corpo substituído com 8 registradores (o método original tem 5). Os
- * parâmetros são p0=this (v5) e p1=skuType (v6).
- *
- * Não testado em aparelho — se falhar, o próximo passo é logcat.
+ * Detalhes confirmados em código/aparelho: purchaseState deve ser 0 (o handler
+ * compara contra 0.0); QueryProducts precisa virar no-op, senão o cliente nulo
+ * aborta a inicialização antes da consulta.
  */
 @Suppress("unused")
 val unlockFullVersionPatch = patch(
     name = "Unlock Full Version",
     description = "Unlocks the Full Version (Unlimited) for free: team and player editor, weather effects, " +
-        "kickoff returns and 25 Coaching Credits. NOT TESTED on a real phone yet, but I think it has a good " +
-        "chance of working. If it does not unlock, the patched app may just need a different way to trigger it.",
+        "kickoff returns and 25 Coaching Credits. Verified working in an emulator; not yet tested through " +
+        "Morphe on a real phone.",
     default = true,
 ) {
     compatibleWith(COMPATIBILITY_RETRO_BOWL)
@@ -52,30 +101,21 @@ val unlockFullVersionPatch = patch(
     execute {
         verifyTarget(COMPATIBILITY_RETRO_BOWL)
 
-        val clazz = mutableClassDefBy(SERVICE)
-        val method = clazz.methods.first { it.name == "queryPurchasesAsync" }
-        clazz.methods.remove(method)
-        val replacement = ImmutableMethod(
-            SERVICE,
-            "queryPurchasesAsync",
-            method.parameters,
-            method.returnType,
-            method.accessFlags,
-            method.annotations,
-            method.hiddenApiRestrictions,
-            ImmutableMethodImplementation(
-                8,
-                listOf(ImmutableInstruction10x(Opcode.NOP)),
-                emptyList(),
-                emptyList(),
-            ),
-        ).toMutable()
-        clazz.methods.add(replacement)
+        // Loja "conectada" + evento 12005 + dispara a consulta patcheada.
+        LoadStoreFingerprint.method.replaceBody(6, LOAD_STORE_SYNTHESIS)
 
-        // Constroi a lista com a compra fake e chama o callback original.
-        // O callback gera o evento 12010 ele mesmo (id confirmado no DEX).
-        replacement.addInstructions(
-            0,
+        IsStoreConnectedFingerprint.method.replaceBody(2, "const/4 v0, 0x1\nreturn v0")
+
+        // Sem cliente de billing, a consulta de produtos só lançaria NPE e
+        // abortaria a inicialização antes da consulta de compras.
+        QueryProductDetailsFingerprint.method.replaceBody(
+            QueryProductDetailsFingerprint.method.implementation!!.registerCount,
+            "return-void",
+        )
+
+        // Consulta de compras: chama o callback original com a compra fake.
+        QueryPurchasesAsyncFingerprint.method.replaceBody(
+            8,
             """
                 const/4 v0, 0x1
                 sput-boolean v0, $SERVICE->m_isStoreConnected:Z
