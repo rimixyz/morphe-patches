@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` for **[v1.13.0](https://github.com/rimixyz/morphe-patches/releases/tag/v1.13.0)** (`main`)&nbsp;&nbsp;&middot;&nbsp;&nbsp;**63 patches** across **24 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;back to [README](README.md)
+> Generated from `patches-list.json` for **[v1.13.1-dev.1](https://github.com/rimixyz/morphe-patches/releases/tag/v1.13.1-dev.1)** (`dev`)&nbsp;&nbsp;&middot;&nbsp;&nbsp;**63 patches** across **24 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;back to [README](README.md)
 
 ---
 
@@ -12,7 +12,7 @@
 
 **Supported versions:**
 
-| 3.1.6896.1 |
+| 3.1.6988 |
 | :---: |
 
 | Patch | Details |

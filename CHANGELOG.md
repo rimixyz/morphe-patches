@@ -1,3 +1,13 @@
+# 🚀 v1.13.1-dev.1 — 2026-12-09
+
+## 🎯 Updated App Support
+
+- 📦 **17TRACK** `v3.1.6896.1` → `v3.1.6988` — Verified & updated both patches
+
+---
+
+🔗 **Full Changelog:** [`v1.13.0...v1.13.1-dev.1`](https://github.com/rimixyz/morphe-patches/compare/v1.13.0...v1.13.1-dev.1)
+
 # 🚀 v1.13.0 — 2026-12-07
 
 ## ✨ New Features
