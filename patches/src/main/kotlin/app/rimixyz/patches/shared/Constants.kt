@@ -11,11 +11,12 @@ object Constants {
     val COMPATIBILITY_17TRACK = Compatibility(
         name = "17TRACK",
         packageName = "yqtrack.app",
-        apkFileType = ApkFileType.APK,
+        apkFileType = ApkFileType.APKS,
         appIconColor = 0x1878F3,
         targets = listOf(
-            // Version analyzed and confirmed by reverse engineering of the APK.
-            AppTarget(version = "3.1.6896.1")
+            // APKS analisado: SHA-256 ed1cafb92155ebb5a62601add5605e6b25e1ae09d8d33c0db6af7938707f6a7f.
+            // base.apk:          ee689e63c4d471638940df10c32ead6b4f8500a8f07f2b27d03eed54b598b7c6.
+            AppTarget(version = "3.1.6988", versionCode = 10488)
         )
     )
 
