@@ -27,7 +27,7 @@ Personal collection of Android app & game patches for use with [Morphe](https://
 ## 🩹 Patches
 
 <!-- PATCHES_START -->
-> **[v1.13.1-dev.3](https://github.com/rimixyz/morphe-patches/releases/tag/v1.13.1-dev.3)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**63 patches** across **24 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.14.0-dev.1](https://github.com/rimixyz/morphe-patches/releases/tag/v1.14.0-dev.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**68 patches** across **25 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 ### ⭐ Actively Maintained
 
@@ -60,6 +60,7 @@ Personal collection of Android app & game patches for use with [Morphe](https://
 | <img src="https://publicmetadata.co.uk/com.newstargames.retrobowl" width="24" height="24" align="top" alt=""> [**Retro Bowl**](PATCHES.md#retro-bowl-comnewstargamesretrobowl) | 2 | `1.6.54` | [`com.newstargames.retrobowl`](https://play.google.com/store/apps/details?id=com.newstargames.retrobowl) |
 | <img src="https://publicmetadata.co.uk/com.tdm.manager" width="24" height="24" align="top" alt=""> [**TDM**](PATCHES.md#tdm-comtdmmanager) | 1 | `2.2.4` | [`com.tdm.manager`](https://play.google.com/store/apps/details?id=com.tdm.manager) |
 | <img src="https://publicmetadata.co.uk/com.byv.TheCatapult" width="24" height="24" align="top" alt=""> [**The Catapult**](PATCHES.md#the-catapult-combyvthecatapult) | 2 | `1.4.1` | [`com.byv.TheCatapult`](https://play.google.com/store/apps/details?id=com.byv.TheCatapult) |
+| <img src="https://publicmetadata.co.uk/com.byv.TheCatapult2" width="24" height="24" align="top" alt=""> [**The Catapult 2**](PATCHES.md#the-catapult-2-combyvthecatapult2) | 5 | `8.3.7` | [`com.byv.TheCatapult2`](https://play.google.com/store/apps/details?id=com.byv.TheCatapult2) |
 | <img src="https://publicmetadata.co.uk/com.ibillstudio.thedaycouple" width="24" height="24" align="top" alt=""> [**The Couple (Days in Love)**](PATCHES.md#the-couple-days-in-love-comibillstudiothedaycouple) | 2 | `v4.0.11` | [`com.ibillstudio.thedaycouple`](https://play.google.com/store/apps/details?id=com.ibillstudio.thedaycouple) |
 | <img src="https://publicmetadata.co.uk/com.aboutjsp.thedaybefore" width="24" height="24" align="top" alt=""> [**The Day Before**](PATCHES.md#the-day-before-comaboutjspthedaybefore) | 2 | `v5.3.0` | [`com.aboutjsp.thedaybefore`](https://play.google.com/store/apps/details?id=com.aboutjsp.thedaybefore) |
 | <img src="https://publicmetadata.co.uk/video.downloader.videodownloader.tube" width="24" height="24" align="top" alt=""> [**Video Downloader**](PATCHES.md#video-downloader-videodownloadervideodownloadertube) | 1 | `1.49.0` | [`video.downloader.videodownl…`](https://play.google.com/store/apps/details?id=video.downloader.videodownloader.tube "video.downloader.videodownloader.tube") |

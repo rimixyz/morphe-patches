@@ -1,3 +1,14 @@
+# 🚀 v1.14.0-dev.1 — 2026-12-10
+
+## ✨ New Features
+
+- 🏹 **The Catapult 2** `v8.3.7` — Free gems, instant ad rewards & free specials
+- 🏹 **The Catapult 2** `v8.3.7` — Unlock VIP & Remove Ads
+
+---
+
+🔗 **Full Changelog:** [`v1.13.1-dev.3...v1.14.0-dev.1`](https://github.com/rimixyz/morphe-patches/compare/v1.13.1-dev.3...v1.14.0-dev.1)
+
 # 🚀 v1.13.1-dev.3 — 2026-12-10
 
 ## 🐛 Bug Fixes
