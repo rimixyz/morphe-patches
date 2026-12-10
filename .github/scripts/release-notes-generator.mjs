@@ -125,6 +125,17 @@ export const APP_REGISTRY = [
     aliases: ["retro-bowl", "retrobowl", "retro bowl"],
   },
   {
+    // Antes de "The Catapult": o nome curto é substring do nome com "2".
+    name: "The Catapult 2",
+    emoji: "🏹",
+    aliases: [
+      "the-catapult-2",
+      "thecatapult2",
+      "the catapult 2",
+      "catapult 2",
+    ],
+  },
+  {
     name: "The Catapult",
     emoji: "🏹",
     aliases: ["the-catapult", "thecatapult", "the catapult"],
