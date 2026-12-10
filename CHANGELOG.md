@@ -1,3 +1,13 @@
+# 🚀 v1.13.1-dev.3 — 2026-12-10
+
+## 🐛 Bug Fixes
+
+- 🎮 **YourLife Simulator** — Fixed diamond spending outside the store and perm income
+
+---
+
+🔗 **Full Changelog:** [`v1.13.1-dev.2...v1.13.1-dev.3`](https://github.com/rimixyz/morphe-patches/compare/v1.13.1-dev.2...v1.13.1-dev.3)
+
 # 🚀 v1.13.1-dev.2 — 2026-12-10
 
 ## 🐛 Bug Fixes
