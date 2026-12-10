@@ -1,3 +1,13 @@
+# 🚀 v1.13.1-dev.2 — 2026-12-10
+
+## 🐛 Bug Fixes
+
+- 🏈 **Retro Bowl** — Fixed smali syntax errors in Retro Bowl patches
+
+---
+
+🔗 **Full Changelog:** [`v1.13.1-dev.1...v1.13.1-dev.2`](https://github.com/rimixyz/morphe-patches/compare/v1.13.1-dev.1...v1.13.1-dev.2)
+
 # 🚀 v1.13.1-dev.1 — 2026-12-09
 
 ## 🎯 Updated App Support
