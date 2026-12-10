@@ -12,13 +12,12 @@ import app.rimixyz.patches.shared.verifyTarget
  * interstitial e banner cruzam para o DEX.
  *
  * Não tocar em `loadRewardedAd`/`showRewardedAd`: rewarded é opt-in e segue
- * ativo também na conta paga. Evidência deste build em
- * APK-Analises/The-Catapult-20261210-172301/analysis/{02,08,09}.
+ * ativo também na conta paga.
  */
 @Suppress("unused")
 val removeAdsInTheCatapult2Patch = patch(
     name = "Remove ads",
-    description = "Removes interstitial and banner ads by blocking their load/show calls in the MAX plugin bridge, granting the local effect of the paid remove-ads purchase. Rewarded ads are untouched.",
+    description = "Removes interstitial and banner ads, granting the local effect of the paid remove-ads purchase. Rewarded ads are untouched.",
     default = true,
 ) {
     compatibleWith(COMPATIBILITY_THECATAPULT2)

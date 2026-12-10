@@ -20,13 +20,13 @@ import java.nio.ByteOrder
  * Patch nativo de 8 bytes no `libil2cpp.so` do split arm64: troca o prólogo
  * por `mov w0, #1 ; ret`. VAs e words validados por disassembly do .so exato
  * (SHA-256 c83EE02BEE9C5BA3948E1C69D37DC71D303C727D627C22FFC46EC57AD6AC8DDA)
- * e por A/B no LDPlayer (coroa "VIP" -> "Ativo"). Evidência em
- * APK-Analises/The-Catapult-20261210-172301/analysis/{02,10,11}.
+ * e por A/B em emulador (coroa "VIP" -> "Ativo"), sem evidência de servidor
+ * neste build.
  */
 @Suppress("unused")
 val unlockVipInTheCatapult2Patch = patch(
     name = "Unlock VIP",
-    description = "Grants the paid VIP subscription benefits for free, including double coins, the daily VIP chest, the Premium wheel segment, and ad-free play.",
+    description = "Grants paid VIP benefits for free, including double coins, the daily VIP chest, the Premium wheel segment, and ad-free play.",
     default = true,
 ) {
     compatibleWith(COMPATIBILITY_THECATAPULT2)
