@@ -174,6 +174,7 @@ Always use the exact canonical name, scope, and emoji below. **When adding suppo
 | 🏹 | The Catapult | `the-catapult` |
 | 💑 | The Couple (Days in Love) | `the-couple` |
 | 🗓️ | The Day Before | `the-day-before` |
+| 🏝️ | TheNotch | `thenotch` |
 | 📥 | TDM | `tdm` |
 | ⬇️ | Video Downloader | `video-downloader` |
 | 🤼 | Wrestling Revolution | `wrestling-revolution` |

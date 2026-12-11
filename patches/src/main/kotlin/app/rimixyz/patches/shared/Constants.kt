@@ -335,6 +335,18 @@ object Constants {
         )
     )
 
+    val COMPATIBILITY_THENOTCH = Compatibility(
+        name = "TheNotch",
+        packageName = "com.dattatech.thenotch",
+        apkFileType = ApkFileType.APKS,
+        appIconColor = 0x37474F,
+        targets = listOf(
+            // Analyzed APKS: SHA-256 e055b4b3e9c0147fe3f1733f44cc1ce811bf57cab9c1267b2d9aaabeeb3ea18e.
+            // base.apk:      4ec37a20d9ec50a701de7fe49a2d779724c986d0cbc468179aa07478838a42a4.
+            AppTarget(version = "0.1.52", versionCode = 56, minSdk = 32)
+        )
+    )
+
     val COMPATIBILITY_TDM = Compatibility(
         name = "TDM",
         packageName = "com.tdm.manager",
