@@ -48,7 +48,7 @@ Guidelines for AI coding agents working in `rimixyz/morphe-patches`.
   2. Register the canonical app name, scope, and emoji in `.github/scripts/release-notes-generator.mjs` (`APP_REGISTRY`) and in the registry table below.
   3. *(Optional)* Add its `packageName` to `"maintained"` in `.github/apps-metadata.json` only if it should appear under **⭐ Actively Maintained** (otherwise it defaults to **📦 One-off / As-is**).
   4. Verify Gradle build/tests (`./gradlew :patches:buildAndroid :patches:test --no-daemon`) and script tests (`node --test`, `python3 -m unittest`).
-  5. Commit on `dev` using `feat(<scope>): v<ver> — <Summary>`, test on a real device, then promote to `main`.
+  5. Commit all patches for the app as a **single unified commit** on `dev` using `feat(<scope>): v<ver> — <Summary>`, test on a real device, then promote to `main`.
 
 ---
 
@@ -128,6 +128,7 @@ All releases — **GitHub Releases**, **`CHANGELOG.md`**, and **`patches-bundle.
 | *(Hidden from notes)* | `chore:`, `docs:`, `refactor:`, `test:`, `ci:` | `docs: update README badges` |
 
 - Always write release-triggering commit subjects (`feat`, `bump`, `perf`, `fix`) in **English**.
+- **Unify multiple commits into one:** `.github/scripts/release-notes-generator.mjs` emits one bullet per commit, so **never** push multiple release-triggering commits (`feat`, `bump`, `perf`, `fix`) for the same app in the same push/PR/release. Always squash or amend them into a **single unified commit** with one combined summary (e.g. `feat(<scope>): v<ver> — Unlock VIP, remove ads & free gems`) instead of posting separate commits that produce duplicate bullets for the same app.
 - When iterating on a brand-new app on `dev` before promoting to `main`, squash or keep follow-up tweaks clean so internal dev-branch iterations don't pollute the stable release notes.
 - If a release note on GitHub is ever edited manually afterward, keep it 100% aligned with the template above.
 
