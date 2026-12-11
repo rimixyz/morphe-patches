@@ -1,3 +1,13 @@
+# 🚀 v1.14.0-dev.2 (2026-12-11)
+
+## 🐛 Bug Fixes
+
+- 🏹 **The Catapult 2** — Grant jewels directly and unlock all bonus items from the IAP popup
+
+---
+
+🔗 **Full Changelog:** [`v1.14.0-dev.1...v1.14.0-dev.2`](https://github.com/rimixyz/morphe-patches/compare/v1.14.0-dev.1...v1.14.0-dev.2)
+
 # 🚀 v1.14.0-dev.1 (2026-12-10)
 
 ## ✨ New Features
