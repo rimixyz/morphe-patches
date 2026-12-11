@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` for **[v1.14.0](https://github.com/rimixyz/morphe-patches/releases/tag/v1.14.0)** (`main`)&nbsp;&nbsp;&middot;&nbsp;&nbsp;**68 patches** across **25 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;back to [README](README.md)
+> Generated from `patches-list.json` for **[v1.15.0-dev.1](https://github.com/rimixyz/morphe-patches/releases/tag/v1.15.0-dev.1)** (`dev`)&nbsp;&nbsp;&middot;&nbsp;&nbsp;**70 patches** across **26 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;back to [README](README.md)
 
 ---
 
@@ -391,6 +391,24 @@
 |---|---|
 | <a id="the-day-before-remove-ads"></a>[**Remove ads**](patches/src/main/kotlin/app/rimixyz/patches/thedaybefore/RemoveAdsPatch.kt) | Removes ads locally (unlocks the separate one-time ad-removal upgrade). |
 | <a id="the-day-before-unlock-premium"></a>[**Unlock premium**](patches/src/main/kotlin/app/rimixyz/patches/thedaybefore/UnlockPremiumPatch.kt) | Unlocks premium subscription features locally. |
+
+---
+
+## TheNotch (com.dattatech.thenotch)
+
+<img src="https://publicmetadata.co.uk/com.dattatech.thenotch" width="48" height="48" align="top" alt="">
+
+**Status:** 📦 One-off / As-is&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Play Store](https://play.google.com/store/apps/details?id=com.dattatech.thenotch)
+
+**Supported versions:**
+
+| 0.1.52 |
+| :---: |
+
+| Patch | Details |
+|---|---|
+| <a id="thenotch-disable-pairip-license-check"></a>[**Disable PairIP license check**](patches/src/main/kotlin/app/rimixyz/patches/thenotch/DisablePairIpLicenseCheckPatch.kt) | Skips the startup license check that can close patched installs. |
+| <a id="thenotch-unlock-pro"></a>[**Unlock Pro**](patches/src/main/kotlin/app/rimixyz/patches/thenotch/UnlockProPatch.kt) | Unlocks Pro features locally, including the locked history view and notification ball, without a purchase. |
 
 ---
 

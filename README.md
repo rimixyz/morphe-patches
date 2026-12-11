@@ -27,7 +27,7 @@ Personal collection of Android app & game patches for use with [Morphe](https://
 ## 🩹 Patches
 
 <!-- PATCHES_START -->
-> **[v1.14.0](https://github.com/rimixyz/morphe-patches/releases/tag/v1.14.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**68 patches** across **25 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.15.0-dev.1](https://github.com/rimixyz/morphe-patches/releases/tag/v1.15.0-dev.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**70 patches** across **26 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 ### ⭐ Actively Maintained
 
@@ -63,6 +63,7 @@ Personal collection of Android app & game patches for use with [Morphe](https://
 | <img src="https://publicmetadata.co.uk/com.byv.TheCatapult2" width="24" height="24" align="top" alt=""> [**The Catapult 2**](PATCHES.md#the-catapult-2-combyvthecatapult2) | 5 | `8.3.7` | [`com.byv.TheCatapult2`](https://play.google.com/store/apps/details?id=com.byv.TheCatapult2) |
 | <img src="https://publicmetadata.co.uk/com.ibillstudio.thedaycouple" width="24" height="24" align="top" alt=""> [**The Couple (Days in Love)**](PATCHES.md#the-couple-days-in-love-comibillstudiothedaycouple) | 2 | `v4.0.11` | [`com.ibillstudio.thedaycouple`](https://play.google.com/store/apps/details?id=com.ibillstudio.thedaycouple) |
 | <img src="https://publicmetadata.co.uk/com.aboutjsp.thedaybefore" width="24" height="24" align="top" alt=""> [**The Day Before**](PATCHES.md#the-day-before-comaboutjspthedaybefore) | 2 | `v5.3.0` | [`com.aboutjsp.thedaybefore`](https://play.google.com/store/apps/details?id=com.aboutjsp.thedaybefore) |
+| <img src="https://publicmetadata.co.uk/com.dattatech.thenotch" width="24" height="24" align="top" alt=""> [**TheNotch**](PATCHES.md#thenotch-comdattatechthenotch) | 2 | `0.1.52` | [`com.dattatech.thenotch`](https://play.google.com/store/apps/details?id=com.dattatech.thenotch) |
 | <img src="https://publicmetadata.co.uk/video.downloader.videodownloader.tube" width="24" height="24" align="top" alt=""> [**Video Downloader**](PATCHES.md#video-downloader-videodownloadervideodownloadertube) | 1 | `1.49.0` | [`video.downloader.videodownl…`](https://play.google.com/store/apps/details?id=video.downloader.videodownloader.tube "video.downloader.videodownloader.tube") |
 | <img src="https://publicmetadata.co.uk/air.WRCareer" width="24" height="24" align="top" alt=""> [**Wrestling Revolution**](PATCHES.md#wrestling-revolution-airwrcareer) | 2 | `2.150.64` | [`air.WRCareer`](https://play.google.com/store/apps/details?id=air.WRCareer) |
 | <img src="https://publicmetadata.co.uk/videoeditor.videorecorder.screenrecorder" width="24" height="24" align="top" alt=""> [**XRecorder**](PATCHES.md#xrecorder-videoeditorvideorecorderscreenrecorder) | 5 | `2.5.6.1` | [`videoeditor.videorecorder.s…`](https://play.google.com/store/apps/details?id=videoeditor.videorecorder.screenrecorder "videoeditor.videorecorder.screenrecorder") |

@@ -1,3 +1,13 @@
+# 🚀 v1.15.0-dev.1 (2026-12-11)
+
+## ✨ New Features
+
+- 🏝️ **TheNotch** `v0.1.52` — Unlock Pro and disable PairIP license check
+
+---
+
+🔗 **Full Changelog:** [`v1.14.0...v1.15.0-dev.1`](https://github.com/rimixyz/morphe-patches/compare/v1.14.0...v1.15.0-dev.1)
+
 # 🚀 v1.14.0 (2026-12-11)
 
 ## ✨ New Features
