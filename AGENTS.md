@@ -11,6 +11,20 @@ Guidelines for AI coding agents working in `rimixyz/morphe-patches`.
   - `node --test .github/scripts/release-notes-generator.test.mjs` (when touching release tooling)
   - `python3 -m unittest discover -s .github/scripts -p "test_*.py" -v` (when touching README/PATCHES tooling)
 - **Generated files:** Do **not** manually edit `CHANGELOG.md`, `PATCHES.md`, `patches-list.json`, `patches-bundle.json`, or `gradle.properties` in feature/fix PRs — `semantic-release` regenerates them automatically on release.
+- **Git & merge safety:** Never force-push over `semantic-release` commits or tags. When merging `dev` → `main`, resolve any conflicts on generated files (`CHANGELOG.md`, `PATCHES.md`, `README.md`, `patches-list.json`, `patches-bundle.json`, `gradle.properties`) by keeping `main`'s versions so CI regenerates them cleanly.
+
+---
+
+## OpSec, Privacy & Hygiene (Strict)
+
+**Nothing personal, identifying, sensitive, or proprietary may ever leak** into code, comments, KDoc, commit messages, git metadata, PRs, issues, `README.md`, or `PATCHES.md`:
+
+- **Zero PII & location leaks:** never include real names, personal email addresses (always use the GitHub noreply address in git config), usernames/handles other than `rimixyz`, phone numbers, IP addresses, location/country/timezone references or badges, or non-English text in tracked files or commits.
+- **Zero machine & device leaks:** never commit or mention local filesystem paths (`C:\Users\...`, `/home/...`, `/Users/...`), hostnames, SSH host aliases, personal phone/device models, ADB serial numbers, or raw logcat dumps.
+- **Zero secrets & credentials:** never commit signing keys (`morphe-signing.key`, `*.jks`, `*.keystore`, `*.p12`, `*.pem`), GitHub PATs/tokens, API keys, `.env` files, or `local.properties`.
+- **Zero APKs & vendor content dumps:** never commit APKs/XAPKs/APKMs, `.dex`/`.so`/ELF binaries, `resources.arsc`, `jadx`/smali dumps, or large copied blocks of proprietary app bytecode/assets — commit only minimal patch code, fingerprints, and clean Java extensions.
+- **Zero scratch & AI residue:** never commit scratch folders, temp outputs, `.claude/`/`.cursor/`/`.gemini/` configs, "AI-crafted"/"AI-generated" copy, or AI `Co-Authored-By:` trailers in README, patch descriptions, comments, or commits.
+- **Always review before committing:** inspect `git status` and `git diff --staged` before every commit and push to verify no sensitive data, untracked artifacts, or unintended changes are included.
 
 ---
 
@@ -30,12 +44,12 @@ Guidelines for AI coding agents working in `rimixyz/morphe-patches`.
   python3 .github/scripts/generate_banner.py
   ```
 - Follow `NOTICE` Section 7c in branding: inside Morphe Manager the bundle name is **`RimiPatches`** (`patches/build.gradle.kts`), and in the README banner it is **`rimixyz's patches`** (*for use with Morphe*) — never brand it as an official Morphe product.
-- **OpSec & hygiene:** never commit APKs, signing keys, personal data, location/country badges, or "AI-crafted" copy in README, patch descriptions, or commits.
 
 ---
 
 ## Patch Conventions & New App Checklist
 
+- **Isolate app changes:** when adding or updating patches for an app, never silently modify unrelated apps' patches, fingerprints, or compatibility entries — avoid unverified regressions in other apps.
 - **Shared utilities:** always declare app targets in `patches/src/main/kotlin/app/rimixyz/patches/shared/Constants.kt` (`COMPATIBILITY_*`) and reuse the shared helpers (`TargetGuard.kt` / `verifyTarget`, `ManifestUtils.kt`, `PatchUtils.kt`) instead of duplicating boilerplate.
 - **User-facing names & descriptions** (shown directly in Morphe Manager and `PATCHES.md`):
   - Use **English**, sentence case, and imperative verbs for patch names (`Unlock premium`, `Unlock Pro`, `Disable ads`, `Disable ads and tracking`, `Disable analytics and tracking`, `Disable PairIP license check`, `Hide <UI element>`). Never put internal SDK names in patch names.
