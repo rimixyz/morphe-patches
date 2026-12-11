@@ -73,7 +73,7 @@ All releases — **GitHub Releases**, **`CHANGELOG.md`**, and **`patches-bundle.
 ### Template
 
 ```markdown
-# 🚀 vX.Y.Z — YYYY-MM-DD
+# 🚀 vX.Y.Z (YYYY-MM-DD)
 
 ## ✨ New Features
 
@@ -101,7 +101,7 @@ All releases — **GitHub Releases**, **`CHANGELOG.md`**, and **`patches-bundle.
 ### Mandatory Formatting Rules
 
 1. **Language:** Always **English** — write all release-triggering commits and GitHub Release bodies in English.
-2. **Header:** `# 🚀 vX.Y.Z — YYYY-MM-DD` (exact UTC date, em-dash `—` with spaces).
+2. **Header:** `# 🚀 vX.Y.Z (YYYY-MM-DD)` (exact UTC date in parentheses — required by Morphe Manager's `ChangelogParser` to display full version history).
 3. **Sections (canonical order; omit empty sections):**
    1. `## ✨ New Features` — New app support or brand-new patches (`feat`).
    2. `## 🎯 Updated App Support` — Target version bumps for existing apps (`bump`).

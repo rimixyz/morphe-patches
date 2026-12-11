@@ -1,4 +1,4 @@
-# 🚀 v1.13.0 — 2026-12-07
+# 🚀 v1.13.0 (2026-12-07)
 
 ## ✨ New Features
 
@@ -10,7 +10,7 @@
 
 🔗 **Full Changelog:** [`v1.12.0...v1.13.0`](https://github.com/rimixyz/morphe-patches/compare/v1.12.0...v1.13.0)
 
-# 🚀 v1.13.0-dev.3 — 2026-12-07
+# 🚀 v1.13.0-dev.3 (2026-12-07)
 
 ## ✨ New Features
 
@@ -20,7 +20,7 @@
 
 🔗 **Full Changelog:** [`v1.13.0-dev.2...v1.13.0-dev.3`](https://github.com/rimixyz/morphe-patches/compare/v1.13.0-dev.2...v1.13.0-dev.3)
 
-# 🚀 v1.13.0-dev.2 — 2026-12-07
+# 🚀 v1.13.0-dev.2 (2026-12-07)
 
 ## ✨ New Features
 
@@ -30,7 +30,7 @@
 
 🔗 **Full Changelog:** [`v1.13.0-dev.1...v1.13.0-dev.2`](https://github.com/rimixyz/morphe-patches/compare/v1.13.0-dev.1...v1.13.0-dev.2)
 
-# 🚀 v1.13.0-dev.1 — 2026-12-07
+# 🚀 v1.13.0-dev.1 (2026-12-07)
 
 ## ✨ New Features
 
@@ -40,7 +40,7 @@
 
 🔗 **Full Changelog:** [`v1.12.0...v1.13.0-dev.1`](https://github.com/rimixyz/morphe-patches/compare/v1.12.0...v1.13.0-dev.1)
 
-# 🚀 v1.12.0 — 2026-12-07
+# 🚀 v1.12.0 (2026-12-07)
 
 ## ✨ New Features
 
@@ -56,7 +56,7 @@
 
 🔗 **Full Changelog:** [`v1.11.0...v1.12.0`](https://github.com/rimixyz/morphe-patches/compare/v1.11.0...v1.12.0)
 
-# 🚀 v1.11.0 — 2026-12-06
+# 🚀 v1.11.0 (2026-12-06)
 
 ## ✨ New Features
 
@@ -69,7 +69,7 @@
 
 🔗 **Full Changelog:** [`v1.10.1...v1.11.0`](https://github.com/rimixyz/morphe-patches/compare/v1.10.1...v1.11.0)
 
-# 🚀 v1.10.1 — 2026-12-05
+# 🚀 v1.10.1 (2026-12-05)
 
 ## 🎯 Updated App Support
 
@@ -83,7 +83,7 @@
 
 🔗 **Full Changelog:** [`v1.10.0...v1.10.1`](https://github.com/rimixyz/morphe-patches/compare/v1.10.0...v1.10.1)
 
-# 🚀 v1.10.0 — 2026-12-05
+# 🚀 v1.10.0 (2026-12-05)
 
 ## ✨ New Features
 
@@ -101,7 +101,7 @@
 
 🔗 **Full Changelog:** [`v1.9.0...v1.10.0`](https://github.com/rimixyz/morphe-patches/compare/v1.9.0...v1.10.0)
 
-# 🚀 v1.9.0 — 2026-12-05
+# 🚀 v1.9.0 (2026-12-05)
 
 ## ✨ New Features
 
@@ -116,7 +116,7 @@
 
 🔗 **Full Changelog:** [`v1.8.0...v1.9.0`](https://github.com/rimixyz/morphe-patches/compare/v1.8.0...v1.9.0)
 
-# 🚀 v1.8.0 — 2026-11-25
+# 🚀 v1.8.0 (2026-11-25)
 
 ## ✨ New Features
 
@@ -128,7 +128,7 @@
 
 🔗 **Full Changelog:** [`v1.7.0...v1.8.0`](https://github.com/rimixyz/morphe-patches/compare/v1.7.0...v1.8.0)
 
-# 🚀 v1.7.0 — 2026-11-25
+# 🚀 v1.7.0 (2026-11-25)
 
 ## ✨ New Features
 
@@ -142,7 +142,7 @@
 
 🔗 **Full Changelog:** [`v1.6.6...v1.7.0`](https://github.com/rimixyz/morphe-patches/compare/v1.6.6...v1.7.0)
 
-# 🚀 v1.6.6 — 2026-11-23
+# 🚀 v1.6.6 (2026-11-23)
 
 ## 🔧 Improvements
 
@@ -155,7 +155,7 @@
 
 🔗 **Full Changelog:** [`v1.6.5...v1.6.6`](https://github.com/rimixyz/morphe-patches/compare/v1.6.5...v1.6.6)
 
-# 🚀 v1.6.5 — 2026-11-23
+# 🚀 v1.6.5 (2026-11-23)
 
 ## ✨ New Features
 
@@ -170,7 +170,7 @@
 
 🔗 **Full Changelog:** [`v1.6.4...v1.6.5`](https://github.com/rimixyz/morphe-patches/compare/v1.6.4...v1.6.5)
 
-# 🚀 v1.6.4 — 2026-11-22
+# 🚀 v1.6.4 (2026-11-22)
 
 ## 🐛 Bug Fixes
 
@@ -180,7 +180,7 @@
 
 🔗 **Full Changelog:** [`v1.6.3...v1.6.4`](https://github.com/rimixyz/morphe-patches/compare/v1.6.3...v1.6.4)
 
-# 🚀 v1.6.3 — 2026-11-22
+# 🚀 v1.6.3 (2026-11-22)
 
 ## 🐛 Bug Fixes
 
@@ -190,7 +190,7 @@
 
 🔗 **Full Changelog:** [`v1.6.2...v1.6.3`](https://github.com/rimixyz/morphe-patches/compare/v1.6.2...v1.6.3)
 
-# 🚀 v1.6.2 — 2026-11-22
+# 🚀 v1.6.2 (2026-11-22)
 
 ## ✨ New Features
 
@@ -200,7 +200,7 @@
 
 🔗 **Full Changelog:** [`v1.6.1...v1.6.2`](https://github.com/rimixyz/morphe-patches/compare/v1.6.1...v1.6.2)
 
-# 🚀 v1.6.1 — 2026-11-22
+# 🚀 v1.6.1 (2026-11-22)
 
 ## 🐛 Bug Fixes
 
@@ -211,7 +211,7 @@
 
 🔗 **Full Changelog:** [`v1.6.0...v1.6.1`](https://github.com/rimixyz/morphe-patches/compare/v1.6.0...v1.6.1)
 
-# 🚀 v1.6.0 — 2026-11-22
+# 🚀 v1.6.0 (2026-11-22)
 
 ## ✨ New Features
 
@@ -227,7 +227,7 @@
 
 🔗 **Full Changelog:** [`v1.5.1...v1.6.0`](https://github.com/rimixyz/morphe-patches/compare/v1.5.1...v1.6.0)
 
-# 🚀 v1.5.1 — 2026-11-21
+# 🚀 v1.5.1 (2026-11-21)
 
 ## 🐛 Bug Fixes
 
@@ -237,7 +237,7 @@
 
 🔗 **Full Changelog:** [`v1.5.0...v1.5.1`](https://github.com/rimixyz/morphe-patches/compare/v1.5.0...v1.5.1)
 
-# 🚀 v1.5.0 — 2026-11-21
+# 🚀 v1.5.0 (2026-11-21)
 
 ## ✨ New Features
 
@@ -247,7 +247,7 @@
 
 🔗 **Full Changelog:** [`v1.4.0...v1.5.0`](https://github.com/rimixyz/morphe-patches/compare/v1.4.0...v1.5.0)
 
-# 🚀 v1.4.0 — 2026-11-21
+# 🚀 v1.4.0 (2026-11-21)
 
 ## ✨ New Features
 
@@ -257,7 +257,7 @@
 
 🔗 **Full Changelog:** [`v1.3.4...v1.4.0`](https://github.com/rimixyz/morphe-patches/compare/v1.3.4...v1.4.0)
 
-# 🚀 v1.3.4 — 2026-11-16
+# 🚀 v1.3.4 (2026-11-16)
 
 ## 🐛 Bug Fixes
 
@@ -267,7 +267,7 @@
 
 🔗 **Full Changelog:** [`v1.3.3...v1.3.4`](https://github.com/rimixyz/morphe-patches/compare/v1.3.3...v1.3.4)
 
-# 🚀 v1.3.3 — 2026-11-16
+# 🚀 v1.3.3 (2026-11-16)
 
 ## 🐛 Bug Fixes
 
@@ -277,7 +277,7 @@
 
 🔗 **Full Changelog:** [`v1.3.2...v1.3.3`](https://github.com/rimixyz/morphe-patches/compare/v1.3.2...v1.3.3)
 
-# 🚀 v1.3.2 — 2026-11-16
+# 🚀 v1.3.2 (2026-11-16)
 
 ## 🐛 Bug Fixes
 
@@ -287,7 +287,7 @@
 
 🔗 **Full Changelog:** [`v1.3.1...v1.3.2`](https://github.com/rimixyz/morphe-patches/compare/v1.3.1...v1.3.2)
 
-# 🚀 v1.3.1 — 2026-11-16
+# 🚀 v1.3.1 (2026-11-16)
 
 ## 🐛 Bug Fixes
 
@@ -297,7 +297,7 @@
 
 🔗 **Full Changelog:** [`v1.3.0...v1.3.1`](https://github.com/rimixyz/morphe-patches/compare/v1.3.0...v1.3.1)
 
-# 🚀 v1.3.0 — 2026-11-16
+# 🚀 v1.3.0 (2026-11-16)
 
 ## ✨ New Features
 
@@ -307,7 +307,7 @@
 
 🔗 **Full Changelog:** [`v1.2.0...v1.3.0`](https://github.com/rimixyz/morphe-patches/compare/v1.2.0...v1.3.0)
 
-# 🚀 v1.2.0 — 2026-11-16
+# 🚀 v1.2.0 (2026-11-16)
 
 ## ✨ New Features
 
@@ -317,7 +317,7 @@
 
 🔗 **Full Changelog:** [`v1.1.0...v1.2.0`](https://github.com/rimixyz/morphe-patches/compare/v1.1.0...v1.2.0)
 
-# 🚀 v1.1.0 — 2026-11-16
+# 🚀 v1.1.0 (2026-11-16)
 
 ## ✨ New Features
 
@@ -327,7 +327,7 @@
 
 🔗 **Full Changelog:** [`v1.0.0...v1.1.0`](https://github.com/rimixyz/morphe-patches/compare/v1.0.0...v1.1.0)
 
-# 🚀 v1.0.0 — 2026-11-16
+# 🚀 v1.0.0 (2026-11-16)
 
 ## ✨ New Features
 
