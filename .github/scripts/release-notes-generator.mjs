@@ -462,7 +462,7 @@ export async function generateNotes(pluginConfig = {}, context) {
     });
   }
 
-  const lines = [`# 🚀 v${version} — ${releaseDate}`];
+  const lines = [`# 🚀 v${version} (${releaseDate})`];
 
   for (const { heading } of SECTIONS) {
     const items = grouped.get(heading);
