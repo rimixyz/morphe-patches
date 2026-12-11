@@ -170,6 +170,7 @@ Always use the exact canonical name, scope, and emoji below. **When adding suppo
 | 📚 | Readest | `readest` |
 | 💬 | Recover Deleted Messages | `recover-deleted-messages` |
 | 🏈 | Retro Bowl | `retro-bowl` |
+| 🏹 | The Catapult 2 | `the-catapult-2` |
 | 🏹 | The Catapult | `the-catapult` |
 | 💑 | The Couple (Days in Love) | `the-couple` |
 | 🗓️ | The Day Before | `the-day-before` |

@@ -282,6 +282,22 @@ object Constants {
         )
     )
 
+    val COMPATIBILITY_THECATAPULT2 = Compatibility(
+        name = "The Catapult 2",
+        packageName = "com.byv.TheCatapult2",
+        apkFileType = ApkFileType.APKS,
+        appIconColor = 0x6D4C41,
+        signatures = setOf(
+            // SHA-256 of the v2/v3 signing certificate from the analyzed base.apk (Source Stamp excluded).
+            "19df75299a935db7e0a17c255d20511a7e2bc493e0006d5e55fda4a28678ad78"
+        ),
+        targets = listOf(
+            // Analyzed APKS: SHA-256 635060EEC5D6FB3F92ADA06B3275DD47647F45DF84FD7B998314D091A40A4A9B.
+            // base.apk:      81367F4660215A6D3CB49470F80896B0700DAE12DC76D1B72870E699C2F21537.
+            AppTarget(version = "8.3.7", versionCode = 247, minSdk = 24)
+        )
+    )
+
     val COMPATIBILITY_THEDAYBEFORE = Compatibility(
         name = "The Day Before",
         packageName = "com.aboutjsp.thedaybefore",
