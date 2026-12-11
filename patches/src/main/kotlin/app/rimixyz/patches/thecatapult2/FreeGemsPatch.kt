@@ -8,20 +8,22 @@ import java.nio.ByteBuffer
 import java.nio.ByteOrder
 
 /**
- * Pacotes de Jóias (moeda premium paga) creditados sem compra.
+ * Jewel packs (paid premium currency) credited without a purchase.
  *
- * `DonatePanelJewelControl.TryPurchaseItem` carrega o índice do produto em
- * `[item+0x30]`/`[item+0x34]` (seleção pelo bool de desconto), mas a quantia
- * creditada pelo callback de compra real (`PurchaseCallback`) é `[item+0x1C]`.
- * O patch lê `[item+0x1C]` e chama `GameCurrencyManager.AddCurrency` com o
- * singleton do mesmo slot usado pelo callback real (`0x4556000+0xCF0`, com o
- * deref duplo `[[slot]+0xB8]`), tipo `2` (jóias) e essa quantia. Nenhum recibo
- * fabricado: o BillingClient sequer é acionado e o crédito passa pelo helper
- * legítimo.
+ * The real purchase callback (`DonatePanelJewelControl.PurchaseCallback`)
+ * credits `GameCurrencyManager.AddCurrency` with type `2` (jewels) and the
+ * amount `[item+0x1C]` (`DonateJewelData.PurchaseCount`), then fires the
+ * `CurrencyEarned` (0xE) event with that amount.
  *
- * Dois blocos (o normal e o de desconto) são reescritos; o bônus
- * "Assistir AD +300" não é tocado. Words validados por capstone no
- * libil2cpp.so exato de 8.3.7.
+ * Both `DonatePanelJewelControl.TryPurchaseItem` overloads (regular and
+ * discount) are rewritten end to end: they resolve the `DonateJewelData` by
+ * index, perform exactly that grant and return `true`. The flow no longer
+ * depends on Play Billing or on the original purchase-type/weekend guards.
+ * No receipt is fabricated: the BillingClient is never touched and the
+ * credit goes through the legitimate helper.
+ *
+ * The "Watch AD +300" bonus is left untouched. Words validated with capstone
+ * against the exact 8.3.7 libil2cpp.so.
  */
 @Suppress("unused")
 val freeGemsInTheCatapult2Patch = patch(
@@ -43,23 +45,22 @@ val freeGemsInTheCatapult2Patch = patch(
 
 private data class GemBlock(val va: Long, val expected: IntArray, val patched: IntArray)
 
-// ldr w19,[x21,#0x1c] ; adrp x8,0x4556000 ; ldr x8,[x8,#0xcf0] ; ldr x8,[x8]
-// ldr x8,[x8,#0xb8] ; ldr x0,[x8] ; mov w1,#2 ; mov w2,w19 ; mov x3,xzr ; bl AddCurrency(0x2453b4c)
-// ... NOPs ... ; mov w0,#1 (mantido no primeiro bloco)
-private val SITE1_OLD = intArrayOf(0x37000054.toInt(), 0xb94032b3.toInt(), 0xd0010b74.toInt(), 0xf9429a94.toInt(), 0xf9400280.toInt(), 0xb940e008.toInt(), 0x35000048.toInt(), 0x97e2d4c6.toInt(), 0xf0012635.toInt(), 0x396322a8.toInt(), 0x350000c8.toInt(), 0xd0010b60.toInt(), 0xf9429800.toInt(), 0x97e2d474.toInt(), 0x52800028.toInt(), 0x392322a8.toInt(), 0xf9400280.toInt(), 0xb940e008.toInt(), 0x35000068.toInt(), 0x97e2d4ba.toInt(), 0xf9400280.toInt(), 0xf9405c08.toInt(), 0xf9400100.toInt(), 0xb4000120.toInt(), 0x2a1303e1.toInt(), 0xaa1f03e2.toInt(), 0x97e7b80c.toInt(), 0x52800020.toInt())
-private val SITE1_NEW = intArrayOf(0xb9401eb3.toInt(), 0xd0010b68.toInt(), 0xf9467908.toInt(), 0xf9400108.toInt(), 0xf9405d08.toInt(), 0xf9400100.toInt(), 0x52800041.toInt(), 0x2a1303e2.toInt(), 0xaa1f03e3.toInt(), 0x9401aadc.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0x52800020.toInt())
-private val SITE2_OLD = intArrayOf(0x36000094.toInt(), 0xb9403aa8.toInt(), 0x7100011f.toInt(), 0x5400004c.toInt(), 0xb94032b3.toInt(), 0xb0010b74.toInt(), 0xf9429a94.toInt(), 0xf9400280.toInt(), 0xb940e008.toInt(), 0x35000048.toInt(), 0x97e2d478.toInt(), 0xd0012635.toInt(), 0x396322a8.toInt(), 0x350000c8.toInt(), 0xb0010b60.toInt(), 0xf9429800.toInt(), 0x97e2d426.toInt(), 0x52800028.toInt(), 0x392322a8.toInt(), 0xf9400280.toInt(), 0xb940e008.toInt(), 0x35000068.toInt(), 0x97e2d46c.toInt(), 0xf9400280.toInt(), 0xf9405c08.toInt(), 0xf9400100.toInt(), 0xb4000120.toInt(), 0x2a1303e1.toInt(), 0xaa1f03e2.toInt(), 0x97e7b7be.toInt())
-private val SITE2_NEW = intArrayOf(0xb9401eb3.toInt(), 0xb0010b68.toInt(), 0xf9467908.toInt(), 0xf9400108.toInt(), 0xf9405d08.toInt(), 0xf9400100.toInt(), 0x52800041.toInt(), 0x2a1303e2.toInt(), 0xaa1f03e3.toInt(), 0x9401aa91.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt())
+// Full body of both TryPurchaseItem overloads (0x23E8F10 and 0x23E903C) rewritten:
+// FindItem -> AddCurrency(type 2, [item+0x1C]) -> CurrencyEarned(0xE) event -> return true.
+private val SITE1_OLD = intArrayOf(0xa9bd5ffe.toInt(), 0xa90157f6.toInt(), 0xa9024ff4.toInt(), 0xf0012657.toInt(), 0xb0010b76.toInt(), 0x395b02e8.toInt(), 0xf940f2d6.toInt(), 0x2a0203f4.toInt(), 0x2a0103f3.toInt(), 0xaa0003f5.toInt(), 0x37000128.toInt(), 0xb0010b60.toInt(), 0xf940f000.toInt(), 0x97e2d49e.toInt(), 0xd0010b60.toInt(), 0xf9429800.toInt(), 0x97e2d49b.toInt(), 0x52800028.toInt(), 0x391b02e8.toInt(), 0xaa1503e0.toInt(), 0x2a1303e1.toInt(), 0x97ffff7d.toInt(), 0xf94002c8.toInt(), 0xaa0003f5.toInt(), 0xb940e109.toInt(), 0x35000069.toInt(), 0xaa0803e0.toInt(), 0x97e2d4dc.toInt(), 0xaa1503e0.toInt(), 0xaa1f03e1.toInt(), 0xaa1f03e2.toInt(), 0x94730dec.toInt(), 0x36000060.toInt(), 0x2a1f03e0.toInt(), 0x14000024.toInt(), 0xb40004f5.toInt(), 0xb94036b3.toInt(), 0x2a1f03e0.toInt(), 0x34000413.toInt(), 0x5284e208.toInt(), 0x6b08027f.toInt(), 0x540003a0.toInt(), 0x37000054.toInt(), 0xb94032b3.toInt(), 0xd0010b74.toInt(), 0xf9429a94.toInt(), 0xf9400280.toInt(), 0xb940e008.toInt(), 0x35000048.toInt(), 0x97e2d4c6.toInt(), 0xf0012635.toInt(), 0x396322a8.toInt(), 0x350000c8.toInt(), 0xd0010b60.toInt(), 0xf9429800.toInt(), 0x97e2d474.toInt(), 0x52800028.toInt(), 0x392322a8.toInt(), 0xf9400280.toInt(), 0xb940e008.toInt(), 0x35000068.toInt(), 0x97e2d4ba.toInt(), 0xf9400280.toInt(), 0xf9405c08.toInt(), 0xf9400100.toInt(), 0xb4000120.toInt(), 0x2a1303e1.toInt(), 0xaa1f03e2.toInt(), 0x97e7b80c.toInt(), 0x52800020.toInt(), 0xa9424ff4.toInt(), 0xa94157f6.toInt(), 0xa8c35ffe.toInt(), 0xd65f03c0.toInt(), 0x97e2d4f6.toInt())
+private val SITE1_NEW = intArrayOf(0xa9be57fe.toInt(), 0xa9014ff4.toInt(), 0x97ffff90.toInt(), 0xaa0003f5.toInt(), 0xb4000295.toInt(), 0xd0010b68.toInt(), 0xf9467908.toInt(), 0xf9400108.toInt(), 0xf9405d08.toInt(), 0xf9400100.toInt(), 0xb40001c0.toInt(), 0xb9401eb4.toInt(), 0x52800041.toInt(), 0x2a1403e2.toInt(), 0xaa1f03e3.toInt(), 0x9401ab00.toInt(), 0x340000d4.toInt(), 0x528001c0.toInt(), 0x2a1403e1.toInt(), 0x52800022.toInt(), 0xaa1f03e3.toInt(), 0x97ff6117.toInt(), 0x52800020.toInt(), 0x14000002.toInt(), 0x2a1f03e0.toInt(), 0xa9414ff4.toInt(), 0xa8c257fe.toInt(), 0xd65f03c0.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt())
+private val SITE2_OLD = intArrayOf(0xa9bd5ffe.toInt(), 0xa90157f6.toInt(), 0xa9024ff4.toInt(), 0xd0012657.toInt(), 0x90010b76.toInt(), 0x395b06e8.toInt(), 0xf940f2d6.toInt(), 0x2a0203f4.toInt(), 0x2a0103f3.toInt(), 0xaa0003f5.toInt(), 0x37000128.toInt(), 0x90010b60.toInt(), 0xf940f000.toInt(), 0x97e2d453.toInt(), 0xb0010b60.toInt(), 0xf9429800.toInt(), 0x97e2d450.toInt(), 0x52800028.toInt(), 0x391b06e8.toInt(), 0xaa1503e0.toInt(), 0x2a1303e1.toInt(), 0x97ffff69.toInt(), 0xf94002c8.toInt(), 0xaa0003f5.toInt(), 0xb940e109.toInt(), 0x35000069.toInt(), 0xaa0803e0.toInt(), 0x97e2d491.toInt(), 0xaa1503e0.toInt(), 0xaa1f03e1.toInt(), 0xaa1f03e2.toInt(), 0x94730da1.toInt(), 0x36000060.toInt(), 0x2a1f03e0.toInt(), 0x14000027.toInt(), 0xb4000555.toInt(), 0xb94036b3.toInt(), 0x2a1f03e0.toInt(), 0x34000473.toInt(), 0x5284e208.toInt(), 0x6b08027f.toInt(), 0x54000400.toInt(), 0x36000094.toInt(), 0xb9403aa8.toInt(), 0x7100011f.toInt(), 0x5400004c.toInt(), 0xb94032b3.toInt(), 0xb0010b74.toInt(), 0xf9429a94.toInt(), 0xf9400280.toInt(), 0xb940e008.toInt(), 0x35000048.toInt(), 0x97e2d478.toInt(), 0xd0012635.toInt(), 0x396322a8.toInt(), 0x350000c8.toInt(), 0xb0010b60.toInt(), 0xf9429800.toInt(), 0x97e2d426.toInt(), 0x52800028.toInt(), 0x392322a8.toInt(), 0xf9400280.toInt(), 0xb940e008.toInt(), 0x35000068.toInt(), 0x97e2d46c.toInt(), 0xf9400280.toInt(), 0xf9405c08.toInt(), 0xf9400100.toInt(), 0xb4000120.toInt(), 0x2a1303e1.toInt(), 0xaa1f03e2.toInt(), 0x97e7b7be.toInt(), 0x52800020.toInt(), 0xa9424ff4.toInt(), 0xa94157f6.toInt(), 0xa8c35ffe.toInt(), 0xd65f03c0.toInt(), 0x97e2d4a8.toInt())
+private val SITE2_NEW = intArrayOf(0xa9be57fe.toInt(), 0xa9014ff4.toInt(), 0x97ffff7c.toInt(), 0xaa0003f5.toInt(), 0xb4000295.toInt(), 0xb0010b68.toInt(), 0xf9467908.toInt(), 0xf9400108.toInt(), 0xf9405d08.toInt(), 0xf9400100.toInt(), 0xb40001c0.toInt(), 0xb9401eb4.toInt(), 0x52800041.toInt(), 0x2a1403e2.toInt(), 0xaa1f03e3.toInt(), 0x9401aab5.toInt(), 0x340000d4.toInt(), 0x528001c0.toInt(), 0x2a1403e1.toInt(), 0x52800022.toInt(), 0xaa1f03e3.toInt(), 0x97ff60cc.toInt(), 0x52800020.toInt(), 0x14000002.toInt(), 0x2a1f03e0.toInt(), 0xa9414ff4.toInt(), 0xa8c257fe.toInt(), 0xd65f03c0.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt(), 0xd503201f.toInt())
 
 private val GEM_BLOCKS = listOf(
-    GemBlock(0x23E8FB8L, SITE1_OLD, SITE1_NEW),
-    GemBlock(0x23E90E4L, SITE2_OLD, SITE2_NEW),
+    GemBlock(0x23E8F10L, SITE1_OLD, SITE1_NEW),
+    GemBlock(0x23E903CL, SITE2_OLD, SITE2_NEW),
 )
 
 private fun creditGemsDirectly(bytes: ByteArray) {
     val buf = ByteBuffer.wrap(bytes).order(ByteOrder.LITTLE_ENDIAN)
     check(bytes.size >= 64 && buf.get(4).toInt() == 2 && buf.get(5).toInt() == 1) {
-        "TheCatapult2: libil2cpp.so não é ELF64 LE"
+        "TheCatapult2: libil2cpp.so is not ELF64 LE"
     }
 
     val phOff = buf.getLong(32)
@@ -76,14 +77,14 @@ private fun creditGemsDirectly(bytes: ByteArray) {
             null
         }
     }
-    check(segments.isNotEmpty()) { "TheCatapult2: PT_LOAD não encontrado no libil2cpp.so" }
+    check(segments.isNotEmpty()) { "TheCatapult2: PT_LOAD not found in libil2cpp.so" }
 
     for (block in GEM_BLOCKS) {
         val segment = segments.firstOrNull { block.va in it.vaddr until it.vaddr + it.fileSize }
-            ?: error("TheCatapult2: VA 0x${block.va.toString(16)} fora dos segmentos carregáveis")
+            ?: error("TheCatapult2: VA 0x${block.va.toString(16)} outside the loadable segments")
         val offset = (segment.offset + (block.va - segment.vaddr)).toInt()
         check((0 until block.expected.size).all { buf.getInt(offset + it * 4) == block.expected[it] }) {
-            "TheCatapult2: bloco de jóias em 0x${block.va.toString(16)} divergiu do build 8.3.7"
+            "TheCatapult2: jewel block at 0x${block.va.toString(16)} diverged from build 8.3.7"
         }
         block.patched.forEachIndexed { i, word -> buf.putInt(offset + i * 4, word) }
     }
