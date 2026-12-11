@@ -1,3 +1,22 @@
+# 🚀 v1.14.0 (2026-12-11)
+
+## ✨ New Features
+
+- 🏹 **The Catapult 2** `v8.3.7` — Unlock VIP, remove ads, free gems, instant ad rewards & free specials
+
+## 🎯 Updated App Support
+
+- 📦 **17TRACK** `v3.1.6896.1` → `v3.1.6988` — Verified & updated both patches
+
+## 🐛 Bug Fixes
+
+- 🏈 **Retro Bowl** — Fixed smali syntax errors in Retro Bowl patches
+- 🎮 **YourLife Simulator** — Fixed diamond spending outside the store and permanent income
+
+---
+
+🔗 **Full Changelog:** [`v1.13.0...v1.14.0`](https://github.com/rimixyz/morphe-patches/compare/v1.13.0...v1.14.0)
+
 # 🚀 v1.13.0 (2026-12-07)
 
 ## ✨ New Features
