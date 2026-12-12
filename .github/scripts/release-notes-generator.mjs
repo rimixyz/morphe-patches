@@ -125,6 +125,11 @@ export const APP_REGISTRY = [
     aliases: ["retro-bowl", "retrobowl", "retro bowl"],
   },
   {
+    name: "Sleep Cycle",
+    emoji: "🌙",
+    aliases: ["sleep-cycle", "sleepcycle", "sleep cycle"],
+  },
+  {
     // Placed before "The Catapult" since the shorter name is a substring of the "2" variant.
     name: "The Catapult 2",
     emoji: "🏹",

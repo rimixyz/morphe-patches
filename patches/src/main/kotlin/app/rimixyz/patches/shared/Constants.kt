@@ -265,6 +265,22 @@ object Constants {
         )
     )
 
+    val COMPATIBILITY_SLEEPCYCLE = Compatibility(
+        name = "Sleep Cycle",
+        packageName = "com.northcube.sleepcycle",
+        apkFileType = ApkFileType.APKS,
+        appIconColor = 0x311B92,
+        signatures = setOf(
+            // SHA-256 of the v2/v3 signing certificate from the analyzed base.apk (Source Stamp excluded).
+            "f9e746cd9d4be57e23663e9826baff5a4775e80257980a3f986eb1eb4eec9970"
+        ),
+        targets = listOf(
+            // Analyzed APKS: SHA-256 63087664a2a578f5677bd0132d1bd1fd3e6a6e2464eb6cf1ec1ce0b65418a47e.
+            // base.apk:      5b0172fd7a5af692b7f0c87bbf8b7722a7763894c58fa4f8689427c7cd31faa8.
+            AppTarget(version = "4.26.48", versionCode = 10461, minSdk = 29)
+        )
+    )
+
     val COMPATIBILITY_THECATAPULT = Compatibility(
         name = "The Catapult",
         packageName = "com.byv.TheCatapult",
