@@ -375,6 +375,18 @@ object Constants {
         )
     )
 
+    val COMPATIBILITY_AMPEREFLOW = Compatibility(
+        name = "AmpereFlow",
+        packageName = "com.androxus.batterymeter",
+        apkFileType = ApkFileType.APKS,
+        appIconColor = 0x43A047,
+        targets = listOf(
+            // Analyzed APKS: SHA-256 35DA82105F697CA872B26EB3223AFDADF36FDC321BF367F05173BF1E1818937B.
+            // base.apk:      35FEFC617FEF92EF8E7F66B63BE02DC9A80F90602B3CD769B8296690DB43A359.
+            AppTarget(version = "2.3.4", versionCode = 134, minSdk = 29)
+        )
+    )
+
     val COMPATIBILITY_TDM = Compatibility(
         name = "TDM",
         packageName = "com.tdm.manager",

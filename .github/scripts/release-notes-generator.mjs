@@ -26,6 +26,11 @@ export const APP_REGISTRY = [
     aliases: ["17track", "seventrack", "yqtrack"],
   },
   {
+    name: "AmpereFlow",
+    emoji: "🔋",
+    aliases: ["ampereflow", "ampere-flow", "ampere flow", "batterymeter"],
+  },
+  {
     name: "Auto Clicker (for Games)",
     emoji: "🕹️",
     aliases: [
