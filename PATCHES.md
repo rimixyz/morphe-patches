@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` for **[v1.15.0-dev.3](https://github.com/rimixyz/morphe-patches/releases/tag/v1.15.0-dev.3)** (`dev`)&nbsp;&nbsp;&middot;&nbsp;&nbsp;**73 patches** across **28 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;back to [README](README.md)
+> Generated from `patches-list.json` for **[v1.15.0-dev.4](https://github.com/rimixyz/morphe-patches/releases/tag/v1.15.0-dev.4)** (`dev`)&nbsp;&nbsp;&middot;&nbsp;&nbsp;**75 patches** across **29 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;back to [README](README.md)
 
 ---
 
@@ -37,6 +37,24 @@
 |---|---|
 | <a id="action-notch-disable-pairip-license-check"></a>[**Disable PairIP license check**](patches/src/main/kotlin/app/rimixyz/patches/actionnotch/DisablePairIpLicenseCheckPatch.kt) | Skips the startup license check that can close patched installs. |
 | <a id="action-notch-unlock-pro"></a>[**Unlock Pro**](patches/src/main/kotlin/app/rimixyz/patches/actionnotch/UnlockProPatch.kt) | Unlocks premium features and removes ads locally, without a purchase. |
+
+---
+
+## AmpereFlow (com.androxus.batterymeter)
+
+<img src="https://publicmetadata.co.uk/com.androxus.batterymeter" width="48" height="48" align="top" alt="">
+
+**Status:** 📦 One-off / As-is&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Play Store](https://play.google.com/store/apps/details?id=com.androxus.batterymeter)
+
+**Supported versions:**
+
+| 2.3.4 |
+| :---: |
+
+| Patch | Details |
+|---|---|
+| <a id="ampereflow-disable-pairip-license-check"></a>[**Disable PairIP license check**](patches/src/main/kotlin/app/rimixyz/patches/ampereflow/DisablePairIpLicenseCheckPatch.kt) | Skips the startup PairIP license check so patched installs can launch. |
+| <a id="ampereflow-unlock-premium"></a>[**Unlock premium**](patches/src/main/kotlin/app/rimixyz/patches/ampereflow/UnlockPremiumPatch.kt) | Unlocks all premium features and removes ads. |
 
 ---
 

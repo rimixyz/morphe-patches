@@ -1,3 +1,13 @@
+# 🚀 v1.15.0-dev.4 (2026-12-12)
+
+## ✨ New Features
+
+- 🔋 **AmpereFlow** `v2.3.4` — Unlock Pro, remove ads & disable PairIP license check
+
+---
+
+🔗 **Full Changelog:** [`v1.15.0-dev.3...v1.15.0-dev.4`](https://github.com/rimixyz/morphe-patches/compare/v1.15.0-dev.3...v1.15.0-dev.4)
+
 # 🚀 v1.15.0-dev.3 (2026-12-12)
 
 ## ✨ New Features

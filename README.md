@@ -27,7 +27,7 @@ Personal collection of Android app & game patches for use with [Morphe](https://
 ## 🩹 Patches
 
 <!-- PATCHES_START -->
-> **[v1.15.0-dev.3](https://github.com/rimixyz/morphe-patches/releases/tag/v1.15.0-dev.3)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**73 patches** across **28 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.15.0-dev.4](https://github.com/rimixyz/morphe-patches/releases/tag/v1.15.0-dev.4)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**75 patches** across **29 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 ### ⭐ Actively Maintained
 
@@ -46,6 +46,7 @@ Personal collection of Android app & game patches for use with [Morphe](https://
 |---|:---:|---|---|
 | <img src="https://publicmetadata.co.uk/yqtrack.app" width="24" height="24" align="top" alt=""> [**17TRACK**](PATCHES.md#17track-yqtrackapp) | 2 | `3.1.6988` | [`yqtrack.app`](https://play.google.com/store/apps/details?id=yqtrack.app) |
 | <img src="https://publicmetadata.co.uk/com.androxus.touchthenotch" width="24" height="24" align="top" alt=""> [**Action Notch**](PATCHES.md#action-notch-comandroxustouchthenotch) | 2 | `1.7.3` | [`com.androxus.touchthenotch`](https://play.google.com/store/apps/details?id=com.androxus.touchthenotch) |
+| <img src="https://publicmetadata.co.uk/com.androxus.batterymeter" width="24" height="24" align="top" alt=""> [**AmpereFlow**](PATCHES.md#ampereflow-comandroxusbatterymeter) | 2 | `2.3.4` | [`com.androxus.batterymeter`](https://play.google.com/store/apps/details?id=com.androxus.batterymeter) |
 | <img src="https://publicmetadata.co.uk/com.truedevelopersstudio.automatictap.autoclicker" width="24" height="24" align="top" alt=""> [**Auto Clicker**](PATCHES.md#auto-clicker-comtruedevelopersstudioautomatictapautoclicker) | 2 | `2.3.0` | [`com.truedevelopersstudio.au…`](https://play.google.com/store/apps/details?id=com.truedevelopersstudio.automatictap.autoclicker "com.truedevelopersstudio.automatictap.autoclicker") |
 | <img src="https://publicmetadata.co.uk/autoclicker.clicker.autoclickerapp.autoclickerforgames" width="24" height="24" align="top" alt=""> [**Auto Clicker (for Games)**](PATCHES.md#auto-clicker-for-games-autoclickerclickerautoclickerappautoclickerforgames) | 2 | `1.4.9` | [`autoclicker.clicker.autocli…`](https://play.google.com/store/apps/details?id=autoclicker.clicker.autoclickerapp.autoclickerforgames "autoclicker.clicker.autoclickerapp.autoclickerforgames") |
 | <img src="https://publicmetadata.co.uk/com.xstudios.cleanx" width="24" height="24" align="top" alt=""> [**CleanX**](PATCHES.md#cleanx-comxstudioscleanx) | 3 | `1.0.10` | [`com.xstudios.cleanx`](https://play.google.com/store/apps/details?id=com.xstudios.cleanx) |
