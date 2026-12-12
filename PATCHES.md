@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` for **[v1.15.0-dev.1](https://github.com/rimixyz/morphe-patches/releases/tag/v1.15.0-dev.1)** (`dev`)&nbsp;&nbsp;&middot;&nbsp;&nbsp;**70 patches** across **26 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;back to [README](README.md)
+> Generated from `patches-list.json` for **[v1.15.0-dev.2](https://github.com/rimixyz/morphe-patches/releases/tag/v1.15.0-dev.2)** (`dev`)&nbsp;&nbsp;&middot;&nbsp;&nbsp;**72 patches** across **27 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;back to [README](README.md)
 
 ---
 
@@ -19,6 +19,24 @@
 |---|---|
 | <a id="17track-disable-ads-and-tracking"></a>[**Disable ads and tracking**](patches/src/main/kotlin/app/rimixyz/patches/seventrack/DisableAdsAndTrackingPatch.kt) | Blocks all ads, hides the Deals tab and promos, and disables analytics, crash reporting, and advertising ID access. |
 | <a id="17track-fix-firebase-after-re-signing"></a>[**Fix Firebase after re-signing**](patches/src/main/kotlin/app/rimixyz/patches/seventrack/FixFirebaseAfterResignPatch.kt) | Restores the original certificate SHA-1 so Firebase Auth (Google login) and push notifications keep working after the APK is re-signed. |
+
+---
+
+## Action Notch (com.androxus.touchthenotch)
+
+<img src="https://publicmetadata.co.uk/com.androxus.touchthenotch" width="48" height="48" align="top" alt="">
+
+**Status:** 📦 One-off / As-is&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Play Store](https://play.google.com/store/apps/details?id=com.androxus.touchthenotch)
+
+**Supported versions:**
+
+| 1.7.3 |
+| :---: |
+
+| Patch | Details |
+|---|---|
+| <a id="action-notch-disable-pairip-license-check"></a>[**Disable PairIP license check**](patches/src/main/kotlin/app/rimixyz/patches/actionnotch/DisablePairIpLicenseCheckPatch.kt) | Skips the startup license check that can close patched installs. |
+| <a id="action-notch-unlock-pro"></a>[**Unlock Pro**](patches/src/main/kotlin/app/rimixyz/patches/actionnotch/UnlockProPatch.kt) | Unlocks premium features and removes ads locally, without a purchase. |
 
 ---
 
