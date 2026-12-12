@@ -158,6 +158,11 @@ export const APP_REGISTRY = [
     aliases: ["the-day-before", "thedaybefore", "the day before"],
   },
   {
+    name: "Action Notch",
+    emoji: "📱",
+    aliases: ["action-notch", "actionnotch", "action notch", "touch-the-notch", "touchthenotch"],
+  },
+  {
     name: "TheNotch",
     emoji: "🏝️",
     aliases: ["thenotch", "the-notch", "the notch", "thenotch-dynamic-island"],

@@ -347,6 +347,18 @@ object Constants {
         )
     )
 
+    val COMPATIBILITY_ACTION_NOTCH = Compatibility(
+        name = "Action Notch",
+        packageName = "com.androxus.touchthenotch",
+        apkFileType = ApkFileType.APKS,
+        appIconColor = 0x37474F,
+        targets = listOf(
+            // Analyzed APKS: SHA-256 fdf964f0b40c2273f1bc1640c8c7ab43993782ea12cd5980f6e79395baefc421.
+            // base.apk:      2800fc4a7184ac2e64cabaa3b059a772a423b57de6e6d28769e615fb828318.
+            AppTarget(version = "1.7.3", versionCode = 73, minSdk = 29)
+        )
+    )
+
     val COMPATIBILITY_TDM = Compatibility(
         name = "TDM",
         packageName = "com.tdm.manager",

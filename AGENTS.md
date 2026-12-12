@@ -155,6 +155,7 @@ Always use the exact canonical name, scope, and emoji below. **When adding suppo
 | Emoji | Canonical Name | Scope |
 | :---: | --- | --- |
 | 📦 | 17TRACK | `17track` |
+| 📱 | Action Notch | `action-notch` |
 | 👆 | Auto Clicker | `auto-clicker` |
 | 🕹️ | Auto Clicker (for Games) | `auto-clicker-for-games` |
 | 🧹 | CleanX | `cleanx` |
