@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` for **[v1.15.0-dev.4](https://github.com/rimixyz/morphe-patches/releases/tag/v1.15.0-dev.4)** (`dev`)&nbsp;&nbsp;&middot;&nbsp;&nbsp;**75 patches** across **29 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;back to [README](README.md)
+> Generated from `patches-list.json` for **[v1.15.0-dev.5](https://github.com/rimixyz/morphe-patches/releases/tag/v1.15.0-dev.5)** (`dev`)&nbsp;&nbsp;&middot;&nbsp;&nbsp;**77 patches** across **30 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;back to [README](README.md)
 
 ---
 
@@ -264,6 +264,24 @@
 | <a id="notisave-disable-ads-and-tracking"></a>[**Disable ads and tracking**](patches/src/main/kotlin/app/rimixyz/patches/notisave/DisableAdsAndTrackingPatch.kt) | Blocks ads, disables analytics and tracking SDKs, and prevents advertising ID lookups. |
 | <a id="notisave-translate-to-brazilian-portuguese"></a>[**Translate to Brazilian Portuguese**](patches/src/main/kotlin/app/rimixyz/patches/notisave/TranslatePortuguesePatch.kt) | Adds Brazilian Portuguese translations when the device language is set to Portuguese (Brazil). |
 | <a id="notisave-unlock-premium"></a>[**Unlock premium**](patches/src/main/kotlin/app/rimixyz/patches/notisave/UnlockPremiumPatch.kt) | Unlocks premium features, locked settings, and the ad-free UI locally. |
+
+---
+
+## Period Calendar (com.popularapp.periodcalendar)
+
+<img src="https://publicmetadata.co.uk/com.popularapp.periodcalendar" width="48" height="48" align="top" alt="">
+
+**Status:** 📦 One-off / As-is&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Play Store](https://play.google.com/store/apps/details?id=com.popularapp.periodcalendar)
+
+**Supported versions:**
+
+| 1.80.371 |
+| :---: |
+
+| Patch | Details |
+|---|---|
+| <a id="period-calendar-remove-ads"></a>[**Remove ads**](patches/src/main/kotlin/app/rimixyz/patches/periodcalendar/RemoveAdsPatch.kt) | Removes ads locally (unlocks the separate one-time ad-removal upgrade). |
+| <a id="period-calendar-unlock-premium"></a>[**Unlock premium**](patches/src/main/kotlin/app/rimixyz/patches/periodcalendar/UnlockPremiumPatch.kt) | Unlocks all premium subscription features locally. |
 
 ---
 

@@ -1,3 +1,13 @@
+# 🚀 v1.15.0-dev.5 (2026-12-12)
+
+## ✨ New Features
+
+- 🩸 **Period Calendar** `v1.80.371` — Unlock premium & remove ads
+
+---
+
+🔗 **Full Changelog:** [`v1.15.0-dev.4...v1.15.0-dev.5`](https://github.com/rimixyz/morphe-patches/compare/v1.15.0-dev.4...v1.15.0-dev.5)
+
 # 🚀 v1.15.0-dev.4 (2026-12-12)
 
 ## ✨ New Features

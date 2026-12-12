@@ -27,7 +27,7 @@ Personal collection of Android app & game patches for use with [Morphe](https://
 ## 🩹 Patches
 
 <!-- PATCHES_START -->
-> **[v1.15.0-dev.4](https://github.com/rimixyz/morphe-patches/releases/tag/v1.15.0-dev.4)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**75 patches** across **29 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.15.0-dev.5](https://github.com/rimixyz/morphe-patches/releases/tag/v1.15.0-dev.5)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**77 patches** across **30 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 ### ⭐ Actively Maintained
 
@@ -56,6 +56,7 @@ Personal collection of Android app & game patches for use with [Morphe](https://
 | <img src="https://publicmetadata.co.uk/net.cachapa.libra" width="24" height="24" align="top" alt=""> [**Libra Weight Manager**](PATCHES.md#libra-weight-manager-netcachapalibra) | 1 | `4.9.17` | [`net.cachapa.libra`](https://play.google.com/store/apps/details?id=net.cachapa.libra) |
 | <img src="https://publicmetadata.co.uk/com.blogspot.byterevapps.lollipopscreenrecorder" width="24" height="24" align="top" alt=""> [**Lollipop Screen Recorder**](PATCHES.md#lollipop-screen-recorder-comblogspotbyterevappslollipopscreenrecorder) | 1 | `4.22.1` | [`com.blogspot.byterevapps.lo…`](https://play.google.com/store/apps/details?id=com.blogspot.byterevapps.lollipopscreenrecorder "com.blogspot.byterevapps.lollipopscreenrecorder") |
 | <img src="https://publicmetadata.co.uk/com.tenqube.notisave" width="24" height="24" align="top" alt=""> [**Notisave**](PATCHES.md#notisave-comtenqubenotisave) | 3 | `274.1.3.2` | [`com.tenqube.notisave`](https://play.google.com/store/apps/details?id=com.tenqube.notisave) |
+| <img src="https://publicmetadata.co.uk/com.popularapp.periodcalendar" width="24" height="24" align="top" alt=""> [**Period Calendar**](PATCHES.md#period-calendar-compopularappperiodcalendar) | 2 | `1.80.371` | [`com.popularapp.periodcalend…`](https://play.google.com/store/apps/details?id=com.popularapp.periodcalendar "com.popularapp.periodcalendar") |
 | <img src="https://publicmetadata.co.uk/com.mi.android.globallauncher" width="24" height="24" align="top" alt=""> [**POCO Launcher**](PATCHES.md#poco-launcher-commiandroidgloballauncher) | 1 | `RELEASE-7.50.06.2599-10091027` | [`com.mi.android.globallaunch…`](https://play.google.com/store/apps/details?id=com.mi.android.globallauncher "com.mi.android.globallauncher") |
 | <img src="https://publicmetadata.co.uk/com.bilingify.readest" width="24" height="24" align="top" alt=""> [**Readest**](PATCHES.md#readest-combilingifyreadest) | 2 | `0.12.26` | [`com.bilingify.readest`](https://play.google.com/store/apps/details?id=com.bilingify.readest) |
 | <img src="https://publicmetadata.co.uk/recover.deleted.messages.business.messagerecovery" width="24" height="24" align="top" alt=""> [**Recover Deleted Messages**](PATCHES.md#recover-deleted-messages-recoverdeletedmessagesbusinessmessagerecovery) | 2 | `1.0.30` | [`recover.deleted.messages.bu…`](https://play.google.com/store/apps/details?id=recover.deleted.messages.business.messagerecovery "recover.deleted.messages.business.messagerecovery") |
