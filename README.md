@@ -27,7 +27,7 @@ Personal collection of Android app & game patches for use with [Morphe](https://
 ## 🩹 Patches
 
 <!-- PATCHES_START -->
-> **[v1.15.0-dev.2](https://github.com/rimixyz/morphe-patches/releases/tag/v1.15.0-dev.2)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**72 patches** across **27 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.15.0-dev.3](https://github.com/rimixyz/morphe-patches/releases/tag/v1.15.0-dev.3)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**73 patches** across **28 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 ### ⭐ Actively Maintained
 
@@ -59,6 +59,7 @@ Personal collection of Android app & game patches for use with [Morphe](https://
 | <img src="https://publicmetadata.co.uk/com.bilingify.readest" width="24" height="24" align="top" alt=""> [**Readest**](PATCHES.md#readest-combilingifyreadest) | 2 | `0.12.26` | [`com.bilingify.readest`](https://play.google.com/store/apps/details?id=com.bilingify.readest) |
 | <img src="https://publicmetadata.co.uk/recover.deleted.messages.business.messagerecovery" width="24" height="24" align="top" alt=""> [**Recover Deleted Messages**](PATCHES.md#recover-deleted-messages-recoverdeletedmessagesbusinessmessagerecovery) | 2 | `1.0.30` | [`recover.deleted.messages.bu…`](https://play.google.com/store/apps/details?id=recover.deleted.messages.business.messagerecovery "recover.deleted.messages.business.messagerecovery") |
 | <img src="https://publicmetadata.co.uk/com.newstargames.retrobowl" width="24" height="24" align="top" alt=""> [**Retro Bowl**](PATCHES.md#retro-bowl-comnewstargamesretrobowl) | 2 | `1.6.54` | [`com.newstargames.retrobowl`](https://play.google.com/store/apps/details?id=com.newstargames.retrobowl) |
+| <img src="https://publicmetadata.co.uk/com.northcube.sleepcycle" width="24" height="24" align="top" alt=""> [**Sleep Cycle**](PATCHES.md#sleep-cycle-comnorthcubesleepcycle) | 1 | `4.26.48` | [`com.northcube.sleepcycle`](https://play.google.com/store/apps/details?id=com.northcube.sleepcycle) |
 | <img src="https://publicmetadata.co.uk/com.tdm.manager" width="24" height="24" align="top" alt=""> [**TDM**](PATCHES.md#tdm-comtdmmanager) | 1 | `2.2.4` | [`com.tdm.manager`](https://play.google.com/store/apps/details?id=com.tdm.manager) |
 | <img src="https://publicmetadata.co.uk/com.byv.TheCatapult" width="24" height="24" align="top" alt=""> [**The Catapult**](PATCHES.md#the-catapult-combyvthecatapult) | 2 | `1.4.1` | [`com.byv.TheCatapult`](https://play.google.com/store/apps/details?id=com.byv.TheCatapult) |
 | <img src="https://publicmetadata.co.uk/com.byv.TheCatapult2" width="24" height="24" align="top" alt=""> [**The Catapult 2**](PATCHES.md#the-catapult-2-combyvthecatapult2) | 5 | `8.3.7` | [`com.byv.TheCatapult2`](https://play.google.com/store/apps/details?id=com.byv.TheCatapult2) |

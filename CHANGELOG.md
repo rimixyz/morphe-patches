@@ -1,3 +1,13 @@
+# 🚀 v1.15.0-dev.3 (2026-12-12)
+
+## ✨ New Features
+
+- 🌙 **Sleep Cycle** `v4.26.48` — Unlock premium
+
+---
+
+🔗 **Full Changelog:** [`v1.15.0-dev.2...v1.15.0-dev.3`](https://github.com/rimixyz/morphe-patches/compare/v1.15.0-dev.2...v1.15.0-dev.3)
+
 # 🚀 v1.15.0-dev.2 (2026-12-12)
 
 ## ✨ New Features

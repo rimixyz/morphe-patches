@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` for **[v1.15.0-dev.2](https://github.com/rimixyz/morphe-patches/releases/tag/v1.15.0-dev.2)** (`dev`)&nbsp;&nbsp;&middot;&nbsp;&nbsp;**72 patches** across **27 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;back to [README](README.md)
+> Generated from `patches-list.json` for **[v1.15.0-dev.3](https://github.com/rimixyz/morphe-patches/releases/tag/v1.15.0-dev.3)** (`dev`)&nbsp;&nbsp;&middot;&nbsp;&nbsp;**73 patches** across **28 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;back to [README](README.md)
 
 ---
 
@@ -317,6 +317,23 @@
 |---|---|
 | <a id="retro-bowl-free-coaching-credits"></a>[**Free Coaching Credits**](patches/src/main/kotlin/app/rimixyz/patches/retrobowl/FreeCoachingCreditsPatch.kt) | Grants the paid Coaching Credit packs automatically each time the game launches. |
 | <a id="retro-bowl-unlock-full-version"></a>[**Unlock Full Version**](patches/src/main/kotlin/app/rimixyz/patches/retrobowl/UnlockFullVersionPatch.kt) | Unlocks the Full Version (Unlimited) for free: team and player editor, weather effects, kickoff returns and 25 Coaching Credits. |
+
+---
+
+## Sleep Cycle (com.northcube.sleepcycle)
+
+<img src="https://publicmetadata.co.uk/com.northcube.sleepcycle" width="48" height="48" align="top" alt="">
+
+**Status:** 📦 One-off / As-is&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Play Store](https://play.google.com/store/apps/details?id=com.northcube.sleepcycle)
+
+**Supported versions:**
+
+| 4.26.48 |
+| :---: |
+
+| Patch | Details |
+|---|---|
+| <a id="sleep-cycle-unlock-premium"></a>[**Unlock premium**](patches/src/main/kotlin/app/rimixyz/patches/sleepcycle/UnlockPremiumPatch.kt) | Unlocks all premium features locally. |
 
 ---
 
