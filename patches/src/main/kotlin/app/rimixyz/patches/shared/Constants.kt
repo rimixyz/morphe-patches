@@ -196,6 +196,21 @@ object Constants {
         )
     )
 
+    val COMPATIBILITY_PERIODCALENDAR = Compatibility(
+        name = "Period Calendar",
+        packageName = "com.popularapp.periodcalendar",
+        apkFileType = ApkFileType.APK,
+        appIconColor = 0xE91E63,
+        signatures = setOf(
+            // SHA-256 of the v2/v3 signing certificate from the analyzed APK (Source Stamp excluded).
+            "65e23127f684f86d247f4eef72e2f782383d876153a8e5056f219b44db4a52d2"
+        ),
+        targets = listOf(
+            // Analyzed APK: SHA-256 f19dbe7097107267a49dc61a842258abfcb040badfd1e083b3a27f371095a8dd.
+            AppTarget(version = "1.80.371", versionCode = 371, minSdk = 32)
+        )
+    )
+
     val COMPATIBILITY_POCOLAUNCHER = Compatibility(
         name = "POCO Launcher",
         packageName = "com.mi.android.globallauncher",

@@ -168,6 +168,7 @@ Always use the exact canonical name, scope, and emoji below. **When adding suppo
 | 💊 | MyTherapy | `mytherapy` |
 | ⚽ | New Star Soccer | `new-star-soccer` |
 | 🔔 | Notisave | `notisave` |
+| 🩸 | Period Calendar | `period-calendar` |
 | 🏠 | POCO Launcher | `poco-launcher` |
 | 📚 | Readest | `readest` |
 | 💬 | Recover Deleted Messages | `recover-deleted-messages` |

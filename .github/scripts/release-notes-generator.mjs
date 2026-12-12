@@ -106,6 +106,11 @@ export const APP_REGISTRY = [
     aliases: ["notisave"],
   },
   {
+    name: "Period Calendar",
+    emoji: "🩸",
+    aliases: ["period-calendar", "periodcalendar", "period calendar"],
+  },
+  {
     name: "POCO Launcher",
     emoji: "🏠",
     aliases: ["poco-launcher", "pocolauncher", "poco launcher"],
